@@ -1,6 +1,6 @@
 # Translation Quality Benchmark
 
-**Last updated:** 2025-12-20 23:59
+**Last updated:** 2025-12-21 00:02
 
 This wiki contains translation quality benchmarks for various LLM models across 19 languages.
 
@@ -36,21 +36,21 @@ Best translation quality by target language:
 
 | Rank | Language | Native | Avg Score | Best Model | Tests |
 |------|----------|--------|-----------|------------|-------|
-| 1 | [Chinese (Traditional)](languages/chinese-traditional.md) | 繁體中文 | 🟡 7.4 | N/A | 25 |
-| 2 | [Chinese (Simplified)](languages/chinese-simplified.md) | 简体中文 | 🟡 7.3 | N/A | 25 |
-| 3 | [French](languages/french.md) | Français | 🟡 7.2 | N/A | 25 |
-| 4 | [Portuguese](languages/portuguese.md) | Português | 🟡 7.2 | N/A | 25 |
-| 5 | [Spanish](languages/spanish.md) | Español | 🟡 7.1 | N/A | 25 |
-| 6 | [Italian](languages/italian.md) | Italiano | 🟡 7.1 | N/A | 25 |
-| 7 | [German](languages/german.md) | Deutsch | 🟠 6.6 | N/A | 25 |
-| 8 | [Russian](languages/russian.md) | Русский | 🟠 6.5 | N/A | 25 |
-| 9 | [Vietnamese](languages/vietnamese.md) | Tiếng Việt | 🟠 6.3 | N/A | 25 |
-| 10 | [Polish](languages/polish.md) | Polski | 🟠 6.0 | N/A | 25 |
-| 11 | [Thai](languages/thai.md) | ไทย | 🟠 5.9 | N/A | 25 |
-| 12 | [Arabic](languages/arabic.md) | العربية | 🟠 5.9 | N/A | 25 |
-| 13 | [Japanese](languages/japanese.md) | 日本語 | 🟠 5.7 | N/A | 25 |
-| 14 | [Ukrainian](languages/ukrainian.md) | Українська | 🟠 5.7 | N/A | 25 |
-| 15 | [Korean](languages/korean.md) | 한국어 | 🟠 5.7 | N/A | 25 |
+| 1 | [Chinese (Traditional)](languages/chinese-traditional.md) | 繁體中文 | 🟡 7.4 | qwen3:30b | 25 |
+| 2 | [Chinese (Simplified)](languages/chinese-simplified.md) | 简体中文 | 🟡 7.3 | qwen3:30b | 25 |
+| 3 | [French](languages/french.md) | Français | 🟡 7.2 | mistral-small:24b | 25 |
+| 4 | [Portuguese](languages/portuguese.md) | Português | 🟡 7.2 | qwen3:14b | 25 |
+| 5 | [Spanish](languages/spanish.md) | Español | 🟡 7.1 | mistral-small:24b | 25 |
+| 6 | [Italian](languages/italian.md) | Italiano | 🟡 7.1 | qwen3:30b | 25 |
+| 7 | [German](languages/german.md) | Deutsch | 🟠 6.6 | qwen3:30b | 25 |
+| 8 | [Russian](languages/russian.md) | Русский | 🟠 6.5 | qwen3:30b | 25 |
+| 9 | [Vietnamese](languages/vietnamese.md) | Tiếng Việt | 🟠 6.3 | qwen3:30b | 25 |
+| 10 | [Polish](languages/polish.md) | Polski | 🟠 6.0 | qwen3:30b | 25 |
+| 11 | [Thai](languages/thai.md) | ไทย | 🟠 5.9 | qwen3:30b | 25 |
+| 12 | [Arabic](languages/arabic.md) | العربية | 🟠 5.9 | qwen3:30b | 25 |
+| 13 | [Japanese](languages/japanese.md) | 日本語 | 🟠 5.7 | mistral-small:24b | 25 |
+| 14 | [Ukrainian](languages/ukrainian.md) | Українська | 🟠 5.7 | qwen3:30b | 25 |
+| 15 | [Korean](languages/korean.md) | 한국어 | 🟠 5.7 | qwen3:30b | 25 |
 
 [View all 19 languages...](All-Languages.md)
 
@@ -74,40 +74,40 @@ Best translation quality by target language:
 
 | Language | Avg Score | Best Model |
 |----------|-----------|------------|
-| [Chinese (Traditional)](languages/chinese-traditional.md) | 🟡 7.4 | N/A |
-| [Chinese (Simplified)](languages/chinese-simplified.md) | 🟡 7.3 | N/A |
-| [Vietnamese](languages/vietnamese.md) | 🟠 6.3 | N/A |
-| [Thai](languages/thai.md) | 🟠 5.9 | N/A |
-| [Japanese](languages/japanese.md) | 🟠 5.7 | N/A |
-| [Korean](languages/korean.md) | 🟠 5.7 | N/A |
-| [Hindi](languages/hindi.md) | 🟠 5.3 | N/A |
-| [Bengali](languages/bengali.md) | 🔴 4.8 | N/A |
-| [Tamil](languages/tamil.md) | 🔴 4.5 | N/A |
+| [Chinese (Traditional)](languages/chinese-traditional.md) | 🟡 7.4 | qwen3:30b |
+| [Chinese (Simplified)](languages/chinese-simplified.md) | 🟡 7.3 | qwen3:30b |
+| [Vietnamese](languages/vietnamese.md) | 🟠 6.3 | qwen3:30b |
+| [Thai](languages/thai.md) | 🟠 5.9 | qwen3:30b |
+| [Japanese](languages/japanese.md) | 🟠 5.7 | mistral-small:24b |
+| [Korean](languages/korean.md) | 🟠 5.7 | qwen3:30b |
+| [Hindi](languages/hindi.md) | 🟠 5.3 | qwen3:30b |
+| [Bengali](languages/bengali.md) | 🔴 4.8 | qwen3:4b |
+| [Tamil](languages/tamil.md) | 🔴 4.5 | qwen3:30b |
 
 #### European Major Languages
 
 | Language | Avg Score | Best Model |
 |----------|-----------|------------|
-| [French](languages/french.md) | 🟡 7.2 | N/A |
-| [Portuguese](languages/portuguese.md) | 🟡 7.2 | N/A |
-| [Spanish](languages/spanish.md) | 🟡 7.1 | N/A |
-| [Italian](languages/italian.md) | 🟡 7.1 | N/A |
-| [German](languages/german.md) | 🟠 6.6 | N/A |
-| [Polish](languages/polish.md) | 🟠 6.0 | N/A |
+| [French](languages/french.md) | 🟡 7.2 | mistral-small:24b |
+| [Portuguese](languages/portuguese.md) | 🟡 7.2 | qwen3:14b |
+| [Spanish](languages/spanish.md) | 🟡 7.1 | mistral-small:24b |
+| [Italian](languages/italian.md) | 🟡 7.1 | qwen3:30b |
+| [German](languages/german.md) | 🟠 6.6 | qwen3:30b |
+| [Polish](languages/polish.md) | 🟠 6.0 | qwen3:30b |
 
 #### Cyrillic Languages
 
 | Language | Avg Score | Best Model |
 |----------|-----------|------------|
-| [Russian](languages/russian.md) | 🟠 6.5 | N/A |
-| [Ukrainian](languages/ukrainian.md) | 🟠 5.7 | N/A |
+| [Russian](languages/russian.md) | 🟠 6.5 | qwen3:30b |
+| [Ukrainian](languages/ukrainian.md) | 🟠 5.7 | qwen3:30b |
 
 #### Semitic Languages
 
 | Language | Avg Score | Best Model |
 |----------|-----------|------------|
-| [Arabic](languages/arabic.md) | 🟠 5.9 | N/A |
-| [Hebrew](languages/hebrew.md) | 🔴 3.5 | N/A |
+| [Arabic](languages/arabic.md) | 🟠 5.9 | qwen3:30b |
+| [Hebrew](languages/hebrew.md) | 🔴 3.5 | qwen3:30b |
 
 
 ---
