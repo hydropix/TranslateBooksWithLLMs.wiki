@@ -116,7 +116,8 @@ Best translation quality by target language:
 
 - **By Language:** [All Languages](All-Languages.md)
 - **By Model:** [All Models](All-Models.md)
-- **Raw Data:** [Download JSON](https://github.com/yourusername/TranslateBookWithLLM/tree/main/benchmark_results)
+- **Benchmark Documentation:** [How to Run Benchmarks](Benchmark-System.md)
+- **Raw Data:** [Download JSON](https://github.com/hydropix/TranslateBookWithLLM/tree/main/benchmark_results)
 
 ---
 
