@@ -1,6 +1,6 @@
 # Translation Quality Benchmark
 
-**Last updated:** 2025-12-21 10:24
+**Last updated:** 2025-12-21 11:57
 
 This wiki contains translation quality benchmarks for various LLM models across 19 languages.
 
@@ -22,11 +22,17 @@ Overall performance across all tested languages:
 
 | Rank | Model | Avg Score | Accuracy | Fluency | Style | Languages Tested |
 |------|-------|-----------|----------|---------|-------|------------------|
-| 1 | [qwen3:30b](models/qwen3-30b) | 🟠 6.7 | 7.4 | 6.7 | 6.4 | 95 |
-| 2 | [mistral-small:24b](models/mistral-small-24b) | 🟠 6.4 | 7.2 | 6.4 | 6.2 | 95 |
-| 3 | [qwen3:14b](models/qwen3-14b) | 🟠 6.0 | 6.7 | 6.0 | 5.7 | 95 |
-| 4 | [qwen3:4b](models/qwen3-4b) | 🟠 5.9 | 6.7 | 5.8 | 5.5 | 95 |
-| 5 | [qwen3:8b](models/qwen3-8b) | 🟠 5.5 | 6.3 | 5.4 | 5.2 | 95 |
+| 1 | [gemma3:27b](models/gemma3-27b) | 🟡 7.1 | 7.7 | 7.1 | 6.8 | 95 |
+| 2 | [qwen3:30b](models/qwen3-30b) | 🟠 6.7 | 7.4 | 6.7 | 6.4 | 95 |
+| 3 | [gemma3:12b](models/gemma3-12b) | 🟠 6.7 | 7.3 | 6.6 | 6.4 | 95 |
+| 4 | [mistral-small:24b](models/mistral-small-24b) | 🟠 6.4 | 7.2 | 6.4 | 6.2 | 95 |
+| 5 | [ministral-3](models/ministral-3) | 🟠 6.3 | 7.0 | 6.2 | 5.9 | 95 |
+| 6 | [qwen3:14b](models/qwen3-14b) | 🟠 6.0 | 6.7 | 6.0 | 5.7 | 95 |
+| 7 | [qwen3:4b](models/qwen3-4b) | 🟠 5.9 | 6.7 | 5.8 | 5.5 | 95 |
+| 8 | [gemma3:4b](models/gemma3-4b) | 🟠 5.7 | 6.5 | 5.8 | 5.3 | 95 |
+| 9 | [qwen3:8b](models/qwen3-8b) | 🟠 5.5 | 6.3 | 5.4 | 5.2 | 95 |
+| 10 | [llama3.1:8b](models/llama3-1-8b) | 🔴 4.2 | 4.9 | 4.2 | 3.8 | 95 |
+| 11 | [llama3.2](models/llama3-2) | ⚫ 2.5 | 3.4 | 2.5 | 2.3 | 95 |
 
 ---
 
@@ -36,21 +42,21 @@ Best translation quality by target language:
 
 | Rank | Language | Native | Avg Score | Best Model | Tests |
 |------|----------|--------|-----------|------------|-------|
-| 1 | [Chinese (Traditional)](languages/chinese-traditional) | 繁體中文 | 🟡 7.4 | qwen3:30b | 25 |
-| 2 | [Chinese (Simplified)](languages/chinese-simplified) | 简体中文 | 🟡 7.3 | qwen3:30b | 25 |
-| 3 | [French](languages/french) | Français | 🟡 7.2 | mistral-small:24b | 25 |
-| 4 | [Portuguese](languages/portuguese) | Português | 🟡 7.2 | qwen3:14b | 25 |
-| 5 | [Spanish](languages/spanish) | Español | 🟡 7.1 | mistral-small:24b | 25 |
-| 6 | [Italian](languages/italian) | Italiano | 🟡 7.1 | qwen3:30b | 25 |
-| 7 | [German](languages/german) | Deutsch | 🟠 6.6 | qwen3:30b | 25 |
-| 8 | [Russian](languages/russian) | Русский | 🟠 6.5 | qwen3:30b | 25 |
-| 9 | [Vietnamese](languages/vietnamese) | Tiếng Việt | 🟠 6.3 | qwen3:30b | 25 |
-| 10 | [Polish](languages/polish) | Polski | 🟠 6.0 | qwen3:30b | 25 |
-| 11 | [Thai](languages/thai) | ไทย | 🟠 5.9 | qwen3:30b | 25 |
-| 12 | [Arabic](languages/arabic) | العربية | 🟠 5.9 | qwen3:30b | 25 |
-| 13 | [Japanese](languages/japanese) | 日本語 | 🟠 5.7 | mistral-small:24b | 25 |
-| 14 | [Ukrainian](languages/ukrainian) | Українська | 🟠 5.7 | qwen3:30b | 25 |
-| 15 | [Korean](languages/korean) | 한국어 | 🟠 5.7 | qwen3:30b | 25 |
+| 1 | [Spanish](languages/spanish) | Español | 🟠 7.0 | gemma3:12b | 55 |
+| 2 | [Portuguese](languages/portuguese) | Português | 🟠 6.9 | gemma3:12b | 55 |
+| 3 | [French](languages/french) | Français | 🟠 6.7 | mistral-small:24b | 55 |
+| 4 | [Italian](languages/italian) | Italiano | 🟠 6.7 | gemma3:27b | 55 |
+| 5 | [Chinese (Traditional)](languages/chinese-traditional) | 繁體中文 | 🟠 6.5 | qwen3:30b | 55 |
+| 6 | [Chinese (Simplified)](languages/chinese-simplified) | 简体中文 | 🟠 6.5 | qwen3:30b | 55 |
+| 7 | [German](languages/german) | Deutsch | 🟠 6.4 | ministral-3 | 55 |
+| 8 | [Vietnamese](languages/vietnamese) | Tiếng Việt | 🟠 6.1 | gemma3:27b | 55 |
+| 9 | [Russian](languages/russian) | Русский | 🟠 6.0 | gemma3:27b | 55 |
+| 10 | [Polish](languages/polish) | Polski | 🟠 5.7 | gemma3:27b | 55 |
+| 11 | [Thai](languages/thai) | ไทย | 🟠 5.6 | gemma3:12b | 55 |
+| 12 | [Ukrainian](languages/ukrainian) | Українська | 🟠 5.5 | gemma3:12b | 55 |
+| 13 | [Arabic](languages/arabic) | العربية | 🟠 5.4 | gemma3:27b | 55 |
+| 14 | [Japanese](languages/japanese) | 日本語 | 🟠 5.3 | gemma3:27b | 55 |
+| 15 | [Hindi](languages/hindi) | हिन्दी | 🟠 5.2 | gemma3:27b | 55 |
 
 [View all 19 languages...](All-Languages)
 
@@ -58,9 +64,9 @@ Best translation quality by target language:
 
 ## Quick Stats
 
-- **Total Models Tested:** 5
+- **Total Models Tested:** 11
 - **Total Languages:** 19
-- **Total Translations:** 475
+- **Total Translations:** 1045
 - **Evaluator Model:** anthropic/claude-haiku-4.5
 - **Source Language:** English
 
@@ -70,44 +76,44 @@ Best translation quality by target language:
 
 ### By Language Category
 
-#### Asian Languages
-
-| Language | Avg Score | Best Model |
-|----------|-----------|------------|
-| [Chinese (Traditional)](languages/chinese-traditional) | 🟡 7.4 | qwen3:30b |
-| [Chinese (Simplified)](languages/chinese-simplified) | 🟡 7.3 | qwen3:30b |
-| [Vietnamese](languages/vietnamese) | 🟠 6.3 | qwen3:30b |
-| [Thai](languages/thai) | 🟠 5.9 | qwen3:30b |
-| [Japanese](languages/japanese) | 🟠 5.7 | mistral-small:24b |
-| [Korean](languages/korean) | 🟠 5.7 | qwen3:30b |
-| [Hindi](languages/hindi) | 🟠 5.3 | qwen3:30b |
-| [Bengali](languages/bengali) | 🔴 4.8 | qwen3:4b |
-| [Tamil](languages/tamil) | 🔴 4.5 | qwen3:30b |
-
 #### European Major Languages
 
 | Language | Avg Score | Best Model |
 |----------|-----------|------------|
-| [French](languages/french) | 🟡 7.2 | mistral-small:24b |
-| [Portuguese](languages/portuguese) | 🟡 7.2 | qwen3:14b |
-| [Spanish](languages/spanish) | 🟡 7.1 | mistral-small:24b |
-| [Italian](languages/italian) | 🟡 7.1 | qwen3:30b |
-| [German](languages/german) | 🟠 6.6 | qwen3:30b |
-| [Polish](languages/polish) | 🟠 6.0 | qwen3:30b |
+| [Spanish](languages/spanish) | 🟠 7.0 | gemma3:12b |
+| [Portuguese](languages/portuguese) | 🟠 6.9 | gemma3:12b |
+| [French](languages/french) | 🟠 6.7 | mistral-small:24b |
+| [Italian](languages/italian) | 🟠 6.7 | gemma3:27b |
+| [German](languages/german) | 🟠 6.4 | ministral-3 |
+| [Polish](languages/polish) | 🟠 5.7 | gemma3:27b |
+
+#### Asian Languages
+
+| Language | Avg Score | Best Model |
+|----------|-----------|------------|
+| [Chinese (Traditional)](languages/chinese-traditional) | 🟠 6.5 | qwen3:30b |
+| [Chinese (Simplified)](languages/chinese-simplified) | 🟠 6.5 | qwen3:30b |
+| [Vietnamese](languages/vietnamese) | 🟠 6.1 | gemma3:27b |
+| [Thai](languages/thai) | 🟠 5.6 | gemma3:12b |
+| [Japanese](languages/japanese) | 🟠 5.3 | gemma3:27b |
+| [Hindi](languages/hindi) | 🟠 5.2 | gemma3:27b |
+| [Korean](languages/korean) | 🟠 5.1 | gemma3:27b |
+| [Tamil](languages/tamil) | 🔴 4.3 | gemma3:27b |
+| [Bengali](languages/bengali) | 🔴 4.1 | gemma3:27b |
 
 #### Cyrillic Languages
 
 | Language | Avg Score | Best Model |
 |----------|-----------|------------|
-| [Russian](languages/russian) | 🟠 6.5 | qwen3:30b |
-| [Ukrainian](languages/ukrainian) | 🟠 5.7 | qwen3:30b |
+| [Russian](languages/russian) | 🟠 6.0 | gemma3:27b |
+| [Ukrainian](languages/ukrainian) | 🟠 5.5 | gemma3:12b |
 
 #### Semitic Languages
 
 | Language | Avg Score | Best Model |
 |----------|-----------|------------|
-| [Arabic](languages/arabic) | 🟠 5.9 | qwen3:30b |
-| [Hebrew](languages/hebrew) | 🔴 3.5 | qwen3:30b |
+| [Arabic](languages/arabic) | 🟠 5.4 | gemma3:27b |
+| [Hebrew](languages/hebrew) | 🔴 3.9 | gemma3:27b |
 
 
 ---

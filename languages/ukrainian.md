@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.7/10 |
-| **Accuracy** | 6.6/10 |
-| **Fluency** | 5.7/10 |
-| **Style** | 5.5/10 |
-| **Total Tests** | 25 |
-| **Best Model** | [qwen3:30b](../models/qwen3-30b) |
-| **Worst Model** | [qwen3:8b](../models/qwen3-8b) |
+| **Average Score** | 🟠 5.5/10 |
+| **Accuracy** | 6.3/10 |
+| **Fluency** | 5.4/10 |
+| **Style** | 5.3/10 |
+| **Total Tests** | 55 |
+| **Best Model** | [gemma3:12b](../models/gemma3-12b) |
+| **Worst Model** | [llama3.2](../models/llama3-2) |
 
 ---
 
@@ -23,39 +23,26 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:12b](../models/gemma3-12b) | 🟡 7.0 | 7.8 | 6.8 | 7.0 |
+| [gemma3:27b](../models/gemma3-27b) | 🟡 7.0 | 7.6 | 6.8 | 7.0 |
 | [qwen3:30b](../models/qwen3-30b) | 🟠 6.8 | 7.8 | 6.8 | 6.8 |
+| [ministral-3](../models/ministral-3) | 🟠 6.6 | 7.2 | 6.4 | 6.4 |
 | [mistral-small:24b](../models/mistral-small-24b) | 🟠 6.4 | 7.2 | 6.4 | 6.4 |
 | [qwen3:14b](../models/qwen3-14b) | 🟠 6.0 | 6.8 | 6.0 | 5.8 |
+| [gemma3:4b](../models/gemma3-4b) | 🟠 5.8 | 6.8 | 5.8 | 5.8 |
 | [qwen3:4b](../models/qwen3-4b) | 🟠 5.2 | 6.2 | 5.2 | 4.6 |
 | [qwen3:8b](../models/qwen3-8b) | 🔴 4.2 | 5.2 | 4.2 | 4.0 |
+| [llama3.1:8b](../models/llama3-1-8b) | 🔴 4.0 | 5.0 | 4.0 | 3.8 |
+| [llama3.2](../models/llama3-2) | ⚫ 1.0 | 2.0 | 1.0 | 1.0 |
 
 ---
 
 ## Translation Examples
 
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
+### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** qwen3:14b
-**Score:** 🟡 7.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Ukrainian):**
-> Ви були в Афганистані, я бачу. — Як на ділі ви це зрозуміли? — запитав я, здивований. — Не зважайте, — сказав він, засміхаючись сам на себе. — Тепер питання в тому, що стосується гемоглобіну. Не сумнівайтеся, ви бачите значення цього моєго відкриття? — Це цікаво, хімічно, без сумніву, — відповів я, — але практично— О, чоловіче, це найбільш практичне медико-правове відкриття за роки. Не бачите, що це дає нам непомильний тест для виявлення кров'яних плям?
-
-**Evaluator Feedback:**
-> The translation accurately conveys the meaning and captures Holmes's deductive character and Watson's astonishment, though some phrasing feels slightly awkward (e.g., 'засміхаючись сам на себе' is literal rather than idiomatic). The dialogue structure and Victorian tone are mostly preserved, but minor word choices could be more natural in Ukrainian.
-
-</details>
-
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
-
-**Model:** qwen3:30b
-**Score:** 🟡 7.0/10
+**Model:** ministral-3
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -64,17 +51,17 @@
 > 
 
 **Translation (Ukrainian):**
-> Студія була наповнена багатим запахом троянд, і коли легкий літній вітерець пронизував дерева саду, через відкриту двері доносився важкий запах сирину або ніжніший аромат рожевих квітів шипки. З кутка дивану з персидських сідлових сум, на якому він лежав, курячи незлічені сигарети, як звичай, Лорд Генрі Воттон міг лише помітити блиск медово-солодких і медового кольору квітів лабірнуму.
+> Це загальновизнана істина, що одинак, який володіє добрим статком, мусить шукати собі дружину. Наскільки б мало відомі були почуття чи погляди такого чоловіка, коли він вперше з'являється в околицях, ця істина так міцно закріпилася в уяві оточуючих родин, що його вважають законним майном однієї з їхніх дочок.
 
 **Evaluator Feedback:**
-> The translation preserves most meaning accurately, though 'пронизував' (pierced through) is slightly stronger than 'stirred amidst' and some sensory nuance is lost. The aesthetic tone is maintained reasonably well, but the Ukrainian phrasing feels occasionally stiff compared to Wilde's flowing prose, particularly in the final clause construction.
+> The translation faithfully preserves Austen's meaning and ironic tone, with accurate rendering of key concepts like 'universally acknowledged' and the satirical property metaphor. Minor fluency issues arise from slightly awkward phrasing ('мусить шукати' is somewhat stiff) and the construction 'Наскільки б мало відомі були' feels less elegant than the original's flow, though it remains comprehensible and maintains the literary register.
 
 </details>
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** qwen3:30b
-**Score:** 🟡 7.0/10
+**Model:** gemma3:27b
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -83,10 +70,33 @@
 > 
 
 **Translation (Ukrainian):**
-> "Ви були в Афганістані, я бачу", — сказав він. "Як ти це визначив?" запитав я з подивом. "Нехай собі", відповів він, сміючись сам до себе. "Зараз питання про гемоглобін. Звичайно, ти розумієш значення цього моєго відкриття?" "Хімічно це цікаво, звичайно," відповів я, "але практично—" "О, хлопче, це найбільш практичне медико-правове відкриття останніх років. Чи не бачиш, що це дає нам непомилковий тест для виявлення кров'яних плям?"
+> – Ви, мабуть, бували в Афганістані, я так розумію.
+– Звідки ви дізналися? – запитав я з подивом.
+– Неважливо, – відповів він, усміхаючись сам собі. – Зараз головне – гемоглобін. Без сумніву, ви бачите значення моєї цієї знахідки?
+– Цікаво, безперечно, з хімічної точки зору, – відповів я, – але на практиці…
+– Боже мій, це найпрактичніше медико-юридичне відкриття за роки. Хіба ви не розумієте, що воно дає нам безпомилковий тест для виявлення плям крові?
 
 **Evaluator Feedback:**
-> The translation accurately conveys the meaning and maintains the detective story's intellectual tone, though some phrasing feels slightly stiff (e.g., 'непомилковий тест' is more formal than the original's conversational 'infallible test') and the shift from 'I perceive' to 'я бачу' loses some of Holmes's characteristic precision.
+> The translation accurately preserves the meaning and dialogue dynamics of the original, with natural Ukrainian phrasing that captures Holmes's deductive manner and Watson's astonishment. Minor stylistic variations like 'Боже мій' for emphasis and slight restructuring of phrases are appropriate for Ukrainian conventions and maintain the Victorian-era tone effectively.
+
+</details>
+
+### Walden (Henry David Thoreau, 1854)
+
+**Model:** gemma3:27b
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Ukrainian):**
+> Я пішов у ліс, бо прагнув жити свідомо, зустрічати лише найістотніші факти життя та побачити, чи не можу я навчитися тому, чого воно може мене навчити, і не виявити, коли прийде моя година, що я так і не жив. Я не хотів жити не-життям, адже життя таке цінне; ні я не прагнув до покори обставинам, хіба що це було абсолютно необхідно. Я хотів жити глибоко та висмоктати всю суть життя.
+
+**Evaluator Feedback:**
+> The translation captures Thoreau's philosophical meaning and deliberate repetition of 'life/життя' effectively, preserving the existential urgency. Minor fluency issues include slightly awkward phrasing in 'не-життям' and 'покори обставинам' that, while understandable, feel less natural than the original's cadence.
 
 </details>
 
@@ -98,10 +108,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 7 | 28.0% |
-| 🟠 Acceptable (5-6) | 14 | 56.0% |
-| 🔴 Poor (3-4) | 3 | 12.0% |
-| ⚫ Failed (1-2) | 1 | 4.0% |
+| 🟡 Good (7-8) | 19 | 34.5% |
+| 🟠 Acceptable (5-6) | 22 | 40.0% |
+| 🔴 Poor (3-4) | 8 | 14.5% |
+| ⚫ Failed (1-2) | 6 | 10.9% |
 
 ---
 

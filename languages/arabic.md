@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.9/10 |
-| **Accuracy** | 6.7/10 |
-| **Fluency** | 5.9/10 |
-| **Style** | 5.5/10 |
-| **Total Tests** | 25 |
-| **Best Model** | [qwen3:30b](../models/qwen3-30b) |
-| **Worst Model** | [qwen3:8b](../models/qwen3-8b) |
+| **Average Score** | 🟠 5.4/10 |
+| **Accuracy** | 6.2/10 |
+| **Fluency** | 5.4/10 |
+| **Style** | 5.1/10 |
+| **Total Tests** | 55 |
+| **Best Model** | [gemma3:27b](../models/gemma3-27b) |
+| **Worst Model** | [llama3.2](../models/llama3-2) |
 
 ---
 
@@ -23,11 +23,17 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:27b](../models/gemma3-27b) | 🟡 7.6 | 8.0 | 7.6 | 7.4 |
 | [qwen3:30b](../models/qwen3-30b) | 🟡 7.0 | 7.6 | 7.0 | 6.4 |
+| [gemma3:12b](../models/gemma3-12b) | 🟠 6.8 | 7.6 | 6.8 | 6.6 |
 | [qwen3:14b](../models/qwen3-14b) | 🟠 6.2 | 6.8 | 6.2 | 5.8 |
+| [ministral-3](../models/ministral-3) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
 | [qwen3:4b](../models/qwen3-4b) | 🟠 5.6 | 6.6 | 5.4 | 5.4 |
 | [mistral-small:24b](../models/mistral-small-24b) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
+| [gemma3:4b](../models/gemma3-4b) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
 | [qwen3:8b](../models/qwen3-8b) | 🟠 5.2 | 6.0 | 5.2 | 4.8 |
+| [llama3.1:8b](../models/llama3-1-8b) | 🔴 3.0 | 3.8 | 3.0 | 2.4 |
+| [llama3.2](../models/llama3-2) | ⚫ 1.2 | 2.0 | 1.2 | 1.0 |
 
 ---
 
@@ -73,8 +79,8 @@
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** qwen3:4b
-**Score:** 🟡 7.0/10
+**Model:** gemma3:12b
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -83,10 +89,10 @@
 > 
 
 **Translation (Arabic):**
-> أرى أنك كنت في أفغانستان. "كيف عرفت هذا؟" سألتُ بدهشة. "لا يهم،" قال وهو يضحك لوحده. "السؤال الآن يدور حول الهيموجلوبين. لا شك أنك ترى أهمية هذا الاكتشاف الذي أحدثته؟" "هذا مثير للاهتمام من الناحية الكيميائية، لا شك،" أجبتُ، "لكن عمليًا—" "لماذا، يا رجل، هذا هو اكتشاف طبي-قانوني الأكثر عملية منذ سنوات. لا ترى أن هذا يُعطينا اختبارًا لا يُعَرَّض للخطأ لبقع الدم؟"
+> "يبدو أنك كنت في أفغانستان." "كيف علمت بذلك يا إلهي؟" سألت في دهشة. "لا يهم"، قال وهو يقهقه لنفسه. "السؤال الآن يتعلق بالهيموغلوبين. لا شك أنك ترى أهمية هذا الاكتشاف الخاص بي؟" "إنه مثير للاهتمام كيميائيًا، لا شك"، أجبتُ، "ولكن عمليًا –" "يا رجل، إنه أهم اكتشاف طبي-قانوني منذ سنوات. ألا ترى أنه يمنحنا اختبارًا لا يعلى عليه لبقع الدم؟"
 
 **Evaluator Feedback:**
-> The translation accurately preserves the meaning and dialogue structure of the original text, capturing Holmes's deductive brilliance and Watson's astonishment. However, some phrasing feels slightly awkward in Arabic (e.g., 'الأكثر عملية منذ سنوات' and 'لا يُعَرَّض للخطأ'), and the conversational flow could be more natural, though the Victorian tone and character voices are reasonably maintained.
+> The translation accurately preserves the meaning and dialogue flow of the original text, with appropriate Arabic expressions for the Victorian-era tone. Minor stylistic considerations: 'يا إلهي' (literally 'O God') is slightly more emphatic than the English 'How on earth,' and 'لا يعلى عليه' (infallible/unparalleled) captures the sense well, though the original's clinical precision could be marginally sharper.
 
 </details>
 
@@ -98,10 +104,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 9 | 36.0% |
-| 🟠 Acceptable (5-6) | 13 | 52.0% |
-| 🔴 Poor (3-4) | 3 | 12.0% |
-| ⚫ Failed (1-2) | 0 | 0.0% |
+| 🟡 Good (7-8) | 20 | 36.4% |
+| 🟠 Acceptable (5-6) | 20 | 36.4% |
+| 🔴 Poor (3-4) | 8 | 14.5% |
+| ⚫ Failed (1-2) | 7 | 12.7% |
 
 ---
 

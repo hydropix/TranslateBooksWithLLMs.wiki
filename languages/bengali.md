@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🔴 4.8/10 |
-| **Accuracy** | 5.8/10 |
-| **Fluency** | 4.8/10 |
-| **Style** | 4.5/10 |
-| **Total Tests** | 25 |
-| **Best Model** | [qwen3:4b](../models/qwen3-4b) |
-| **Worst Model** | [qwen3:8b](../models/qwen3-8b) |
+| **Average Score** | 🔴 4.1/10 |
+| **Accuracy** | 5.1/10 |
+| **Fluency** | 4.1/10 |
+| **Style** | 3.9/10 |
+| **Total Tests** | 55 |
+| **Best Model** | [gemma3:27b](../models/gemma3-27b) |
+| **Worst Model** | [llama3.2](../models/llama3-2) |
 
 ---
 
@@ -23,15 +23,59 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:27b](../models/gemma3-27b) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
 | [qwen3:4b](../models/qwen3-4b) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
 | [qwen3:30b](../models/qwen3-30b) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
+| [gemma3:12b](../models/gemma3-12b) | 🟠 5.0 | 6.0 | 5.0 | 4.8 |
 | [qwen3:14b](../models/qwen3-14b) | 🔴 4.8 | 5.8 | 4.6 | 4.6 |
 | [mistral-small:24b](../models/mistral-small-24b) | 🔴 4.8 | 5.8 | 4.8 | 4.4 |
+| [ministral-3](../models/ministral-3) | 🔴 4.8 | 5.8 | 4.8 | 4.4 |
 | [qwen3:8b](../models/qwen3-8b) | 🔴 4.0 | 5.0 | 4.0 | 3.8 |
+| [gemma3:4b](../models/gemma3-4b) | 🔴 3.2 | 4.2 | 3.2 | 3.0 |
+| [llama3.1:8b](../models/llama3-1-8b) | ⚫ 1.2 | 2.0 | 1.2 | 1.2 |
+| [llama3.2](../models/llama3-2) | ⚫ 1.0 | 1.8 | 1.0 | 1.0 |
 
 ---
 
 ## Translation Examples
+
+### Walden (Henry David Thoreau, 1854)
+
+**Model:** gemma3:12b
+**Score:** 🟡 7.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Bengali):**
+> আমি অরণ্যে গিয়েছিলাম কারণ আমি ইচ্ছাকৃতভাবে বাঁচতে চেয়েছিলাম, জীবনের মূল সত্যগুলির মুখোমুখি হতে এবং দেখতে চেয়েছিলাম যে আমি তা থেকে কী শিখতে পারি, এবং মৃত্যুর সময় আবিষ্কার করতে না চাই যে আমি জীবনযাপন করিনি। আমি এমন কিছু বাঁচতে চাইনি যা জীবন নয়, জীবন এত মূল্যবান; এবং আমি আত্মসমর্পণ করতে চাইনি, যতক্ষণ না তা একেবারে প্রয়োজনীয় ছিল। আমি গভীর ভাবে বাঁচতে চেয়েছিলাম এবং জীবনের সমস্ত সারEssence শুষে নিতে চেয়েছিলাম।
+
+**Evaluator Feedback:**
+> The translation accurately captures Thoreau's philosophical meaning and existential concerns, though the phrase 'সারEssence' (mixing Bengali with English) is a notable error that disrupts fluency. The philosophical tone is largely preserved, but some sentences feel slightly stiff compared to the original's rhythmic intensity.
+
+</details>
+
+### Moby-Dick (Herman Melville, 1851)
+
+**Model:** gemma3:27b
+**Score:** 🟡 7.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Bengali):**
+> আমাকে ইসমাইল বলুন। কয়েক বছর আগে – ঠিক কত বছর, তা বলাই বাহুল্য – আমার থলিতে বিশেষ অর্থ ছিল না, এবং ডাঙায় আমার মনোযোগ কাড়ার মতো কিছুই ছিল না। তাই ভাবলাম, একটু সমুদ্রযাত্রা করি এবং পৃথিবীর জলভাগটি দেখে আসি। এটি আমার মন খারাপ দূর করার এবং রক্ত সঞ্চালন স্বাভাবিক রাখার একটি উপায়। যখনই আমার মুখ গম্ভীর হয়ে আসে; যখনই আমার আত্মার মধ্যে স্যাঁতসেঁতে, ঝিরঝিরে নভেম্বরের মতো অনুভূতি হয়, তখনই আমি মনে করি যত দ্রুত সম্ভব সমুদ্রে যাওয়া উচিত।
+
+**Evaluator Feedback:**
+> The translation preserves most of the original meaning and philosophical tone, with faithful rendering of key metaphors like 'damp, drizzly November in my soul' as 'স্যাঁতসেঁতে, ঝিরঝিরে নভেম্বরের মতো অনুভূতি'—demonstrating strong understanding of Melville's introspective voice. However, some archaic formality is slightly diminished, and phrases like 'আমার থলিতে বিশেষ অর্থ ছিল না' could more elegantly capture the original's casual yet literary tone.
+
+</details>
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
@@ -52,44 +96,6 @@
 
 </details>
 
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
-
-**Model:** qwen3:4b
-**Score:** 🟠 6.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Bengali):**
-> আমি মনে করি, আপনি আফগানিস্তানে থাকেন। "কোন কোন উপায়ে আপনি এটা জানলেন?" আমি অবাক হয়ে জিজ্ঞেস করলাম। "কিছু না," তিনি নিজের মনে হাসি করে বললেন। "এখন কথা হেমোগ্লোবিনের। নিশ্চয়ই আপনি এই আমার আবিষ্কারের গুরুত্ব দেখেছেন?" "কেমিক্যাল দিক থেকে এটা আকর্ষণীয়, নিশ্চয়ই," আমি উত্তর দিলাম, "কিন্তু বাস্তবিক দিক থেকে—" "হ্যাঁ, বন্ধু, এটা গত কিছু বছরের মধ্যে সবচেয়ে প্রয়োগিক চিকিৎসা-আইনি আবিষ্কার। আপনি না দেখেছেন কি এটি রক্তের অবশেষের অবিভ্রান্ত পরীক্ষা দিতে পারে?"
-
-**Evaluator Feedback:**
-> The translation captures most of the meaning accurately, though some phrasings are awkward (e.g., 'আমি মনে করি, আপনি আফগানিস্তানে থাকেন' is passive/uncertain rather than the original's confident observation). The dialogue feels somewhat stilted and unnatural in Bengali, with grammatical constructions that don't fully match native speech patterns, particularly in the longer scientific passages.
-
-</details>
-
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
-
-**Model:** qwen3:14b
-**Score:** 🟠 6.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Bengali):**
-> আপনি আফগানিস্তানে ছিলেন, আমি বুঝতে পেলাম।" "আপনি কিভাবে জানলেন এটা?" আমি বিস্ময়ে জিজ্ঞাসা করলাম। "বাজে বাজে," তিনি নিজে হাসতে হাসতে বললেন। "এখনকার প্রশ্ন হিমোগ্লোবিন সম্পর্কে। নিশ্চয় আপনি আমার এই আবিষ্কারের গুরুত্ব দেখতে পাচ্ছেন?" "রসায়নিকভাবে নিশ্চয় এটি আকর্ষণীয়," আমি উত্তর দিলাম, "কিন্তু প্রায়োগিকভাবে—" "হাঁ, মানুষ, এটি বছরের পর বছর চিকিৎসা-আইনি ক্ষেত্রে সবচেয়ে প্রায়োগিক আবিষ্কার। আপনি কি দেখছেন না যে এটি আমাদের রক্তের দাগের জন্য ত্রুটিহীন পরীক্ষা দেয়?"
-
-**Evaluator Feedback:**
-> The translation captures most of the meaning accurately, including the key plot points and scientific terminology, but suffers from awkward phrasing in places (e.g., 'বাজে বাজে' is unclear, 'হাঁ, মানুষ' feels forced) and loses some of the Victorian-era formality and natural dialogue flow of the original. The technical terms are handled reasonably well, but the overall naturalness of Bengali speech is compromised.
-
-</details>
-
 
 ---
 
@@ -98,10 +104,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 0 | 0.0% |
-| 🟠 Acceptable (5-6) | 17 | 68.0% |
-| 🔴 Poor (3-4) | 7 | 28.0% |
-| ⚫ Failed (1-2) | 1 | 4.0% |
+| 🟡 Good (7-8) | 2 | 3.6% |
+| 🟠 Acceptable (5-6) | 28 | 50.9% |
+| 🔴 Poor (3-4) | 11 | 20.0% |
+| ⚫ Failed (1-2) | 14 | 25.5% |
 
 ---
 

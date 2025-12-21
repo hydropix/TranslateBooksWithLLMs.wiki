@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🔴 4.5/10 |
-| **Accuracy** | 5.5/10 |
-| **Fluency** | 4.6/10 |
+| **Average Score** | 🔴 4.3/10 |
+| **Accuracy** | 5.3/10 |
+| **Fluency** | 4.4/10 |
 | **Style** | 4.0/10 |
-| **Total Tests** | 25 |
-| **Best Model** | [qwen3:30b](../models/qwen3-30b) |
-| **Worst Model** | [qwen3:8b](../models/qwen3-8b) |
+| **Total Tests** | 55 |
+| **Best Model** | [gemma3:27b](../models/gemma3-27b) |
+| **Worst Model** | [llama3.2](../models/llama3-2) |
 
 ---
 
@@ -23,15 +23,59 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:27b](../models/gemma3-27b) | 🟠 6.2 | 7.2 | 6.2 | 6.0 |
+| [gemma3:12b](../models/gemma3-12b) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
 | [qwen3:30b](../models/qwen3-30b) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
 | [mistral-small:24b](../models/mistral-small-24b) | 🟠 5.4 | 6.4 | 5.4 | 4.8 |
+| [gemma3:4b](../models/gemma3-4b) | 🟠 5.4 | 6.4 | 5.4 | 5.0 |
+| [ministral-3](../models/ministral-3) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
 | [qwen3:14b](../models/qwen3-14b) | 🔴 4.8 | 5.8 | 4.8 | 4.2 |
 | [qwen3:4b](../models/qwen3-4b) | 🔴 4.0 | 4.8 | 4.2 | 3.4 |
 | [qwen3:8b](../models/qwen3-8b) | ⚫ 2.8 | 3.8 | 2.8 | 2.4 |
+| [llama3.1:8b](../models/llama3-1-8b) | ⚫ 1.4 | 2.0 | 1.4 | 1.2 |
+| [llama3.2](../models/llama3-2) | ⚫ 1.2 | 2.0 | 1.2 | 1.0 |
 
 ---
 
 ## Translation Examples
+
+### Pride and Prejudice (Jane Austen, 1813)
+
+**Model:** ministral-3
+**Score:** 🟡 7.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Tamil):**
+> உலகெங்கும் ஏற்றுக்கொள்ளப்பட்ட உண்மை ஒன்றுண்டு: ஒரு தனிமனிதன் நல்ல செல்வத்தைக் கொண்டிருக்கும்போது, அவன் திருமணம் செய்து கொள்ள வேண்டிய அவசியம் இருப்பதாகக் கருதப்படுகிறது. எவ்வளவு குறைவாகவோ அத்தனிமனிதனின் உணர்வுகள் அல்லது பார்வைகள் புதிய பகுதிக்கு வந்ததும் அறியப்படாவிட்டாலும், இந்த உண்மை அப்பகுதியைச் சுற்றியுள்ள குடும்பங்களின் மனங்களில் மிகவும் நிலையானதாகக் கருதப்படுகிறது. எனவே அவர்கள் மகள்களில் ஒருவருக்கு அவன் உரிமையாளாகக் கருதப்படுகிறான்.
+
+**Evaluator Feedback:**
+> The translation captures the core meaning and ironic tone effectively, preserving Austen's satirical commentary on marriage conventions. However, some phrasing feels slightly awkward in Tamil, and the elegant simplicity of the original's opening is somewhat diluted by more elaborate constructions.
+
+</details>
+
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
+
+**Model:** gemma3:27b
+**Score:** 🟡 7.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Tamil):**
+> “நீங்கள் ஆப்கானிஸ்தானுக்குச் சென்றிருக்கிறீர்கள் என்று நான் உணர்கிறேன்.” “இது எப்படி உங்களுக்குத் தெரியும்?” என்று நான் ஆச்சரியத்துடன் கேட்டேன். “பரவாயில்லை,” என்று அவர் சிரித்துக்கொண்டே கூறினார். “கேள்வி இப்போது ஹீமோகுளோபின் பற்றியது. இந்த எனது கண்டுபிடிப்பின் முக்கியத்துவத்தை நீங்கள் நிச்சயமாகப் புரிந்துகொள்கிறீர்கள் அல்லவா?” “இது வேதியியல் ரீதியாக சுவாரஸ்யமாக உள்ளது, சந்தேகமில்லை,” என்று நான் பதிலளித்தேன், “ஆனால் நடைமுறையில்—” “ஏய், மனிதரே, இது பல ஆண்டுகளாகக் கண்டறியப்பட்ட மிக முக்கியமான மருத
+
+**Evaluator Feedback:**
+> The translation accurately captures the meaning of the original dialogue, preserving key plot elements and character dynamics. However, some phrasing feels slightly formal or awkward in Tamil (e.g., 'என்று நான் உணர்கிறேன்' is more formal than Holmes's casual observation), and the conversational flow could be more natural, particularly in maintaining the rapid-fire exchange and Holmes's characteristic arrogance.
+
+</details>
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
@@ -52,44 +96,6 @@
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
-
-**Model:** qwen3:30b
-**Score:** 🟠 6.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Tamil):**
-> ஒரு செல்வச் சிங்கில் ஆண் ஒருவன் மனைவியைத் தேடுவது என்பது உலகமெங்கும் உறுதியாக ஏற்றுக்கொள்ளப்பட்ட உண்மையாகும். அவன் புதிதாக ஒரு குடியிருப்பில் வந்திருக்கும்போது அவனுடைய உணர்வுகளைப் பற்றி யாரும் அறியாதிருந்தாலும், அந்த உண்மை அங்குள்ள குடும்பங்களின் மனதில் உறுதியாக பதிந்திருப்பதால், அவனை அவர்களுடைய மகள்களில் ஒருத்தியின் தகுதியான கணவனாக கருதுகிறார்கள்.
-
-**Evaluator Feedback:**
-> The translation captures the core meaning and ironic premise but loses some of Austen's satirical edge and the elegant paradox of 'rightful property.' The phrasing is somewhat awkward and doesn't flow as naturally as the original, with 'தகுதியான கணவனாக' (worthy husband) diluting the biting irony of treating women as possessions.
-
-</details>
-
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
-
-**Model:** qwen3:30b
-**Score:** 🟠 6.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Tamil):**
-> "நீங்கள் அப்கானிஸ்தானத்தில் இருந்திருக்கிறீர்கள், என்று நான் உணர்கிறேன்." "எப்படி அதை அறிந்தீர்கள்?" என்று நான் ஆச்சரியத்துடன் கேட்டேன். "கவலைப்படாதீர்கள்," என்று அவர் தன்னை மட்டும் குனிந்து சிரித்தபடி சொன்னார். "இப்போது கேள்வி ஹீமோகிளோபினைப் பற்றியது. எனது கண்டுபிடிப்பின் முக்கியத்துவத்தை உங்களுக்குத் தெரியுமா?" "இது வேதியியலில் ஆர்வமூட்டும் விஷயம், உண்மையில்," நான் பதிலளித்தேன், "ஆனால் உண்மையான பயன்பாட்டில்—" "என்னைப் பார், மனிதனே, இது பல வருடங்களாக இருந்த மருத்துவ-சட்ட ரீதியான மிகச்சிறந்த கண்
-
-**Evaluator Feedback:**
-> The translation captures most of the meaning accurately, though some phrases like 'தன்னை மட்டும் குனிந்து சிரித்தபடி' (bending only to himself while laughing) misrepresents 'chuckling to himself.' The dialogue reads somewhat stiffly in Tamil with occasional awkward constructions that don't flow naturally, and the Victorian-era conversational tone and Holmes's characteristic intellectual arrogance are partially diluted by the translation choices.
-
-</details>
-
 
 ---
 
@@ -98,10 +104,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 0 | 0.0% |
-| 🟠 Acceptable (5-6) | 16 | 64.0% |
-| 🔴 Poor (3-4) | 6 | 24.0% |
-| ⚫ Failed (1-2) | 3 | 12.0% |
+| 🟡 Good (7-8) | 2 | 3.6% |
+| 🟠 Acceptable (5-6) | 32 | 58.2% |
+| 🔴 Poor (3-4) | 8 | 14.5% |
+| ⚫ Failed (1-2) | 13 | 23.6% |
 
 ---
 

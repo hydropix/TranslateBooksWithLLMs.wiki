@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.3/10 |
-| **Accuracy** | 6.3/10 |
-| **Fluency** | 5.3/10 |
-| **Style** | 5.0/10 |
-| **Total Tests** | 25 |
-| **Best Model** | [qwen3:30b](../models/qwen3-30b) |
-| **Worst Model** | [qwen3:8b](../models/qwen3-8b) |
+| **Average Score** | 🟠 5.2/10 |
+| **Accuracy** | 6.1/10 |
+| **Fluency** | 5.2/10 |
+| **Style** | 4.9/10 |
+| **Total Tests** | 55 |
+| **Best Model** | [gemma3:27b](../models/gemma3-27b) |
+| **Worst Model** | [llama3.2](../models/llama3-2) |
 
 ---
 
@@ -23,11 +23,17 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:27b](../models/gemma3-27b) | 🟠 6.8 | 7.8 | 6.8 | 6.6 |
 | [qwen3:30b](../models/qwen3-30b) | 🟠 6.4 | 7.2 | 6.4 | 6.2 |
+| [gemma3:12b](../models/gemma3-12b) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
 | [mistral-small:24b](../models/mistral-small-24b) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
 | [qwen3:4b](../models/qwen3-4b) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
+| [gemma3:4b](../models/gemma3-4b) | 🟠 5.4 | 6.4 | 5.4 | 5.0 |
 | [qwen3:14b](../models/qwen3-14b) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
+| [ministral-3](../models/ministral-3) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
 | [qwen3:8b](../models/qwen3-8b) | 🔴 4.0 | 5.0 | 4.0 | 3.4 |
+| [llama3.1:8b](../models/llama3-1-8b) | 🔴 3.8 | 4.8 | 3.8 | 3.4 |
+| [llama3.2](../models/llama3-2) | ⚫ 2.6 | 3.4 | 2.6 | 2.6 |
 
 ---
 
@@ -71,10 +77,10 @@
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** qwen3:4b
-**Score:** 🟠 6.0/10
+**Model:** gemma3:12b
+**Score:** 🟡 7.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -83,10 +89,10 @@
 > 
 
 **Translation (Hindi):**
-> सभी लोगों द्वारा सार्वजनिक रूप से स्वीकृत एक सत्य है कि एक धनवान अकेला व्यक्ति को पत्नी की ज़रूरत होती है। हालांकि, उस व्यक्ति के पहले स्थानीय क्षेत्र में प्रवेश करते हुए उसके मन के भाव या राय कितने भी अज्ञात हों, यह सत्य स्थानीय परिवारों के मन में इतना स्थायी है कि उसे उनकी किसी एक लड़की का विवाह साथी माना जाता है।
+> "मुझे लगता है कि आप अफ़ग़ानिस्तान में रहे हैं।" मैंने आश्चर्य से पूछा, “पृथ्वी पर आपको कैसे पता चला?” “कोई बात नहीं,” उसने खुद से हँसते हुए कहा। “अब सवाल है हीमोग्लोबिन का। क्या आपको निश्चित रूप से मेरे इस खोज का महत्व समझ में आता है?” मैंने जवाब दिया, “यह निस्संदेह रासायनिक रूप से दिलचस्प है, लेकिन व्यावहारिक रूप से—" “अरे भाई, यह वर्षों में सबसे व्यावहारिक चिकित्सा-कानूनी खोज है। क्या आपको यह समझ में नहीं आता कि यह हमें रक्त के धब्बों के लिए एक अचूक परीक्षण प्रदान करता है?”
 
 **Evaluator Feedback:**
-> The translation captures the core meaning and ironic premise but loses some nuance in the opening declaration's universality and the property metaphor. The Hindi phrasing is somewhat awkward ('विवाह साथी' is imprecise for 'property'), and the elegant irony of the original is diluted by more literal, less flowing prose.
+> The translation accurately conveys the meaning and preserves the deductive dialogue between Holmes and Watson, though some phrasing feels slightly stiff and the conversational flow could be more natural. The character voices and Victorian-era formality are reasonably maintained, but minor awkwardness in sentence construction slightly diminishes the reading experience.
 
 </details>
 
@@ -98,10 +104,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 2 | 8.0% |
-| 🟠 Acceptable (5-6) | 20 | 80.0% |
-| 🔴 Poor (3-4) | 2 | 8.0% |
-| ⚫ Failed (1-2) | 1 | 4.0% |
+| 🟡 Good (7-8) | 8 | 14.5% |
+| 🟠 Acceptable (5-6) | 34 | 61.8% |
+| 🔴 Poor (3-4) | 9 | 16.4% |
+| ⚫ Failed (1-2) | 4 | 7.3% |
 
 ---
 

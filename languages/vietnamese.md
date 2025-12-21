@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.3/10 |
-| **Accuracy** | 7.2/10 |
-| **Fluency** | 6.3/10 |
-| **Style** | 6.1/10 |
-| **Total Tests** | 25 |
-| **Best Model** | [qwen3:30b](../models/qwen3-30b) |
-| **Worst Model** | [qwen3:14b](../models/qwen3-14b) |
+| **Average Score** | 🟠 6.1/10 |
+| **Accuracy** | 7.0/10 |
+| **Fluency** | 6.1/10 |
+| **Style** | 5.8/10 |
+| **Total Tests** | 55 |
+| **Best Model** | [gemma3:27b](../models/gemma3-27b) |
+| **Worst Model** | [llama3.2](../models/llama3-2) |
 
 ---
 
@@ -23,11 +23,17 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:27b](../models/gemma3-27b) | 🟠 6.8 | 7.8 | 6.8 | 6.8 |
 | [qwen3:30b](../models/qwen3-30b) | 🟠 6.6 | 7.4 | 6.6 | 6.6 |
 | [mistral-small:24b](../models/mistral-small-24b) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
+| [gemma3:12b](../models/gemma3-12b) | 🟠 6.4 | 7.2 | 6.4 | 5.8 |
 | [qwen3:8b](../models/qwen3-8b) | 🟠 6.2 | 7.2 | 6.2 | 6.0 |
+| [gemma3:4b](../models/gemma3-4b) | 🟠 6.2 | 7.0 | 6.2 | 6.0 |
 | [qwen3:4b](../models/qwen3-4b) | 🟠 6.0 | 7.0 | 6.0 | 5.6 |
 | [qwen3:14b](../models/qwen3-14b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
+| [ministral-3](../models/ministral-3) | 🟠 5.8 | 6.8 | 5.8 | 5.4 |
+| [llama3.1:8b](../models/llama3-1-8b) | 🟠 5.4 | 6.2 | 5.4 | 5.0 |
+| [llama3.2](../models/llama3-2) | 🔴 4.8 | 5.8 | 4.8 | 4.2 |
 
 ---
 
@@ -98,9 +104,9 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 8 | 32.0% |
-| 🟠 Acceptable (5-6) | 17 | 68.0% |
-| 🔴 Poor (3-4) | 0 | 0.0% |
+| 🟡 Good (7-8) | 17 | 30.9% |
+| 🟠 Acceptable (5-6) | 36 | 65.5% |
+| 🔴 Poor (3-4) | 2 | 3.6% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

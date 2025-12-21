@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.2/10 |
-| **Accuracy** | 7.7/10 |
-| **Fluency** | 7.1/10 |
-| **Style** | 6.8/10 |
-| **Total Tests** | 25 |
+| **Average Score** | 🟠 6.7/10 |
+| **Accuracy** | 7.2/10 |
+| **Fluency** | 6.7/10 |
+| **Style** | 6.3/10 |
+| **Total Tests** | 55 |
 | **Best Model** | [mistral-small:24b](../models/mistral-small-24b) |
-| **Worst Model** | [qwen3:4b](../models/qwen3-4b) |
+| **Worst Model** | [llama3.2](../models/llama3-2) |
 
 ---
 
@@ -24,10 +24,16 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [mistral-small:24b](../models/mistral-small-24b) | 🟡 7.8 | 8.2 | 7.6 | 7.8 |
+| [gemma3:12b](../models/gemma3-12b) | 🟡 7.4 | 7.8 | 7.6 | 7.0 |
+| [gemma3:27b](../models/gemma3-27b) | 🟡 7.4 | 7.4 | 7.6 | 7.0 |
 | [qwen3:14b](../models/qwen3-14b) | 🟡 7.2 | 7.8 | 7.2 | 6.8 |
 | [qwen3:30b](../models/qwen3-30b) | 🟡 7.2 | 7.8 | 7.2 | 6.8 |
+| [ministral-3](../models/ministral-3) | 🟡 7.2 | 7.4 | 7.2 | 6.6 |
 | [qwen3:8b](../models/qwen3-8b) | 🟡 7.0 | 7.4 | 7.0 | 6.4 |
 | [qwen3:4b](../models/qwen3-4b) | 🟠 6.8 | 7.4 | 6.6 | 6.4 |
+| [gemma3:4b](../models/gemma3-4b) | 🟠 6.6 | 7.2 | 6.6 | 5.8 |
+| [llama3.1:8b](../models/llama3-1-8b) | 🟠 5.2 | 6.0 | 5.2 | 5.2 |
+| [llama3.2](../models/llama3-2) | 🔴 4.2 | 5.2 | 4.2 | 4.0 |
 
 ---
 
@@ -54,6 +60,25 @@
 
 ### Walden (Henry David Thoreau, 1854)
 
+**Model:** gemma3:27b
+**Score:** 🟢 9.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (French):**
+> Je suis allé dans les bois parce que je désirais vivre délibérément, affronter uniquement les faits essentiels de la vie et voir si je ne pouvais apprendre ce qu’elle avait à m’enseigner, afin de ne pas découvrir, au moment de mourir, que je n’avais pas vécu. Je ne voulais pas vivre une vie sans substance, car vivre est si précieux ; je ne voulais pas non plus me résigner, à moins que cela ne soit absolument nécessaire. Je voulais vivre intensément et extraire toute la moelle de la vie.
+
+**Evaluator Feedback:**
+> The translation faithfully preserves Thoreau's meaning and philosophical intent with excellent accuracy. The French flows naturally and reads as genuine philosophical prose, though 'une vie sans substance' slightly softens the original's 'what was not life,' and 'vivre intensément' is somewhat more conventional than the vivid 'live deep' metaphor.
+
+</details>
+
+### Walden (Henry David Thoreau, 1854)
+
 **Model:** qwen3:4b
 **Score:** 🟡 8.0/10
 
@@ -71,25 +96,6 @@
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
-
-**Model:** qwen3:8b
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (French):**
-> Il est une vérité universellement reconnue, que tout homme célibataire en possession d'une bonne fortune doit nécessairement épouser une femme. Quel que soit le peu de connaissance que l'on ait des sentiments ou des opinions de cet homme lorsqu'il entre dans une communauté, cette vérité est si bien ancrée dans l'esprit des familles voisines qu'on le considère comme la propriété légitime d'une ou l'autre de leurs filles.
-
-**Evaluator Feedback:**
-> The translation accurately preserves the meaning and ironic tone of Austen's opening, with natural French phrasing. Minor stylistic adjustments ('nécessairement' adds slight emphasis not in original; 'communauté' is less precise than 'neighbourhood') prevent a perfect score, but the overall effect remains faithful and readable.
-
-</details>
-
 
 ---
 
@@ -97,10 +103,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 1 | 4.0% |
-| 🟡 Good (7-8) | 19 | 76.0% |
-| 🟠 Acceptable (5-6) | 5 | 20.0% |
-| 🔴 Poor (3-4) | 0 | 0.0% |
+| 🟢 Excellent (9-10) | 2 | 3.6% |
+| 🟡 Good (7-8) | 34 | 61.8% |
+| 🟠 Acceptable (5-6) | 13 | 23.6% |
+| 🔴 Poor (3-4) | 6 | 10.9% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---
