@@ -14,8 +14,8 @@
 | **Fluency** | 4.6/10 |
 | **Style** | 4.0/10 |
 | **Total Tests** | 25 |
-| **Best Model** | [qwen3:30b](../models/qwen3-30b.md) |
-| **Worst Model** | [qwen3:8b](../models/qwen3-8b.md) |
+| **Best Model** | [qwen3:30b](../models/qwen3-30b) |
+| **Worst Model** | [qwen3:8b](../models/qwen3-8b) |
 
 ---
 
@@ -23,11 +23,11 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [qwen3:30b](../models/qwen3-30b.md) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
-| [mistral-small:24b](../models/mistral-small-24b.md) | 🟠 5.4 | 6.4 | 5.4 | 4.8 |
-| [qwen3:14b](../models/qwen3-14b.md) | 🔴 4.8 | 5.8 | 4.8 | 4.2 |
-| [qwen3:4b](../models/qwen3-4b.md) | 🔴 4.0 | 4.8 | 4.2 | 3.4 |
-| [qwen3:8b](../models/qwen3-8b.md) | ⚫ 2.8 | 3.8 | 2.8 | 2.4 |
+| [qwen3:30b](../models/qwen3-30b) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
+| [mistral-small:24b](../models/mistral-small-24b) | 🟠 5.4 | 6.4 | 5.4 | 4.8 |
+| [qwen3:14b](../models/qwen3-14b) | 🔴 4.8 | 5.8 | 4.8 | 4.2 |
+| [qwen3:4b](../models/qwen3-4b) | 🔴 4.0 | 4.8 | 4.2 | 3.4 |
+| [qwen3:8b](../models/qwen3-8b) | ⚫ 2.8 | 3.8 | 2.8 | 2.4 |
 
 ---
 
@@ -105,4 +105,4 @@
 
 ---
 
-[< Back to Home](../Home.md) | [All Languages](../All-Languages.md)
+[< Back to Home](../Home) | [All Languages](../All-Languages)

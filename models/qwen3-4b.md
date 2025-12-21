@@ -14,8 +14,8 @@
 | **Style** | 5.5/10 |
 | **Languages Tested** | 19 |
 | **Total Translations** | 95 |
-| **Best Language** | [Chinese (Traditional)](../languages/chinese-traditional.md) (7.8) |
-| **Worst Language** | [Hebrew](../languages/hebrew.md) (3.0) |
+| **Best Language** | [Chinese (Traditional)](../languages/chinese-traditional) (7.8) |
+| **Worst Language** | [Hebrew](../languages/hebrew) (3.0) |
 
 ---
 
@@ -25,41 +25,41 @@
 
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
-| 1 | [Chinese (Traditional)](../languages/chinese-traditional.md) | 🟡 7.8 | 8.0 | 7.4 | 7.8 |
-| 2 | [Chinese (Simplified)](../languages/chinese-simplified.md) | 🟡 7.4 | 7.6 | 7.2 | 7.0 |
-| 3 | [French](../languages/french.md) | 🟠 6.8 | 7.4 | 6.6 | 6.4 |
-| 4 | [Spanish](../languages/spanish.md) | 🟠 6.8 | 7.6 | 6.6 | 6.6 |
-| 5 | [Italian](../languages/italian.md) | 🟠 6.8 | 7.4 | 6.8 | 6.2 |
-| 6 | [Portuguese](../languages/portuguese.md) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
-| 7 | [German](../languages/german.md) | 🟠 6.2 | 6.8 | 5.8 | 5.8 |
-| 8 | [Vietnamese](../languages/vietnamese.md) | 🟠 6.0 | 7.0 | 6.0 | 5.6 |
-| 9 | [Thai](../languages/thai.md) | 🟠 6.0 | 6.8 | 6.0 | 5.6 |
-| 10 | [Russian](../languages/russian.md) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
+| 1 | [Chinese (Traditional)](../languages/chinese-traditional) | 🟡 7.8 | 8.0 | 7.4 | 7.8 |
+| 2 | [Chinese (Simplified)](../languages/chinese-simplified) | 🟡 7.4 | 7.6 | 7.2 | 7.0 |
+| 3 | [French](../languages/french) | 🟠 6.8 | 7.4 | 6.6 | 6.4 |
+| 4 | [Spanish](../languages/spanish) | 🟠 6.8 | 7.6 | 6.6 | 6.6 |
+| 5 | [Italian](../languages/italian) | 🟠 6.8 | 7.4 | 6.8 | 6.2 |
+| 6 | [Portuguese](../languages/portuguese) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
+| 7 | [German](../languages/german) | 🟠 6.2 | 6.8 | 5.8 | 5.8 |
+| 8 | [Vietnamese](../languages/vietnamese) | 🟠 6.0 | 7.0 | 6.0 | 5.6 |
+| 9 | [Thai](../languages/thai) | 🟠 6.0 | 6.8 | 6.0 | 5.6 |
+| 10 | [Russian](../languages/russian) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
 
 <details>
 <summary>View all 19 languages</summary>
 
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
-| 1 | [Chinese (Traditional)](../languages/chinese-traditional.md) | 🟡 7.8 | 8.0 | 7.4 | 7.8 |
-| 2 | [Chinese (Simplified)](../languages/chinese-simplified.md) | 🟡 7.4 | 7.6 | 7.2 | 7.0 |
-| 3 | [French](../languages/french.md) | 🟠 6.8 | 7.4 | 6.6 | 6.4 |
-| 4 | [Spanish](../languages/spanish.md) | 🟠 6.8 | 7.6 | 6.6 | 6.6 |
-| 5 | [Italian](../languages/italian.md) | 🟠 6.8 | 7.4 | 6.8 | 6.2 |
-| 6 | [Portuguese](../languages/portuguese.md) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
-| 7 | [German](../languages/german.md) | 🟠 6.2 | 6.8 | 5.8 | 5.8 |
-| 8 | [Vietnamese](../languages/vietnamese.md) | 🟠 6.0 | 7.0 | 6.0 | 5.6 |
-| 9 | [Thai](../languages/thai.md) | 🟠 6.0 | 6.8 | 6.0 | 5.6 |
-| 10 | [Russian](../languages/russian.md) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
-| 11 | [Polish](../languages/polish.md) | 🟠 5.6 | 6.6 | 5.6 | 5.4 |
-| 12 | [Japanese](../languages/japanese.md) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
-| 13 | [Korean](../languages/korean.md) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
-| 14 | [Arabic](../languages/arabic.md) | 🟠 5.6 | 6.6 | 5.4 | 5.4 |
-| 15 | [Hindi](../languages/hindi.md) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
-| 16 | [Bengali](../languages/bengali.md) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
-| 17 | [Ukrainian](../languages/ukrainian.md) | 🟠 5.2 | 6.2 | 5.2 | 4.6 |
-| 18 | [Tamil](../languages/tamil.md) | 🔴 4.0 | 4.8 | 4.2 | 3.4 |
-| 19 | [Hebrew](../languages/hebrew.md) | 🔴 3.0 | 4.0 | 3.0 | 2.8 |
+| 1 | [Chinese (Traditional)](../languages/chinese-traditional) | 🟡 7.8 | 8.0 | 7.4 | 7.8 |
+| 2 | [Chinese (Simplified)](../languages/chinese-simplified) | 🟡 7.4 | 7.6 | 7.2 | 7.0 |
+| 3 | [French](../languages/french) | 🟠 6.8 | 7.4 | 6.6 | 6.4 |
+| 4 | [Spanish](../languages/spanish) | 🟠 6.8 | 7.6 | 6.6 | 6.6 |
+| 5 | [Italian](../languages/italian) | 🟠 6.8 | 7.4 | 6.8 | 6.2 |
+| 6 | [Portuguese](../languages/portuguese) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
+| 7 | [German](../languages/german) | 🟠 6.2 | 6.8 | 5.8 | 5.8 |
+| 8 | [Vietnamese](../languages/vietnamese) | 🟠 6.0 | 7.0 | 6.0 | 5.6 |
+| 9 | [Thai](../languages/thai) | 🟠 6.0 | 6.8 | 6.0 | 5.6 |
+| 10 | [Russian](../languages/russian) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
+| 11 | [Polish](../languages/polish) | 🟠 5.6 | 6.6 | 5.6 | 5.4 |
+| 12 | [Japanese](../languages/japanese) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
+| 13 | [Korean](../languages/korean) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
+| 14 | [Arabic](../languages/arabic) | 🟠 5.6 | 6.6 | 5.4 | 5.4 |
+| 15 | [Hindi](../languages/hindi) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
+| 16 | [Bengali](../languages/bengali) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
+| 17 | [Ukrainian](../languages/ukrainian) | 🟠 5.2 | 6.2 | 5.2 | 4.6 |
+| 18 | [Tamil](../languages/tamil) | 🔴 4.0 | 4.8 | 4.2 | 3.4 |
+| 19 | [Hebrew](../languages/hebrew) | 🔴 3.0 | 4.0 | 3.0 | 2.8 |
 
 </details>
 
@@ -71,15 +71,15 @@
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Chinese (Traditional)](../languages/chinese-traditional.md) | 🟡 7.8 | 8.0 | 7.4 | 7.8 |
-| [Chinese (Simplified)](../languages/chinese-simplified.md) | 🟡 7.4 | 7.6 | 7.2 | 7.0 |
-| [Vietnamese](../languages/vietnamese.md) | 🟠 6.0 | 7.0 | 6.0 | 5.6 |
-| [Thai](../languages/thai.md) | 🟠 6.0 | 6.8 | 6.0 | 5.6 |
-| [Japanese](../languages/japanese.md) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
-| [Korean](../languages/korean.md) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
-| [Hindi](../languages/hindi.md) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
-| [Bengali](../languages/bengali.md) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
-| [Tamil](../languages/tamil.md) | 🔴 4.0 | 4.8 | 4.2 | 3.4 |
+| [Chinese (Traditional)](../languages/chinese-traditional) | 🟡 7.8 | 8.0 | 7.4 | 7.8 |
+| [Chinese (Simplified)](../languages/chinese-simplified) | 🟡 7.4 | 7.6 | 7.2 | 7.0 |
+| [Vietnamese](../languages/vietnamese) | 🟠 6.0 | 7.0 | 6.0 | 5.6 |
+| [Thai](../languages/thai) | 🟠 6.0 | 6.8 | 6.0 | 5.6 |
+| [Japanese](../languages/japanese) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
+| [Korean](../languages/korean) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
+| [Hindi](../languages/hindi) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
+| [Bengali](../languages/bengali) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
+| [Tamil](../languages/tamil) | 🔴 4.0 | 4.8 | 4.2 | 3.4 |
 
 **Category Average:** 🟠 5.9
 
@@ -87,12 +87,12 @@
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [French](../languages/french.md) | 🟠 6.8 | 7.4 | 6.6 | 6.4 |
-| [Spanish](../languages/spanish.md) | 🟠 6.8 | 7.6 | 6.6 | 6.6 |
-| [Italian](../languages/italian.md) | 🟠 6.8 | 7.4 | 6.8 | 6.2 |
-| [Portuguese](../languages/portuguese.md) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
-| [German](../languages/german.md) | 🟠 6.2 | 6.8 | 5.8 | 5.8 |
-| [Polish](../languages/polish.md) | 🟠 5.6 | 6.6 | 5.6 | 5.4 |
+| [French](../languages/french) | 🟠 6.8 | 7.4 | 6.6 | 6.4 |
+| [Spanish](../languages/spanish) | 🟠 6.8 | 7.6 | 6.6 | 6.6 |
+| [Italian](../languages/italian) | 🟠 6.8 | 7.4 | 6.8 | 6.2 |
+| [Portuguese](../languages/portuguese) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
+| [German](../languages/german) | 🟠 6.2 | 6.8 | 5.8 | 5.8 |
+| [Polish](../languages/polish) | 🟠 5.6 | 6.6 | 5.6 | 5.4 |
 
 **Category Average:** 🟠 6.5
 
@@ -100,8 +100,8 @@
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Russian](../languages/russian.md) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
-| [Ukrainian](../languages/ukrainian.md) | 🟠 5.2 | 6.2 | 5.2 | 4.6 |
+| [Russian](../languages/russian) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
+| [Ukrainian](../languages/ukrainian) | 🟠 5.2 | 6.2 | 5.2 | 4.6 |
 
 **Category Average:** 🟠 5.5
 
@@ -109,8 +109,8 @@
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Arabic](../languages/arabic.md) | 🟠 5.6 | 6.6 | 5.4 | 5.4 |
-| [Hebrew](../languages/hebrew.md) | 🔴 3.0 | 4.0 | 3.0 | 2.8 |
+| [Arabic](../languages/arabic) | 🟠 5.6 | 6.6 | 5.4 | 5.4 |
+| [Hebrew](../languages/hebrew) | 🔴 3.0 | 4.0 | 3.0 | 2.8 |
 
 **Category Average:** 🔴 4.3
 
@@ -178,4 +178,4 @@
 
 ---
 
-[< Back to Home](../Home.md) | [All Models](../All-Models.md)
+[< Back to Home](../Home) | [All Models](../All-Models)
