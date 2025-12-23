@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.6/10 |
-| **Accuracy** | 6.5/10 |
-| **Fluency** | 5.6/10 |
-| **Style** | 5.4/10 |
-| **Total Tests** | 55 |
+| **Average Score** | 🟠 5.7/10 |
+| **Accuracy** | 6.6/10 |
+| **Fluency** | 5.7/10 |
+| **Style** | 5.5/10 |
+| **Total Tests** | 60 |
 | **Best Model** | [gemma3:12b](../models/gemma3-12b) |
 | **Worst Model** | [llama3.2](../models/llama3-2) |
 
@@ -24,6 +24,7 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [gemma3:12b](../models/gemma3-12b) | 🟠 6.8 | 7.6 | 6.6 | 6.8 |
+| [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) | 🟠 6.6 | 7.4 | 6.4 | 6.6 |
 | [gemma3:27b](../models/gemma3-27b) | 🟠 6.6 | 7.4 | 6.4 | 6.6 |
 | [qwen3:30b](../models/qwen3-30b) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
 | [qwen3:4b](../models/qwen3-4b) | 🟠 6.0 | 6.8 | 6.0 | 5.6 |
@@ -38,6 +39,25 @@
 ---
 
 ## Translation Examples
+
+### Pride and Prejudice (Jane Austen, 1813)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Thai):**
+> เป็นที่ทราบกันโดยทั่วไปว่า สุภาพบุรุษผู้หนึ่งซึ่งมีทรัพย์สินสมบูรณ์ ย่อมต้องการภรรยาอย่างหลีกเลี่ยงไม่ได้ แม้ว่าความรู้สึกหรือความคิดเห็นของสุภาพบุรุษผู้นั้นจะไม่เป็นที่รู้จักมากนักเมื่อเพิ่งเข้ามาในละแวกนั้นก็ตาม ความจริงข้อนี้ฝังรากลึกอยู่ในจิตใจของครอบครัวโดยรอบ จนถือกันว่าเขาเป็นสมบัติที่ชอบธรรมของบุตรีคนใดคนหนึ่งในครอบครัวเหล่านั้น
+
+**Evaluator Feedback:**
+> The translation accurately captures the meaning and ironic tone of Austen's opening, with appropriate formal Thai vocabulary and structure. Minor fluency issues arise from the complex sentence construction, though the irony and social commentary remain well-preserved in the target language.
+
+</details>
 
 ### Walden (Henry David Thoreau, 1854)
 
@@ -77,25 +97,6 @@
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
-
-**Model:** qwen3:4b
-**Score:** 🟡 7.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Thai):**
-> เป็นความจริงที่ทุกคนรับรู้อย่างแพร่หลายว่า ชายหนุ่มที่มีทรัพย์สินมากมาย ต้องหาภรรยา ไม่ว่าเขาจะมีความคิดหรือความเห็นอย่างไรเมื่อเข้ามาอยู่ในชุมชนครั้งแรก ความจริงนี้ก็ถูกตั้งอยู่ในความคิดของครอบครัวรอบข้างอย่างลึกซึ้ง จนถือว่าเป็นของลูกสาวคนหนึ่งหรือคนอื่นในหมู่พวกเขา
-
-**Evaluator Feedback:**
-> The translation captures the core meaning accurately, though some nuances of Austen's ironic voice are softened. The phrase 'ต้องหาภรรยา' (must seek a wife) is more direct than the original's subtle irony, and 'ของลูกสาวคนหนึ่ง' (property of one daughter) loses the satirical edge of 'rightful property.' The Thai reads naturally but lacks the formal, witty tone characteristic of Austen's opening.
-
-</details>
-
 
 ---
 
@@ -104,10 +105,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 12 | 21.8% |
-| 🟠 Acceptable (5-6) | 37 | 67.3% |
-| 🔴 Poor (3-4) | 3 | 5.5% |
-| ⚫ Failed (1-2) | 3 | 5.5% |
+| 🟡 Good (7-8) | 14 | 23.3% |
+| 🟠 Acceptable (5-6) | 40 | 66.7% |
+| 🔴 Poor (3-4) | 3 | 5.0% |
+| ⚫ Failed (1-2) | 3 | 5.0% |
 
 ---
 

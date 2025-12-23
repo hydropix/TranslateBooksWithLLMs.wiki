@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.3/10 |
+| **Average Score** | 🟠 5.4/10 |
 | **Accuracy** | 6.0/10 |
-| **Fluency** | 5.3/10 |
-| **Style** | 4.7/10 |
-| **Total Tests** | 55 |
+| **Fluency** | 5.4/10 |
+| **Style** | 4.8/10 |
+| **Total Tests** | 60 |
 | **Best Model** | [gemma3:27b](../models/gemma3-27b) |
 | **Worst Model** | [llama3.2](../models/llama3-2) |
 
@@ -24,6 +24,7 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [gemma3:27b](../models/gemma3-27b) | 🟡 7.4 | 7.6 | 7.4 | 6.8 |
+| [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) | 🟠 6.4 | 6.6 | 6.4 | 5.6 |
 | [mistral-small:24b](../models/mistral-small-24b) | 🟠 6.4 | 7.0 | 6.4 | 5.6 |
 | [qwen3:30b](../models/qwen3-30b) | 🟠 6.0 | 6.8 | 6.2 | 5.6 |
 | [ministral-3](../models/ministral-3) | 🟠 6.0 | 6.8 | 6.0 | 5.4 |
@@ -38,6 +39,29 @@
 ---
 
 ## Translation Examples
+
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Japanese):**
+> 「アフガニスタンへ行かれたことがあるようですね」
+「一体、どうしてそれがわかるのですか」と私は驚いて尋ねた。
+彼は楽しげに笑いながら、「気にしないでください」と言った。「今重要なのはヘモグロビンについてです。私のこの発見の意義がおわかりでしょうか？」
+「化学的には面白い発見でしょう。しかし、実際には――」
+「いいえ、これは長年の間でもっとも実用的な法医学上の発見です。血痕の有無を確実に判別できるということが、わかっていないのですか？」
+
+**Evaluator Feedback:**
+> The translation accurately conveys the meaning and dialogue flow of the original, with proper preservation of Holmes's deductive confidence and Watson's astonishment. Minor stylistic adjustments (「気にしないでください」 is slightly more formal than the casual dismissal of the original) and slight shifts in emphasis prevent a perfect score, but overall it captures the Victorian-era detective fiction tone effectively.
+
+</details>
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
@@ -81,25 +105,6 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** qwen3:4b
-**Score:** 🟡 7.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Japanese):**
-> 私は森林へ赴いたのは、意図的に生き、人生の本質的な事実にのみ向き合い、その教えを学べるかを試み、死ぬ際には生きられなかったと気づかないようにするためだった。生きる価値のないものを生きることを望んでいなかった。生きることは非常に貴重であり、必要でない限り諦めを実践することも望んでいなかった。私は深く生き、人生の骨髄を全て吸い出すことを望んでいた。
-
-**Evaluator Feedback:**
-> The translation captures the philosophical meaning and core ideas effectively, though some nuances of Thoreau's rhythmic prose are lost. The Japanese reads somewhat formally and occasionally awkwardly (e.g., 「生きる価値のないものを生きることを望んでいなかった」), where more natural phrasing could enhance fluency while maintaining the meditative tone.
-
-</details>
-
 
 ---
 
@@ -108,10 +113,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 9 | 16.4% |
-| 🟠 Acceptable (5-6) | 34 | 61.8% |
-| 🔴 Poor (3-4) | 6 | 10.9% |
-| ⚫ Failed (1-2) | 6 | 10.9% |
+| 🟡 Good (7-8) | 12 | 20.0% |
+| 🟠 Acceptable (5-6) | 35 | 58.3% |
+| 🔴 Poor (3-4) | 7 | 11.7% |
+| ⚫ Failed (1-2) | 6 | 10.0% |
 
 ---
 

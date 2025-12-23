@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.1/10 |
-| **Accuracy** | 7.0/10 |
+| **Average Score** | 🟠 6.2/10 |
+| **Accuracy** | 7.1/10 |
 | **Fluency** | 6.1/10 |
-| **Style** | 5.8/10 |
-| **Total Tests** | 55 |
-| **Best Model** | [gemma3:27b](../models/gemma3-27b) |
+| **Style** | 5.9/10 |
+| **Total Tests** | 60 |
+| **Best Model** | [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) |
 | **Worst Model** | [llama3.2](../models/llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) | 🟡 7.0 | 7.8 | 6.8 | 6.8 |
 | [gemma3:27b](../models/gemma3-27b) | 🟠 6.8 | 7.8 | 6.8 | 6.8 |
 | [qwen3:30b](../models/qwen3-30b) | 🟠 6.6 | 7.4 | 6.6 | 6.6 |
 | [mistral-small:24b](../models/mistral-small-24b) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
@@ -38,6 +39,25 @@
 ---
 
 ## Translation Examples
+
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Vietnamese):**
+> Căn phòng tràn ngập hương thơm nồng nàn của hoa hồng, và khi làn gió mùa hè nhẹ thoảng qua giữa những hàng cây trong vườn, hương lilac đậm đặc lan vào qua cánh cửa mở, hoặc hương thơm dịu dàng hơn của bụi hồng dại nở rộ. Từ góc chiếc đi-van bọc túi yên ngựa Ba Tư nơi ông đang nằm, hút thuốc lá không kể xiết như thường lệ, Lord Henry Wotton vừa vặn có thể thoáng thấy ánh vàng óng ả của những bông hoa cây me tây, ngọt ngào như mật ong.
+
+**Evaluator Feedback:**
+> The translation captures the sensory richness and aesthetic qualities of Wilde's prose effectively, with accurate rendering of botanical imagery and atmospheric details. Minor fluency issues arise from slightly awkward phrasing ('vừa vặn có thể thoáng thấy' is somewhat clunky) and the translation of 'honey-sweet and honey-coloured' as separate concepts rather than a unified aesthetic impression, though the overall lyrical tone is well-preserved.
+
+</details>
 
 ### Walden (Henry David Thoreau, 1854)
 
@@ -58,9 +78,9 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
+### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** qwen3:4b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 7.0/10
 
 <details>
@@ -70,29 +90,10 @@
 > 
 
 **Translation (Vietnamese):**
-> Tôi đi vào rừng vì tôi mong muốn sống có chủ đích, chỉ tập trung vào những điều thiết yếu của cuộc sống và tìm xem liệu tôi có thể học được điều gì mà nó phải dạy không, đồng thời không phải đến khi chết tôi mới nhận ra rằng mình chưa từng sống. Tôi không muốn sống những điều không phải là cuộc sống, bởi sống là điều quá quý giá; cũng không muốn thực hành sự phó mặc trừ khi nó thực sự cần thiết. Tôi mong muốn sống sâu sắc và rút sạch mọi tinh hoa của cuộc sống.
+> Người ta thường nói rằng một người đàn ông độc thân, khi có một gia tài kha khá, chắc chắn phải cần một người vợ. Dù ít ai biết rõ tâm tư hay quan điểm của người đàn ông đó khi mới đến một vùng, sự thật này đã ăn sâu vào tâm trí của những gia đình xung quanh, đến nỗi họ coi anh ta như một tài sản thuộc về một trong những cô con gái của mình.
 
 **Evaluator Feedback:**
-> The translation captures the philosophical meaning and key concepts accurately, though some nuances of Thoreau's deliberate repetition and rhythmic emphasis are softened. The Vietnamese reads competently but with occasional awkwardness that slightly diminishes the lyrical, meditative quality of the original prose.
-
-</details>
-
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** qwen3:8b
-**Score:** 🟡 7.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Vietnamese):**
-> Tôi đến rừng để sống một cuộc đời có suy nghĩ, chỉ đối mặt với những sự thật cốt lõi của cuộc sống, và xem liệu có thể học hỏi điều gì mà cuộc sống muốn dạy tôi hay không, chứ không phải khi tôi đến tuổi chết rồi mới phát hiện ra mình chưa từng sống thật. Tôi không muốn sống những điều không phải là sống, bởi sống là một điều quý giá; tôi cũng không muốn thực hành sự từ bỏ, trừ khi nó thực sự cần thiết. Tôi muốn sống sâu sắc và hút hết tinh chất của cuộc đời.
-
-**Evaluator Feedback:**
-> The translation captures the core philosophical meaning and maintains Thoreau's deliberate, introspective tone well. Minor issues include slightly awkward phrasing in places ('đến tuổi chết' is less elegant than alternatives, 'hút hết tinh chất' is somewhat colloquial for the formal register) and the rhythm of the original's parallel structures is slightly diminished, though the essential ideas and emotional weight are preserved.
+> The translation captures the core meaning and ironic intent well, though 'Người ta thường nói rằng' softens the authoritative opening compared to 'It is a truth universally acknowledged.' The phrase 'ăn sâu vào tâm trí' is creative but slightly less precise than a more literal rendering of 'fixed in the minds,' and the overall flow, while readable, lacks some of the elegant formality of Austen's original prose.
 
 </details>
 
@@ -104,9 +105,9 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 17 | 30.9% |
-| 🟠 Acceptable (5-6) | 36 | 65.5% |
-| 🔴 Poor (3-4) | 2 | 3.6% |
+| 🟡 Good (7-8) | 21 | 35.0% |
+| 🟠 Acceptable (5-6) | 37 | 61.7% |
+| 🔴 Poor (3-4) | 2 | 3.3% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

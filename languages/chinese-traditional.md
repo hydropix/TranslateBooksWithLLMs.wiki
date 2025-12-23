@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.5/10 |
-| **Accuracy** | 6.9/10 |
-| **Fluency** | 6.4/10 |
-| **Style** | 6.2/10 |
-| **Total Tests** | 55 |
+| **Average Score** | 🟠 6.6/10 |
+| **Accuracy** | 7.0/10 |
+| **Fluency** | 6.5/10 |
+| **Style** | 6.3/10 |
+| **Total Tests** | 60 |
 | **Best Model** | [qwen3:30b](../models/qwen3-30b) |
 | **Worst Model** | [llama3.2](../models/llama3-2) |
 
@@ -24,6 +24,7 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [qwen3:30b](../models/qwen3-30b) | 🟡 8.0 | 8.0 | 7.8 | 7.6 |
+| [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) | 🟡 7.8 | 8.0 | 7.4 | 7.6 |
 | [qwen3:4b](../models/qwen3-4b) | 🟡 7.8 | 8.0 | 7.4 | 7.8 |
 | [gemma3:27b](../models/gemma3-27b) | 🟡 7.6 | 7.6 | 7.2 | 7.2 |
 | [gemma3:12b](../models/gemma3-12b) | 🟡 7.4 | 7.6 | 7.0 | 7.0 |
@@ -58,9 +59,9 @@
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
-**Model:** qwen3:4b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -70,16 +71,16 @@
 > 
 
 **Translation (Chinese (Traditional)):**
-> 世人皆知，有財產之單身男子必當娶妻。無論其初入鄰里時性情與觀點如何不為人所知，此真理早已深植於周圍家族之心，以致於他必被視為其女兒中某一位之正當歸屬。
+> 書房裡瀰漫著濃郁的玫瑰香氣。當輕微的夏風在園中的樹木間吹拂時，透過敞開的門，便飄來了濃郁的丁香花香，或是更加清新的粉色薔薇的幽香。從鋪滿波斯馬鞍毯的長椅一角，他躺臥著，一如往常地抽著無數支香菸，亨利·沃頓勳爵恰好能望見一棵皂莢樹金黃而甜蜜的花朵閃爍著光澤。
 
 **Evaluator Feedback:**
-> The translation accurately captures Austen's meaning and ironic tone, preserving the satirical commentary on marriage conventions. The language is appropriately formal and classical in style, though the sentence structure is somewhat dense and could flow more naturally in modern Chinese.
+> The translation captures the sensory richness and aesthetic sensibility of Wilde's prose effectively, with accurate rendering of botanical details and atmospheric descriptions. Minor fluency issues arise from the long final sentence structure, which becomes somewhat unwieldy in Chinese despite maintaining the original's meaning and poetic quality.
 
 </details>
 
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** qwen3:4b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -89,10 +90,10 @@
 > 
 
 **Translation (Chinese (Traditional)):**
-> 工作室內瀰漫著濃厚的玫瑰香氣，當輕柔的夏日微風拂過園中樹木，透過敞開的門扉，便傳來紫丁香濃重的香氣，或是更細膩的粉花刺幽香。他平躺於波斯鞍袋製成的低矮絨榻一角，習慣性地吸著無數香煙，從那兒恰好瞥見一株金鏈花開滿的枝頭，那蜜甜蜜黃的花朵在微風中閃爍著輕盈的光暈。
+> 「你曾在阿富汗待過，我看得出來。」「你到底怎麼知道的？」我驚訝地問道。「不必說了，」他一邊自笑自語，一邊說。「現在的問題是關於血紅素的。你一定也明白我這項發現的重要性吧？」「從化學的角度來看，的確很有趣，」我回答道，「但實際上—」 「我的天，這可是近年來最實用的法醫發現。難道你沒看出，它能給我們提供一種絕對可靠的血跡檢驗方法了嗎？」
 
 **Evaluator Feedback:**
-> The translation captures the sensory richness and aesthetic sensibility of Wilde's prose effectively, with accurate rendering of botanical details and atmospheric description. Minor fluency issues in the final clause and slight compression of the original's leisurely pacing prevent a higher score.
+> The translation accurately captures the meaning and dialogue flow of the original text, with proper preservation of Holmes's deductive confidence and Watson's astonishment. Minor issues include slight awkwardness in "自笑自語" (self-laughing and self-talking) which could be more concise, and the phrasing "我的天" feels slightly informal compared to the original's measured tone, but overall maintains excellent fidelity to both content and Victorian-era character voice.
 
 </details>
 
@@ -103,11 +104,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 1 | 1.8% |
-| 🟡 Good (7-8) | 36 | 65.5% |
-| 🟠 Acceptable (5-6) | 10 | 18.2% |
-| 🔴 Poor (3-4) | 4 | 7.3% |
-| ⚫ Failed (1-2) | 4 | 7.3% |
+| 🟢 Excellent (9-10) | 1 | 1.7% |
+| 🟡 Good (7-8) | 41 | 68.3% |
+| 🟠 Acceptable (5-6) | 10 | 16.7% |
+| 🔴 Poor (3-4) | 4 | 6.7% |
+| ⚫ Failed (1-2) | 4 | 6.7% |
 
 ---
 

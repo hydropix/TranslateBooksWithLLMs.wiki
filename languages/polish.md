@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.7/10 |
-| **Accuracy** | 6.4/10 |
-| **Fluency** | 5.7/10 |
-| **Style** | 5.3/10 |
-| **Total Tests** | 55 |
-| **Best Model** | [gemma3:27b](../models/gemma3-27b) |
+| **Average Score** | 🟠 5.8/10 |
+| **Accuracy** | 6.5/10 |
+| **Fluency** | 5.8/10 |
+| **Style** | 5.5/10 |
+| **Total Tests** | 60 |
+| **Best Model** | [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) |
 | **Worst Model** | [llama3.2](../models/llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) | 🟡 7.4 | 7.6 | 7.4 | 7.0 |
 | [gemma3:27b](../models/gemma3-27b) | 🟡 7.2 | 7.6 | 7.4 | 7.0 |
 | [qwen3:30b](../models/qwen3-30b) | 🟠 6.6 | 7.4 | 6.4 | 6.4 |
 | [mistral-small:24b](../models/mistral-small-24b) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
@@ -38,6 +39,44 @@
 ---
 
 ## Translation Examples
+
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Polish):**
+> – Widzę, że byłeś w Afganistanie – zauważył. – Skąd, do diabła, o tym wiesz? – zapytałem z osłupieniem. – Nie przejmuj się – odparł, rechotając pod nosem. – Teraz istotne jest pytanie o hemoglobinę. Nie wątpię, że dostrzegasz znaczenie tego mojego odkrycia? – Ciekawe, niewątpliwie pod względem chemicznym – odpowiedziałem – ale w praktyce… – Cóż, to najważniejsze odkrycie medyczno-sądowe od lat. Czyż nie widzisz, że daje nam ono niezawodny test na plamy krwi?
+
+**Evaluator Feedback:**
+> The translation accurately preserves the meaning and dialogue flow of the original, with natural Polish phrasing and appropriate character voice. Minor points: 'rechotając pod nosem' is slightly less precise than 'chuckling to himself,' and the exclamatory 'Cóż' slightly softens Holmes's assertiveness, but these are negligible deviations.
+
+</details>
+
+### Walden (Henry David Thoreau, 1854)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Polish):**
+> Poszedłem do lasu, ponieważ chciałem żyć świadomie, stanąć twarzą w twarz z najważniejszymi prawdami życia i zobaczyć, czy nie mógłbym się czegoś nauczyć, i nie odkryć, gdy nadejdzie śmierć, że w ogóle nie żyłem. Nie chciałem żyć życiem, które nie jest życiem, bo życie jest tak cenne; nie chciałem też ćwiczyć rezygnacji, chyba że byłaby absolutnie konieczna. Chciałem żyć głęboko i wydobyć z życia wszystkie soki.
+
+**Evaluator Feedback:**
+> The translation faithfully preserves Thoreau's meaning and philosophical intent, with strong rendering of key concepts like 'deliberately' (świadomie) and 'essential facts' (najważniejsze prawdy). Minor fluency issues exist ('stanąć twarzą w twarz' is slightly more literal than necessary, and 'wydobyć z życia wszystkie soki' for 'suck out all the marrow' is idiomatic but slightly less visceral), yet the contemplative, deliberate tone and rhythmic quality of the original are well maintained throu
+
+</details>
 
 ### Walden (Henry David Thoreau, 1854)
 
@@ -58,48 +97,6 @@
 
 </details>
 
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
-
-**Model:** gemma3:27b
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Polish):**
-> – Wygląda na to, że byłeś w Afganistanie – zauważył.
-– Skąd do diabła to wiedziałeś? – zapytałem zaskoczony.
-– Nie ważne – odparł, rechocząc pod nosem. – Pytanie brzmi teraz: co z hemoglobiną. Bez wątpienia dostrzegasz znaczenie mojego odkrycia?
-– Jest ciekawe pod względem chemicznym, nie ma wątpliwości – odpowiedziałem, – ale w praktyce…
-– Cóż, to najbardziej praktyczny odkrycie medycyno-sądowe od lat. Czyż nie widzisz, że daje nam niezawodny test na plamy krwi?
-
-**Evaluator Feedback:**
-> The translation accurately captures the meaning and dialogue flow of the original, with natural Polish phrasing. Minor issues include 'co z hemoglobiną' being slightly less direct than the original's focus on haemoglobin itself, and 'odkrycie medycyno-sądowe' feeling slightly awkward compared to the original's smooth 'medico-legal discovery,' though the overall style and Victorian tone are well-preserved.
-
-</details>
-
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** gemma3:27b
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Polish):**
-> Poszedłem do lasu, ponieważ pragnąłem żyć świadomie, stawić czoła jedynie najistotniejszym faktom życia i sprawdzić, czy nie mógłbym się czegoś od niego nauczyć, aby nie odkryć, gdy nadejdzie śmierć, że w ogóle nie żyłem. Nie chciałem przeżywać życia, które nie było życiem; życie jest tak cenne. Nie chciałem też praktykować rezygnacji, chyba że byłaby absolutnie konieczna. Chciałem żyć intensywnie i wyssać z życia wszystkie szpiki.
-
-**Evaluator Feedback:**
-> The translation preserves Thoreau's philosophical meaning and intentional repetition of 'life/żyć' effectively, with natural Polish phrasing. Minor points: 'stawić czoła' is slightly more formal than 'front,' and 'wyssać...szpiki' (suck marrow) captures the visceral imagery well, though the poetic intensity could be marginally enhanced.
-
-</details>
-
 
 ---
 
@@ -108,10 +105,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 17 | 30.9% |
-| 🟠 Acceptable (5-6) | 28 | 50.9% |
-| 🔴 Poor (3-4) | 6 | 10.9% |
-| ⚫ Failed (1-2) | 4 | 7.3% |
+| 🟡 Good (7-8) | 22 | 36.7% |
+| 🟠 Acceptable (5-6) | 28 | 46.7% |
+| 🔴 Poor (3-4) | 6 | 10.0% |
+| ⚫ Failed (1-2) | 4 | 6.7% |
 
 ---
 

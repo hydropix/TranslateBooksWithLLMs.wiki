@@ -10,10 +10,10 @@
 | Metric | Value |
 |--------|-------|
 | **Average Score** | 🟠 6.5/10 |
-| **Accuracy** | 6.9/10 |
-| **Fluency** | 6.5/10 |
-| **Style** | 6.1/10 |
-| **Total Tests** | 55 |
+| **Accuracy** | 7.0/10 |
+| **Fluency** | 6.6/10 |
+| **Style** | 6.2/10 |
+| **Total Tests** | 60 |
 | **Best Model** | [qwen3:30b](../models/qwen3-30b) |
 | **Worst Model** | [llama3.2](../models/llama3-2) |
 
@@ -27,6 +27,7 @@
 | [qwen3:4b](../models/qwen3-4b) | 🟡 7.4 | 7.6 | 7.2 | 7.0 |
 | [qwen3:8b](../models/qwen3-8b) | 🟡 7.4 | 7.6 | 7.4 | 6.6 |
 | [gemma3:27b](../models/gemma3-27b) | 🟡 7.4 | 7.6 | 7.4 | 6.8 |
+| [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) | 🟡 7.2 | 7.8 | 7.4 | 7.2 |
 | [qwen3:14b](../models/qwen3-14b) | 🟡 7.0 | 7.6 | 7.2 | 6.8 |
 | [mistral-small:24b](../models/mistral-small-24b) | 🟡 7.0 | 7.6 | 7.2 | 6.6 |
 | [ministral-3](../models/ministral-3) | 🟡 7.0 | 7.2 | 7.0 | 6.6 |
@@ -38,6 +39,25 @@
 ---
 
 ## Translation Examples
+
+### Walden (Henry David Thoreau, 1854)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Chinese (Simplified)):**
+> 我走进森林，是因为我想过一种有目的的生活，直面生活的本质，看看能不能从中有所悟，免得等到临终之时，才发现我从未真正活过。我不愿虚度光阴，活着却如同未活，生命如此珍贵；我也不想无奈地屈服，除非迫不得已。我想深刻地生活，将生命的髓汁尽情吸取。
+
+**Evaluator Feedback:**
+> The translation faithfully captures Thoreau's philosophical intent and deliberate living philosophy with strong semantic equivalence. Minor nuances like the emphatic repetition in 'living is so dear' and the precise parallelism of the original are slightly softened, but the poetic intensity and meditative tone are well-preserved in natural, flowing Chinese prose.
+
+</details>
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
@@ -81,25 +101,6 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** qwen3:4b
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Chinese (Simplified)):**
-> 我前往森林，是希望有意识地生活，只聚焦于生命的本质，探求它能给予的智慧，以免在临终时惊觉自己从未真正活过。我并不愿过不真实的生活，因为活着本身如此珍贵；亦不希望轻易放弃，除非万不得已。我渴望深入生活，彻底汲取生命的精髓。
-
-**Evaluator Feedback:**
-> The translation captures Thoreau's philosophical intent and most key meanings with strong fidelity, though 'practice resignation' becomes 'lightly give up' which slightly shifts the original's nuance of accepting hardship. The prose flows naturally in Chinese with appropriate formality, and the meditative, earnest tone is well-preserved through careful word choices like '珍贵' and '精髓.'
-
-</details>
-
 
 ---
 
@@ -108,10 +109,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 38 | 69.1% |
-| 🟠 Acceptable (5-6) | 10 | 18.2% |
-| 🔴 Poor (3-4) | 3 | 5.5% |
-| ⚫ Failed (1-2) | 4 | 7.3% |
+| 🟡 Good (7-8) | 43 | 71.7% |
+| 🟠 Acceptable (5-6) | 10 | 16.7% |
+| 🔴 Poor (3-4) | 3 | 5.0% |
+| ⚫ Failed (1-2) | 4 | 6.7% |
 
 ---
 

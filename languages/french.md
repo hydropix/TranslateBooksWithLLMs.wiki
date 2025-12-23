@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.7/10 |
-| **Accuracy** | 7.2/10 |
-| **Fluency** | 6.7/10 |
-| **Style** | 6.3/10 |
-| **Total Tests** | 55 |
+| **Average Score** | 🟠 6.8/10 |
+| **Accuracy** | 7.3/10 |
+| **Fluency** | 6.8/10 |
+| **Style** | 6.4/10 |
+| **Total Tests** | 60 |
 | **Best Model** | [mistral-small:24b](../models/mistral-small-24b) |
 | **Worst Model** | [llama3.2](../models/llama3-2) |
 
@@ -24,6 +24,7 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [mistral-small:24b](../models/mistral-small-24b) | 🟡 7.8 | 8.2 | 7.6 | 7.8 |
+| [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) | 🟡 7.4 | 7.8 | 7.4 | 7.0 |
 | [gemma3:12b](../models/gemma3-12b) | 🟡 7.4 | 7.8 | 7.6 | 7.0 |
 | [gemma3:27b](../models/gemma3-27b) | 🟡 7.4 | 7.4 | 7.6 | 7.0 |
 | [qwen3:14b](../models/qwen3-14b) | 🟡 7.2 | 7.8 | 7.2 | 6.8 |
@@ -77,9 +78,9 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
+### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** qwen3:4b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -89,10 +90,10 @@
 > 
 
 **Translation (French):**
-> Je suis allé dans la forêt car je souhaitais vivre avec intention, affronter uniquement les faits essentiels de la vie et voir si je ne pouvais pas apprendre ce que celle-ci avait à enseigner, sans découvrir à ma mort que je n'avais pas vécu. Je ne voulais pas vivre ce qui n'était pas de la vie, car vivre est si précieux ; je n'entendais pas pratiquer la résignation, sauf dans le cas où elle était absolument nécessaire. Je voulais vivre profondément et tirer toute la substance vitale de la vie.
+> Il est universellement reconnu qu’un célibataire en possession d’une belle fortune doit ressentir le besoin d’une épouse. Peu importe l’état d’esprit ou les opinions d’un tel homme lorsqu’il fait son entrée dans un nouveau voisinage, cette vérité est si fermement ancrée dans l’esprit des familles environnantes qu’il est considéré comme la propriété légitime de l’une de leurs filles.
 
 **Evaluator Feedback:**
-> The translation preserves the philosophical meaning and structure well, with faithful rendering of Thoreau's key concepts like deliberate living and extracting life's essence. Minor stylistic adjustments ('avec intention' for 'deliberately,' 'tirer toute la substance vitale' for 'suck out all the marrow') slightly soften the original's visceral intensity, and the rhythm is occasionally less emphatic than Thoreau's original cadence.
+> The translation accurately conveys the meaning and maintains the ironic tone of Austen's opening, though 'ressentir le besoin' is slightly less elegant than the original's implied irony, and 'propriété légitime' could better capture the satirical edge of 'rightful property.'
 
 </details>
 
@@ -103,10 +104,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 2 | 3.6% |
-| 🟡 Good (7-8) | 34 | 61.8% |
-| 🟠 Acceptable (5-6) | 13 | 23.6% |
-| 🔴 Poor (3-4) | 6 | 10.9% |
+| 🟢 Excellent (9-10) | 2 | 3.3% |
+| 🟡 Good (7-8) | 38 | 63.3% |
+| 🟠 Acceptable (5-6) | 14 | 23.3% |
+| 🔴 Poor (3-4) | 6 | 10.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

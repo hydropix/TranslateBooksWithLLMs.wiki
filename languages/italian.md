@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.7/10 |
-| **Accuracy** | 7.2/10 |
+| **Average Score** | 🟠 6.8/10 |
+| **Accuracy** | 7.3/10 |
 | **Fluency** | 6.8/10 |
-| **Style** | 6.3/10 |
-| **Total Tests** | 55 |
+| **Style** | 6.4/10 |
+| **Total Tests** | 60 |
 | **Best Model** | [gemma3:27b](../models/gemma3-27b) |
 | **Worst Model** | [llama3.2](../models/llama3-2) |
 
@@ -24,6 +24,7 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [gemma3:27b](../models/gemma3-27b) | 🟡 7.8 | 8.0 | 7.8 | 7.2 |
+| [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) | 🟡 7.6 | 7.8 | 7.6 | 7.0 |
 | [qwen3:30b](../models/qwen3-30b) | 🟡 7.6 | 8.0 | 7.6 | 7.2 |
 | [qwen3:14b](../models/qwen3-14b) | 🟡 7.2 | 7.4 | 7.2 | 6.6 |
 | [mistral-small:24b](../models/mistral-small-24b) | 🟡 7.2 | 7.8 | 7.4 | 7.2 |
@@ -39,9 +40,9 @@
 
 ## Translation Examples
 
-### Walden (Henry David Thoreau, 1854)
+### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** qwen3:4b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -51,16 +52,16 @@
 > 
 
 **Translation (Italian):**
-> Sono andato nella foresta perché volevo vivere deliberatamente, affrontare soltanto i fatti essenziali della vita e vedere se non potessi imparare cosa avesse da insegnare, e non scoprire, quando sarei morto, che non avevo vissuto. Non volevo vivere ciò che non era vita, poiché vivere è così caro; né volevo praticare la resa a meno che non fosse assolutamente necessario. Volevo vivere profondamente e trarre tutta l'essenza della vita.
+> È una verità universalmente riconosciuta che uno scapolo in possesso di una discreta fortuna debba necessariamente desiderare una moglie. Per quanto sconosciuti possano essere i sentimenti e le intenzioni di un tale uomo al suo ingresso in un nuovo quartiere, questa verità è talmente radicata nella mente delle famiglie circostanti, che egli viene considerato la legittima proprietà di una delle loro figlie.
 
 **Evaluator Feedback:**
-> The translation faithfully preserves Thoreau's meaning and philosophical intent with only minor deviations. 'Trarre tutta l'essenza della vita' captures the essence of 'suck out all the marrow' reasonably well, though the visceral intensity of the original metaphor is slightly softened; the formal register and contemplative tone are well-maintained throughout.
+> The translation accurately conveys the meaning and maintains the ironic tone of Austen's opening, though 'discreta fortuna' (modest fortune) slightly softens the original's emphasis on 'good fortune,' and 'una delle loro figlie' (one of their daughters) loses the subtle implication that any daughter would do, present in the original's 'some one or other.'
 
 </details>
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** qwen3:14b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -70,16 +71,16 @@
 > 
 
 **Translation (Italian):**
-> «Sei stato in Afghanistan, lo percepisco.» «Come diavolo hai fatto a saperlo?» domandai, stupito. «Non importa» disse lui, ridacchiando tra sé. «La questione adesso è sull'emoglobina. Non dubito che tu veda l'importanza di questa mia scoperta?» «È interessante, certamente dal punto di vista chimico» risposi, «ma praticamente...» «Perché, uomo, è la scoperta più utile dal punto di vista medico-legale degli ultimi anni. Non vedi che ci dà un test infallibile per le macchie di sangue?»
+> “È stato in Afghanistan, deduco.” “Come diavolo ha saputo?” chiesi con stupore. “Non importa,” rispose, sogghignando tra sé. “La questione ora riguarda l’emoglobina. Senza dubbio comprende l’importanza di questa mia scoperta?” “È interessante, chimicamente, senza dubbio,” risposi, “ma in pratica—” “Ma certo, uomo, è la scoperta medico-legale più pratica degli ultimi anni. Non vede che ci fornisce una prova infallibile per le macchie di sangue?”
 
 **Evaluator Feedback:**
-> The translation accurately conveys the meaning and maintains the dialogue's logical flow and character dynamics. Minor issues include 'lo percepisco' being slightly formal for Holmes's tone, and 'Perché, uomo' feeling slightly awkward compared to the original's casual interjection, but these are minor deviations that don't significantly impact comprehension or readability.
+> The translation accurately conveys the meaning and maintains the dialogue's logical flow and character dynamics. Minor issues include 'sogghignando tra sé' being slightly less idiomatic than 'ridacchiando tra sé' and 'Ma certo, uomo' feeling slightly awkward compared to the original's direct address, though these are minor stylistic choices rather than errors.
 
 </details>
 
 ### Walden (Henry David Thoreau, 1854)
 
-**Model:** qwen3:14b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -89,10 +90,10 @@
 > 
 
 **Translation (Italian):**
-> Sono andato nei boschi perché volevo vivere con deliberazione, fronteggiare solo i fatti essenziali della vita e vedere se non fossi riuscito a imparare ciò che aveva da insegnare, e non, quando sarei morto, scoprire di non aver vissuto. Non volevo vivere ciò che non era vita, la vita è così cara; né volevo praticare la rassegnazione, a meno che non fosse assolutamente necessario. Volevo vivere profondamente e succhiare tutta la midolla della vita.
+> Andai nei boschi perché desideravo vivere consapevolmente, affrontare solo i fatti essenziali della vita e vedere se potevo imparare ciò che essa aveva da insegnarmi, e non scoprire, quando fosse giunto il momento della morte, di non aver mai vissuto veramente. Non volevo vivere un’esistenza che non fosse vita, perché vivere è così prezioso; né desideravo praticare la rassegnazione, a meno che non fosse strettamente necessario. Volevo vivere profondamente e assorbire tutto il midollo della vita.
 
 **Evaluator Feedback:**
-> The translation preserves Thoreau's philosophical meaning and intensity well, with accurate rendering of key concepts like 'deliberazione' and 'midolla della vita.' Minor fluency issues arise from the complex conditional construction 'se non fossi riuscito' which feels slightly awkward compared to the original's directness, though the archaic tone appropriately mirrors Thoreau's style.
+> The translation faithfully preserves Thoreau's meaning and philosophical intent, with strong choices like 'vivere consapevolmente' and 'midollo della vita' that capture the original's depth. Minor fluency variations exist ('di non aver mai vissuto veramente' adds emphasis not in the original), but the overall philosophical tone and cadence are well-maintained in Italian.
 
 </details>
 
@@ -104,9 +105,9 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 36 | 65.5% |
-| 🟠 Acceptable (5-6) | 16 | 29.1% |
-| 🔴 Poor (3-4) | 3 | 5.5% |
+| 🟡 Good (7-8) | 41 | 68.3% |
+| 🟠 Acceptable (5-6) | 16 | 26.7% |
+| 🔴 Poor (3-4) | 3 | 5.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

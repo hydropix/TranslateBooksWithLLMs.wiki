@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.1/10 |
-| **Accuracy** | 6.0/10 |
-| **Fluency** | 5.1/10 |
-| **Style** | 4.8/10 |
-| **Total Tests** | 55 |
-| **Best Model** | [gemma3:27b](../models/gemma3-27b) |
+| **Average Score** | 🟠 5.2/10 |
+| **Accuracy** | 6.1/10 |
+| **Fluency** | 5.2/10 |
+| **Style** | 4.9/10 |
+| **Total Tests** | 60 |
+| **Best Model** | [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) |
 | **Worst Model** | [llama3.2](../models/llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) | 🟠 6.8 | 7.4 | 6.8 | 6.4 |
 | [gemma3:27b](../models/gemma3-27b) | 🟠 6.8 | 7.6 | 6.8 | 6.6 |
 | [gemma3:12b](../models/gemma3-12b) | 🟠 6.2 | 7.0 | 6.0 | 5.8 |
 | [qwen3:30b](../models/qwen3-30b) | 🟠 6.0 | 7.0 | 6.0 | 5.6 |
@@ -77,9 +78,9 @@
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
-**Model:** qwen3:8b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 7.0/10
 
 <details>
@@ -89,10 +90,10 @@
 > 
 
 **Translation (Korean):**
-> 모든 사람에게 공히 인정되는 진실은, 부유한 재산을 가진 독신 남자가 반드시 아내를 원한다고 한다. 이 남자가 처음으로 어떤 지역에 발을 붙일 때 그의 감정이나 생각이 얼마나 알려져 있든 간에, 주변 가족들의 마음속에 이 진실이 너무나 잘 자리 잡고 있어 그를 그들의 딸 중 한 명의 합당한 상속물로 간주하게 된다.
+> 아뜰리에는 짙은 장미 향기로 가득 차 있었고, 가벼운 여름 바람이 정원의 나무들 사이로 스쳐 지나갈 때마다 열린 문을 통해 풍성한 라일락 향기, 혹은 더 섬세한 분홍빛 가시덤불의 은은한 향기가 흘러 들어왔다. 그는 페르시아 안장 가방으로 만든 디반 구석에 누워 평소처럼 담배를 무수히 피우며 있었는데, 그의 시야에는 꿀처럼 달콤하고 꿀색을 띠는 금합수 꽃잎의 윤기가 어렴풋이 잡혔다.
 
 **Evaluator Feedback:**
-> The translation accurately conveys the core meaning and ironic social commentary of Austen's opening, though '상속물' (inheritance/property) is slightly less elegant than the original's 'property' for capturing the objectification. The fluency is good but occasionally stiff in phrasing, and the distinctive Austenian ironic tone is somewhat muted compared to the original's sardonic wit.
+> The translation captures the sensory richness and aesthetic atmosphere of Wilde's prose effectively, with accurate rendering of botanical imagery and atmospheric details. Minor issues include slightly awkward phrasing in places (e.g., '페르시아 안장 가방으로 만든 디반' is somewhat clunky) and the loss of some poetic flow in the original's rhythmic structure, though the overall aesthetic sensibility is well-preserved.
 
 </details>
 
@@ -104,10 +105,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 10 | 18.2% |
-| 🟠 Acceptable (5-6) | 32 | 58.2% |
-| 🔴 Poor (3-4) | 4 | 7.3% |
-| ⚫ Failed (1-2) | 9 | 16.4% |
+| 🟡 Good (7-8) | 14 | 23.3% |
+| 🟠 Acceptable (5-6) | 33 | 55.0% |
+| 🔴 Poor (3-4) | 4 | 6.7% |
+| ⚫ Failed (1-2) | 9 | 15.0% |
 
 ---
 

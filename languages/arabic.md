@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.4/10 |
-| **Accuracy** | 6.2/10 |
-| **Fluency** | 5.4/10 |
-| **Style** | 5.1/10 |
-| **Total Tests** | 55 |
-| **Best Model** | [gemma3:27b](../models/gemma3-27b) |
+| **Average Score** | 🟠 5.6/10 |
+| **Accuracy** | 6.3/10 |
+| **Fluency** | 5.5/10 |
+| **Style** | 5.2/10 |
+| **Total Tests** | 60 |
+| **Best Model** | [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) |
 | **Worst Model** | [llama3.2](../models/llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) | 🟡 7.6 | 7.8 | 7.4 | 7.2 |
 | [gemma3:27b](../models/gemma3-27b) | 🟡 7.6 | 8.0 | 7.6 | 7.4 |
 | [qwen3:30b](../models/qwen3-30b) | 🟡 7.0 | 7.6 | 7.0 | 6.4 |
 | [gemma3:12b](../models/gemma3-12b) | 🟠 6.8 | 7.6 | 6.8 | 6.6 |
@@ -41,7 +42,7 @@
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** qwen3:30b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -51,35 +52,16 @@
 > 
 
 **Translation (Arabic):**
-> إنها حقيقة مسلّمة بها أن الرجل الأعزب الذي يمتلك ثروة جيدة يُفترض أنه بحاجة إلى زوجة. ومهما كانت مشاعره أو آراؤه غير معروفة عند دخوله الحي لأول مرة، فإن هذه الحقيقة مسلّمة في أذهان العائلات المحيطة به لدرجة أنهم يعتبرونه ملكاً شرعيّاً لأحد بناتهن.
+> من الحقائق المُسلَّمة عالميًا أن الرجل الأعزب الذي يمتلك ثروةً طائلةً، لا بد وأن يكون في حاجة إلى زوجة. وإن كانت مشاعر وآراء هذا الرجل غير معروفة عند قدومه إلى حيّ جديد، فإن هذه الحقيقة راسخة في أذهان العائلات المحيطة، بحيث يُعتبر ملكًا مُستحقًا لإحدى بناتهن.
 
 **Evaluator Feedback:**
-> The translation accurately captures the meaning and maintains the ironic tone of Austen's opening, with natural Arabic phrasing. However, the repetition of 'مسلّمة' (acknowledged/accepted) slightly weakens the original's rhetorical elegance, and the formal register, while appropriate, could better emphasize Austen's subtle satirical voice.
-
-</details>
-
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** qwen3:30b
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Arabic):**
-> ذهبت إلى الغابة لأنني أردت العيش بوعي، لمواجهة الحقائق الأساسية للحياة فقط، ورؤية ما إذا كان بإمكاني تعلُّم ما تعلمه، وألا أكتشف عند موتي أنه لم أعيش. لم أرَد العيش حياةً غير حقيقية، فالحياة ثمينة جدًا؛ ولا أردت أن أتبنى الاستسلام إلا إذا كان ضروريًّا. أردت أن أعيش بعمق وأستخلص كل عُصْمَة الحياة.
-
-**Evaluator Feedback:**
-> The translation captures the philosophical essence and meaning of Thoreau's passage with strong fidelity, though 'استخلص كل عُصْمَة' (extract all essence/marrow) is slightly awkward compared to the original's vivid 'suck out all the marrow.' The prose flows naturally in Arabic with appropriate philosophical tone, though some of Thoreau's rhythmic intensity is slightly diminished in the target language.
+> The translation accurately conveys the meaning and captures most of Austen's ironic tone through phrases like 'حقائق مُسلَّمة' and 'ملكًا مُستحقًا.' The Arabic flows naturally and reads well, though the irony is slightly less biting than the original due to the directness of the phrasing in the second sentence.
 
 </details>
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** gemma3:12b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -89,10 +71,29 @@
 > 
 
 **Translation (Arabic):**
-> "يبدو أنك كنت في أفغانستان." "كيف علمت بذلك يا إلهي؟" سألت في دهشة. "لا يهم"، قال وهو يقهقه لنفسه. "السؤال الآن يتعلق بالهيموغلوبين. لا شك أنك ترى أهمية هذا الاكتشاف الخاص بي؟" "إنه مثير للاهتمام كيميائيًا، لا شك"، أجبتُ، "ولكن عمليًا –" "يا رجل، إنه أهم اكتشاف طبي-قانوني منذ سنوات. ألا ترى أنه يمنحنا اختبارًا لا يعلى عليه لبقع الدم؟"
+> "يبدو أنك قضيتَ وقتاً في أفغانستان." "كيف عرفتَ هذا بحق السماء؟" سألتُ في دهشة. "لا يهمّ," قال وهو يضحك لنفسه. "السؤال الآن يتعلق بالهيموغلوبين. لا شك أنك تدرك أهمية هذا الاكتشاف الذي توصلتُ إليه؟" "إنه مثير للاهتمام كيميائياً، لا شكّ," أجبتُ، "ولكن عملياً—" "يا رجل، إنه أهم اكتشاف طبيّ قانونيّ منذ سنوات. ألَا ترى أنه يمنحنا اختباراً لا يُخطئ لتحديد بقع الدماء؟"
 
 **Evaluator Feedback:**
-> The translation accurately preserves the meaning and dialogue flow of the original text, with appropriate Arabic expressions for the Victorian-era tone. Minor stylistic considerations: 'يا إلهي' (literally 'O God') is slightly more emphatic than the English 'How on earth,' and 'لا يعلى عليه' (infallible/unparalleled) captures the sense well, though the original's clinical precision could be marginally sharper.
+> The translation accurately preserves the meaning and dialogue flow of the original text, with appropriate use of Arabic conversational markers and scientific terminology. Minor stylistic adjustments in tone and the slight formality shift in some phrases prevent a perfect score, but the translation successfully captures Holmes's deductive brilliance and Watson's astonishment.
+
+</details>
+
+### Walden (Henry David Thoreau, 1854)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Arabic):**
+> ذهبتُ إلى الغابة لأنني تمنيتُ أن أعيشَ بوعي وإدراك، وأن أواجهَ الحقائقَ الجوهريةَ للحياةِ فحسب، وأرى إن كان بإمكاني أن أتعلمَ ما تملكُهُ أن تُعلّمني، وألا أكتشفَ حينَ يأتي الموتُ أنني لم أحيا حقًا. لم أرد أن أعيشَ ما ليس بالحياة، فالعيشُ أمرٌ نفيسٌ للغاية؛ ولم أرد أن أمارسَ الاستسلامَ إلا إذا كان ضروريًا جدًا. أردتُ أن أعيشَ بعمقٍ وأمتصَّ كلَّ لبِّ الحياة.
+
+**Evaluator Feedback:**
+> The translation faithfully preserves Thoreau's meaning and philosophical intent, with excellent use of Arabic grammatical structures and vocabulary choices like 'بوعي وإدراك' (with consciousness and awareness) and 'لبّ الحياة' (marrow of life). Minor stylistic variations exist, such as the slightly expanded 'حقًا' (truly) and occasional shifts in emphasis, but the overall contemplative and deliberate tone is well-maintained.
 
 </details>
 
@@ -104,10 +105,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 20 | 36.4% |
-| 🟠 Acceptable (5-6) | 20 | 36.4% |
-| 🔴 Poor (3-4) | 8 | 14.5% |
-| ⚫ Failed (1-2) | 7 | 12.7% |
+| 🟡 Good (7-8) | 25 | 41.7% |
+| 🟠 Acceptable (5-6) | 20 | 33.3% |
+| 🔴 Poor (3-4) | 8 | 13.3% |
+| ⚫ Failed (1-2) | 7 | 11.7% |
 
 ---
 

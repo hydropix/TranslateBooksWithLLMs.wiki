@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.2/10 |
-| **Accuracy** | 6.1/10 |
-| **Fluency** | 5.2/10 |
-| **Style** | 4.9/10 |
-| **Total Tests** | 55 |
+| **Average Score** | 🟠 5.3/10 |
+| **Accuracy** | 6.2/10 |
+| **Fluency** | 5.3/10 |
+| **Style** | 5.0/10 |
+| **Total Tests** | 60 |
 | **Best Model** | [gemma3:27b](../models/gemma3-27b) |
 | **Worst Model** | [llama3.2](../models/llama3-2) |
 
@@ -24,6 +24,7 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [gemma3:27b](../models/gemma3-27b) | 🟠 6.8 | 7.8 | 6.8 | 6.6 |
+| [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
 | [qwen3:30b](../models/qwen3-30b) | 🟠 6.4 | 7.2 | 6.4 | 6.2 |
 | [gemma3:12b](../models/gemma3-12b) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
 | [mistral-small:24b](../models/mistral-small-24b) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
@@ -41,7 +42,7 @@
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** qwen3:30b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 7.0/10
 
 <details>
@@ -51,16 +52,35 @@
 > 
 
 **Translation (Hindi):**
-> यह एक सार्वभौमिक रूप से मान्यता प्राप्त सत्य है कि एक अकेला आदमी जिसके पास अच्छी आर्थिक स्थिति हो, उसे किसी लड़की की तलाश में होना चाहिए। हालांकि ऐसे व्यक्ति के विचार या भावनाएँ पड़ोस में पहली बार आने पर कितनी भी अज्ञात हों, यह सत्य इतना मजबूत है कि पड़ोसी परिवार उसे किसी लड़की की अधिकारिक संपत्ति मानते हैं।
+> यह एक सर्वमान्य सत्य है कि अच्छी संपत्ति रखने वाला अविवाहित पुरुष अवश्य ही पत्नी की तलाश में होता है। यद्यपि ऐसे पुरुष की भावनाएँ या विचार किसी पड़ोस में प्रवेश करते समय कितने ही अज्ञात हों, यह सत्य आसपास के परिवारों के मन में इतना दृढ़ रूप से स्थापित है कि उसे उनकी किसी एक पुत्री की संपत्ति के रूप में माना जाता है।
 
 **Evaluator Feedback:**
-> The translation captures the core meaning and ironic premise effectively, though it loses some of Austen's subtle wit in the phrasing. The phrase 'अधिकारिक संपत्ति' (official property) slightly shifts the irony compared to 'rightful property,' and the overall tone feels somewhat more direct than Austen's delicate sarcasm.
+> The translation accurately conveys the core meaning and ironic premise of Austen's opening, with proper preservation of the logical structure. However, some nuances are lost: 'rightful property' becomes 'संपत्ति के रूप में' (property-like), slightly weakening the satirical bite, and the rhythm of Austen's prose is somewhat diminished in the Hindi rendering, though the formal register is appropriately maintained.
+
+</details>
+
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 7.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Hindi):**
+> स्टूडियो में गुलाबों की भीनी-भीनी खुशबू फैली हुई थी, और जब हल्की ग्रीष्मकालीन हवा बगीचे के पेड़ों के बीच से गुजरी, तो खुले दरवाजे से लिलेक की प्रबल सुगंध या गुलाबी फूलों वाले कांटे की अधिक नाजुक खुशबू आती रही। फारसी जीन-बैग के बने सोफे के कोने में लेटे हुए, धूम्रपान करते हुए, जैसा कि उनका रिवाज था, अनगिनत सिगरेट पीते हुए, लॉर्ड हेनरी वॉटसन मुश्किल से लैबर्नम के शहद जैसे मीठे और शहद के रंग के फूलों की चमक देख सकते थे।
+
+**Evaluator Feedback:**
+> The translation accurately captures most sensory details and maintains the aesthetic richness of Wilde's prose, though some compound descriptors like 'honey-sweet and honey-coloured' lose subtle nuance in the Hindi rendering. The sentence structure becomes slightly unwieldy in Hindi, affecting natural flow despite preserving the ornate Victorian style reasonably well.
 
 </details>
 
 ### Walden (Henry David Thoreau, 1854)
 
-**Model:** qwen3:30b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 7.0/10
 
 <details>
@@ -70,29 +90,10 @@
 > 
 
 **Translation (Hindi):**
-> मैं जंगल गया क्योंकि मैं सचेत ढंग से जीना चाहता था, केवल जीवन के मूल तथ्यों का सामना करना चाहता था, और देखना चाहता था कि क्या मैं उससे सीख नहीं सकता, और जब मैं मरूँगा तो यह न पाऊँ कि मैंने जीवन नहीं जिया। मैं ऐसा जीवन नहीं चाहता जो जीवन नहीं था, क्योंकि जीवन इतना प्यारा है; और न ही मैं निराशा की आदत बनाना चाहता था, जब तक कि यह बिल्कुल आवश्यक न हो। मैं गहराई से जीना चाहता था और जीवन का सार सब कुछ निकालना चाहता था।
+> मैं जंगल इसलिए गया क्योंकि मैं जानबूझकर जीना चाहता था, जीवन के केवल आवश्यक सत्यों का सामना करना चाहता था, और देखना चाहता था कि क्या मैं उससे कुछ सीख नहीं सकता, और यह न हो कि मरने के बाद मुझे पता चले कि मैंने कभी जीवन नहीं जिया। मैं वह जीवन जीना नहीं चाहता था जो जीवन नहीं था, क्योंकि जीवन इतना कीमती है; और न ही मैं इस्तीफे का अभ्यास करना चाहता था, जब तक कि वह बिल्कुल आवश्यक न हो। मैं गहराई से जीना और जीवन का सारा रस निचोड़ना चाहता था।
 
 **Evaluator Feedback:**
-> The translation captures the philosophical essence and meaning of Thoreau's passage well, with accurate rendering of key concepts like 'deliberately,' 'essential facts,' and 'marrow of life.' However, some phrases feel slightly awkward in Hindi (e.g., 'यह न पाऊँ' is archaic; 'निराशा की आदत बनाना' is less precise than the original 'practise resignation'), and the rhythmic, meditative quality of Thoreau's prose is somewhat diminished, affecting overall stylistic fidelity.
-
-</details>
-
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
-
-**Model:** gemma3:12b
-**Score:** 🟡 7.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Hindi):**
-> "मुझे लगता है कि आप अफ़ग़ानिस्तान में रहे हैं।" मैंने आश्चर्य से पूछा, “पृथ्वी पर आपको कैसे पता चला?” “कोई बात नहीं,” उसने खुद से हँसते हुए कहा। “अब सवाल है हीमोग्लोबिन का। क्या आपको निश्चित रूप से मेरे इस खोज का महत्व समझ में आता है?” मैंने जवाब दिया, “यह निस्संदेह रासायनिक रूप से दिलचस्प है, लेकिन व्यावहारिक रूप से—" “अरे भाई, यह वर्षों में सबसे व्यावहारिक चिकित्सा-कानूनी खोज है। क्या आपको यह समझ में नहीं आता कि यह हमें रक्त के धब्बों के लिए एक अचूक परीक्षण प्रदान करता है?”
-
-**Evaluator Feedback:**
-> The translation accurately conveys the meaning and preserves the deductive dialogue between Holmes and Watson, though some phrasing feels slightly stiff and the conversational flow could be more natural. The character voices and Victorian-era formality are reasonably maintained, but minor awkwardness in sentence construction slightly diminishes the reading experience.
+> The translation captures the philosophical essence and meaning of Thoreau's passage well, with accurate rendering of key concepts like 'deliberately,' 'essential facts,' and 'suck out all the marrow.' However, some phrases feel slightly awkward in Hindi (e.g., 'इस्तीफे का अभ्यास' for 'practise resignation'), and the lyrical, meditative tone of the original is somewhat diminished by more literal phrasing rather than idiomatic Hindi expression.
 
 </details>
 
@@ -104,10 +105,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 8 | 14.5% |
-| 🟠 Acceptable (5-6) | 34 | 61.8% |
-| 🔴 Poor (3-4) | 9 | 16.4% |
-| ⚫ Failed (1-2) | 4 | 7.3% |
+| 🟡 Good (7-8) | 11 | 18.3% |
+| 🟠 Acceptable (5-6) | 36 | 60.0% |
+| 🔴 Poor (3-4) | 9 | 15.0% |
+| ⚫ Failed (1-2) | 4 | 6.7% |
 
 ---
 

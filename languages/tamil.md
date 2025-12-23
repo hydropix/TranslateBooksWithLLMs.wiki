@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🔴 4.3/10 |
-| **Accuracy** | 5.3/10 |
-| **Fluency** | 4.4/10 |
-| **Style** | 4.0/10 |
-| **Total Tests** | 55 |
-| **Best Model** | [gemma3:27b](../models/gemma3-27b) |
+| **Average Score** | 🔴 4.5/10 |
+| **Accuracy** | 5.4/10 |
+| **Fluency** | 4.5/10 |
+| **Style** | 4.1/10 |
+| **Total Tests** | 60 |
+| **Best Model** | [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) |
 | **Worst Model** | [llama3.2](../models/llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) | 🟠 6.2 | 7.2 | 6.2 | 6.0 |
 | [gemma3:27b](../models/gemma3-27b) | 🟠 6.2 | 7.2 | 6.2 | 6.0 |
 | [gemma3:12b](../models/gemma3-12b) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
 | [qwen3:30b](../models/qwen3-30b) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
@@ -38,6 +39,44 @@
 ---
 
 ## Translation Examples
+
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 7.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Tamil):**
+> “நீங்கள் ஆப்கானிஸ்தானுக்குச் சென்றிருக்கிறீர்கள் என்று எனக்குத் தோன்றுகிறது.” “எப்படி உங்களுக்கு அது தெரிந்தது?” என்று நான் ஆச்சரியத்துடன் கேட்டேன். “விடுங்கள்,” என்று அவர் தனக்குத்தானே சிரித்துக் கொண்டார். “இப்போது கேள்வி ஹீமோகுளோபின் பற்றியது. இந்த எனது கண்டுபிடிப்பின் முக்கியத்துவத்தை நீங்கள் நிச்சயமாகப் புரிந்துகொண்டிருப்பீர்கள்?” “ரசாயன ரீதியாக இது சுவாரஸ்யமானது என்பதில் சந்தேகமில்லை,” என்று நான் பதிலளித்தேன், “ஆனால் நடைமுறையில்—” “ஏன், மனிதரே, இது பல ஆண்டுகளாகக் கண்டறியப்பட்ட மிக முக்கிய
+
+**Evaluator Feedback:**
+> The translation accurately captures the meaning and dialogue structure of the original, preserving Holmes's deductive nature and Watson's astonishment. Minor fluency issues exist with slightly formal constructions that could sound more natural in Tamil conversational speech, and some stylistic nuances of Victorian-era dialogue are slightly muted.
+
+</details>
+
+### Walden (Henry David Thoreau, 1854)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 7.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Tamil):**
+> நான் வேண்டுமென்றே வாழ்வதற்காகக் காடுகளுக்குச் சென்றேன், வாழ்க்கையின் அத்தியாவசியமான உண்மைகளை மட்டுமே எதிர்கொள்ளவும், அது எனக்கு என்ன கற்பிக்கிறதோ அதைக் கற்றுக்கொள்ளவும் விரும்பினேன். நான் இறக்கும்போது, நான் வாழ்ந்ததாகக் கண்டுபிடிக்காமல் இருக்க வேண்டுமென்று நினைத்தேன். வாழ்வாக இல்லாத ஒன்றை வாழ விரும்பவில்லை; வாழ்க்கை மிகவும் அருமையானது. தேவைப்பட்டால் தவிர, சமாதானத்தை ஏற்கவும் விரும்பவில்லை. ஆழமாக வாழவும், வாழ்க்கையின் சாரத்தை முழுமையாக உறிஞ்சவும் விரும்பினேன்.
+
+**Evaluator Feedback:**
+> The translation captures Thoreau's philosophical intent and most key meanings accurately, with strong rendering of the central metaphors like 'suck out all the marrow of life' (சாரத்தை உறிஞ்ச). However, some sentence constructions feel slightly awkward in Tamil, and the lyrical, meditative quality of the original prose is somewhat diminished by more literal phrasing in places.
+
+</details>
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
@@ -58,44 +97,6 @@
 
 </details>
 
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
-
-**Model:** gemma3:27b
-**Score:** 🟡 7.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Tamil):**
-> “நீங்கள் ஆப்கானிஸ்தானுக்குச் சென்றிருக்கிறீர்கள் என்று நான் உணர்கிறேன்.” “இது எப்படி உங்களுக்குத் தெரியும்?” என்று நான் ஆச்சரியத்துடன் கேட்டேன். “பரவாயில்லை,” என்று அவர் சிரித்துக்கொண்டே கூறினார். “கேள்வி இப்போது ஹீமோகுளோபின் பற்றியது. இந்த எனது கண்டுபிடிப்பின் முக்கியத்துவத்தை நீங்கள் நிச்சயமாகப் புரிந்துகொள்கிறீர்கள் அல்லவா?” “இது வேதியியல் ரீதியாக சுவாரஸ்யமாக உள்ளது, சந்தேகமில்லை,” என்று நான் பதிலளித்தேன், “ஆனால் நடைமுறையில்—” “ஏய், மனிதரே, இது பல ஆண்டுகளாகக் கண்டறியப்பட்ட மிக முக்கியமான மருத
-
-**Evaluator Feedback:**
-> The translation accurately captures the meaning of the original dialogue, preserving key plot elements and character dynamics. However, some phrasing feels slightly formal or awkward in Tamil (e.g., 'என்று நான் உணர்கிறேன்' is more formal than Holmes's casual observation), and the conversational flow could be more natural, particularly in maintaining the rapid-fire exchange and Holmes's characteristic arrogance.
-
-</details>
-
-### Pride and Prejudice (Jane Austen, 1813)
-
-**Model:** qwen3:14b
-**Score:** 🟠 6.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Tamil):**
-> ஒரு மனிதன் செல்வத்தை வைத்திருப்பது என்பது ஒரு பொதுவாக ஏற்றுக்கொள்ளப்படும் உண்மையாகும், அதனால் திருமணம் செய்துகொள்ள வேண்டிய தேவையில் இருக்க வேண்டும். ஒரு மனிதன் ஒரு குடியேற்றத்திற்கு முதல் முறையாக வந்து சேரும்போது அவனது உணர்வுகள் அல்லது கருத்துகள் எவ்வளவு குறைவாக அறியப்பட்டாலும், இந்த உண்மை அவனை சுற்றியுள்ள குடும்பங்களின் மனங்களில் மிகவும் பதிந்திருக்கிறது, இதனால் அவன் தங்கள் மகளில் ஒருவருக்கு சரியான சொத்து என்று கருதப்படுகிறான்.
-
-**Evaluator Feedback:**
-> The translation captures the core meaning but loses Austen's signature ironic tone and elegant simplicity through awkward phrasing and structural complexity. Key ironic elements like the paradoxical opening are diluted, and the prose reads more mechanical than literary.
-
-</details>
-
 
 ---
 
@@ -104,10 +105,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 2 | 3.6% |
-| 🟠 Acceptable (5-6) | 32 | 58.2% |
-| 🔴 Poor (3-4) | 8 | 14.5% |
-| ⚫ Failed (1-2) | 13 | 23.6% |
+| 🟡 Good (7-8) | 4 | 6.7% |
+| 🟠 Acceptable (5-6) | 35 | 58.3% |
+| 🔴 Poor (3-4) | 8 | 13.3% |
+| ⚫ Failed (1-2) | 13 | 21.7% |
 
 ---
 

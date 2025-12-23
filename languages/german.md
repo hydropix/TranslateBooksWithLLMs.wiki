@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.4/10 |
-| **Accuracy** | 7.0/10 |
-| **Fluency** | 6.2/10 |
-| **Style** | 6.1/10 |
-| **Total Tests** | 55 |
+| **Average Score** | 🟠 6.5/10 |
+| **Accuracy** | 7.1/10 |
+| **Fluency** | 6.3/10 |
+| **Style** | 6.2/10 |
+| **Total Tests** | 60 |
 | **Best Model** | [ministral-3](../models/ministral-3) |
 | **Worst Model** | [llama3.2](../models/llama3-2) |
 
@@ -24,6 +24,7 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [ministral-3](../models/ministral-3) | 🟡 7.8 | 8.0 | 7.6 | 7.2 |
+| [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) | 🟡 7.4 | 8.0 | 7.2 | 7.2 |
 | [qwen3:30b](../models/qwen3-30b) | 🟡 7.4 | 7.8 | 7.0 | 7.4 |
 | [gemma3:12b](../models/gemma3-12b) | 🟡 7.2 | 7.6 | 7.0 | 6.8 |
 | [gemma3:27b](../models/gemma3-27b) | 🟡 7.2 | 7.6 | 7.0 | 7.0 |
@@ -39,9 +40,9 @@
 
 ## Translation Examples
 
-### Walden (Henry David Thoreau, 1854)
+### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** qwen3:4b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -51,16 +52,16 @@
 > 
 
 **Translation (German):**
-> Ich ging in den Wald, weil ich absichtsvoll leben wollte, nur die wesentlichen Tatsachen des Lebens konfrontieren und herausfinden, was es zu lehren hatte – und nicht bei meinem Tod erkennen sollte, dass ich nicht gelebt hatte. Ich wollte nicht leben, was nicht Leben war, denn Leben ist so kostbar; ich wollte auch keine Resignation üben, es sei denn, sie wäre vollkommen notwendig. Ich wollte tief und gründlich leben und das gesamte Knochenmark des Lebens aussaugen.
+> Es ist eine allgemeinhin anerkannte Wahrheit, dass ein lediger Mann mit einem Vermögen unweigerlich eine Ehefrau sucht. Wenngleich die Gefühle oder Ansichten eines solchen Mannes bei seinem ersten Eintreten in eine Nachbarschaft nur wenig bekannt sein mögen, so ist diese Wahrheit doch so fest in den Köpfen der umliegenden Familien verankert, dass er als rechtmäßiges Eigentum einer ihrer Töchter betrachtet wird.
 
 **Evaluator Feedback:**
-> The translation captures Thoreau's philosophical intent and most key meanings accurately, with 'kostbar' effectively conveying 'dear' and 'Knochenmark' preserving the vivid marrow metaphor. Minor fluency issues include the awkward phrasing 'konfrontieren und herausfinden' (confront and find out) which doesn't flow as naturally as the original, and 'gründlich' adds an unnecessary modifier to 'live deep.'
+> The translation faithfully preserves Austen's meaning and ironic tone, with excellent vocabulary choices like 'allgemeinhin anerkannte Wahrheit' and 'rechtmäßiges Eigentum.' Minor fluency concerns arise from the lengthy subordinate clause structure, which, while grammatically correct, feels slightly more formal than necessary compared to the original's conversational irony.
 
 </details>
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** qwen3:30b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -70,16 +71,16 @@
 > 
 
 **Translation (German):**
-> Sie waren in Afghanistan, wie ich sehe. „Wie zum Teufel haben Sie das herausgefunden?“, fragte ich verblüfft. „Ach, das ist unwichtig“, sagte er und lachte leise vor sich hin. „Jetzt geht es um Hämoglobin. Sie sehen zweifellos die Bedeutung meiner Entdeckung?“ „Es ist chemisch zweifellos interessant, praktisch aber—“ „Mein Lieber, das ist die praktischste medizinisch-rechtliche Entdeckung der letzten Jahre. Sehen Sie nicht, dass dies einen unfehlbaren Test für Blutspuren bietet?“
+> „Sie waren in Afghanistan, wie ich sehe.“ „Wie zum Teufel wussten Sie das?“, fragte ich erstaunt. „Lassen Sie das“, sagte er und kicherte leise. „Die Frage ist nun die nach dem Hämoglobin. Sehen Sie zweifellos die Bedeutung dieses Fundes von mir?“ „Er ist zweifellos chemisch interessant“, antwortete ich, „aber in der Praxis—“ „Nun, mein lieber Mann, es ist die praktischste medizinisch-rechtliche Entdeckung seit Jahren. Sehen Sie nicht, dass sie uns einen unfehlbaren Test für Blutflecken liefert?
 
 **Evaluator Feedback:**
-> The translation accurately preserves the meaning and dialogue flow of the original, with appropriate register shifts between Watson and Holmes. Minor points: 'Wie zum Teufel' is slightly more colloquial than the original's 'How on earth,' and 'Mein Lieber' adds formality not present in 'Why, man,' but these choices work well for German conventions and maintain the character dynamics effectively.
+> The translation accurately captures the meaning and dialogue flow with only minor deviations (e.g., 'kicherte leise' is slightly more specific than 'chuckling'). The German reads naturally and maintains the Victorian-era formality, though 'mein lieber Mann' adds a touch of warmth not present in the original 'man,' and some phrasing feels marginally more formal than Doyle's original conversational tone.
 
 </details>
 
 ### Walden (Henry David Thoreau, 1854)
 
-**Model:** qwen3:30b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -89,10 +90,10 @@
 > 
 
 **Translation (German):**
-> Ich ging in den Wald, weil ich absichtsvoll leben wollte, nur den wesentlichen Tatsachen des Lebens gegenüberstehen und sehen, ob ich nicht lernen könnte, was es zu lehren hatte, und nicht, wenn ich starb, feststellen, dass ich nicht gelebt hatte. Ich wollte nicht leben, was kein Leben war, denn das Leben ist so kostbar; und ich wollte auch nicht Resignation üben, es sei denn, es war unbedingt notwendig. Ich wollte tief leben und das gesamte Mark des Lebens herauspressen.
+> Ich ging in den Wald, weil ich bewusst leben wollte, mich nur den wesentlichen Tatsachen des Lebens stellen und sehen wollte, ob ich nicht lernen könnte, was er mir zu lehren hatte, und nicht erst im Sterben entdecken wollte, dass ich nie wirklich gelebt hatte. Ich wollte nicht ein Leben führen, das kein Leben war, denn das Leben ist kostbar. Und ich wollte auch keine Resignation üben, es sei denn, sie wäre unbedingt notwendig. Ich wollte tief leben und das Mark aus dem Leben saugen.
 
 **Evaluator Feedback:**
-> The translation preserves Thoreau's philosophical meaning and deliberate intensity well, with strong choices like 'absichtsvoll' and 'das Mark des Lebens herauspressen.' Minor fluency issues include slightly awkward phrasing in 'nur den wesentlichen Tatsachen des Lebens gegenüberstehen' and the somewhat stiff 'feststellen, dass ich nicht gelebt hatte,' which slightly diminish the natural flow of the original's rhythmic prose.
+> The translation faithfully preserves Thoreau's meaning and philosophical intent, with excellent rendering of key concepts like 'deliberately' (bewusst), 'essential facts' (wesentlichen Tatsachen), and the vivid 'suck out all the marrow' (das Mark aus dem Leben saugen). Minor fluency issues include slightly awkward phrasing in 'mich nur den wesentlichen Tatsachen stellen' and the restructuring of the resignation clause, which slightly softens the original's emphatic parallel construction, though 
 
 </details>
 
@@ -104,10 +105,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 29 | 52.7% |
-| 🟠 Acceptable (5-6) | 20 | 36.4% |
-| 🔴 Poor (3-4) | 5 | 9.1% |
-| ⚫ Failed (1-2) | 1 | 1.8% |
+| 🟡 Good (7-8) | 33 | 55.0% |
+| 🟠 Acceptable (5-6) | 21 | 35.0% |
+| 🔴 Poor (3-4) | 5 | 8.3% |
+| ⚫ Failed (1-2) | 1 | 1.7% |
 
 ---
 

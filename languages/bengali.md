@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🔴 4.1/10 |
-| **Accuracy** | 5.1/10 |
-| **Fluency** | 4.1/10 |
-| **Style** | 3.9/10 |
-| **Total Tests** | 55 |
-| **Best Model** | [gemma3:27b](../models/gemma3-27b) |
+| **Average Score** | 🔴 4.3/10 |
+| **Accuracy** | 5.2/10 |
+| **Fluency** | 4.2/10 |
+| **Style** | 4.0/10 |
+| **Total Tests** | 60 |
+| **Best Model** | [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) |
 | **Worst Model** | [llama3.2](../models/llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) | 🟠 6.4 | 7.2 | 6.2 | 6.2 |
 | [gemma3:27b](../models/gemma3-27b) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
 | [qwen3:4b](../models/qwen3-4b) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
 | [qwen3:30b](../models/qwen3-30b) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
@@ -38,6 +39,25 @@
 ---
 
 ## Translation Examples
+
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Bengali):**
+> স্টুডিওর ঘরটি গোলাপের গাঢ় সুবাসে পরিপূর্ণ ছিল, আর হালকা গ্রীষ্মের বাতাস যখন বাগানের গাছগুলোর মধ্যে খেলা করত, তখন খোলা দরজা দিয়ে লাইলাকের ভারি সুগন্ধ ভেসে আসত, অথবা গোলাপি রঙের কাঁটাঝোপের আরও মিষ্টি সৌরভ আসত। পার্সিয়ান স্যাডল-ব্যাগের ডিভানের কোণে যেখানে তিনি শুয়েছিলেন, ধূমপান করছিলেন—যেমন তার অভ্যাস ছিল, অসংখ্য সিগারেট টেনে—লর্ড হেনরি ওটটন কেবল ল্যাবর্ণামের মধু-মিষ্টি এবং মধু-রঙের ফুলের চকচকে আভা দেখতে পাচ্ছিলেন।
+
+**Evaluator Feedback:**
+> The translation faithfully preserves the sensory richness and aesthetic focus of Wilde's prose, with accurate rendering of botanical imagery and atmospheric details. Minor fluency issues arise from the complex sentence structure and some awkward phrasing (e.g., 'খেলা করত' for 'stirred'), but the poetic tone and Victorian sensibility are well maintained.
+
+</details>
 
 ### Walden (Henry David Thoreau, 1854)
 
@@ -77,25 +97,6 @@
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
-
-**Model:** qwen3:4b
-**Score:** 🟠 6.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Bengali):**
-> সমস্ত মানুষের মনে একটি সাধারণ সত্য অবস্থিত যে, যে কোনো বিবাহবিহীন ধনী পুরুষ স্ত্রীর প্রয়োজন করে। যদিও তার প্রথম সম্প্রদায়ে প্রবেশ করার সময় তার ভাবনা বা মত কতটা অজ্ঞাত হয়, তবুও এই সত্যটি সেই পরিবারগুলির মাঝে অত্যন্ত স্থায়ীভাবে অবস্থিত হয়, যে তিনি তাদের কোনো একজন পুত্রীর স্বামী হিসাবে বিবেচিত হয়।
-
-**Evaluator Feedback:**
-> The translation captures the core meaning but loses Austen's signature ironic tone and elegant formality. The phrase 'সমস্ত মানুষের মনে' (in all people's minds) weakens the universal declaration, and 'স্বামী হিসাবে বিবেচিত' (considered as a husband) misses the satirical 'rightful property' phrasing that drives Austen's social critique.
-
-</details>
-
 
 ---
 
@@ -104,10 +105,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 2 | 3.6% |
-| 🟠 Acceptable (5-6) | 28 | 50.9% |
-| 🔴 Poor (3-4) | 11 | 20.0% |
-| ⚫ Failed (1-2) | 14 | 25.5% |
+| 🟡 Good (7-8) | 3 | 5.0% |
+| 🟠 Acceptable (5-6) | 32 | 53.3% |
+| 🔴 Poor (3-4) | 11 | 18.3% |
+| ⚫ Failed (1-2) | 14 | 23.3% |
 
 ---
 

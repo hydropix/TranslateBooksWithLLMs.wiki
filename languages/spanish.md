@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 7.0/10 |
-| **Accuracy** | 7.6/10 |
+| **Average Score** | 🟡 7.0/10 |
+| **Accuracy** | 7.7/10 |
 | **Fluency** | 7.0/10 |
 | **Style** | 6.7/10 |
-| **Total Tests** | 55 |
-| **Best Model** | [gemma3:12b](../models/gemma3-12b) |
+| **Total Tests** | 60 |
+| **Best Model** | [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) |
 | **Worst Model** | [llama3.2](../models/llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:27b-it-qat](../models/gemma3-27b-it-qat) | 🟡 7.8 | 8.2 | 7.8 | 7.4 |
 | [gemma3:12b](../models/gemma3-12b) | 🟡 7.8 | 8.4 | 7.6 | 7.8 |
 | [gemma3:27b](../models/gemma3-27b) | 🟡 7.8 | 8.6 | 7.8 | 7.8 |
 | [mistral-small:24b](../models/mistral-small-24b) | 🟡 7.6 | 8.0 | 7.4 | 7.2 |
@@ -38,6 +39,25 @@
 ---
 
 ## Translation Examples
+
+### Pride and Prejudice (Jane Austen, 1813)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟢 9.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Spanish):**
+> Es una verdad universalmente reconocida que un hombre soltero, en posesión de una buena fortuna, debe de necesitar una esposa. Por poco que se conozcan sus sentimientos o ideas al entrar por primera vez en un vecindario, esta verdad está tan firmemente arraigada en la mente de las familias circundantes, que se le considera la propiedad legítima de alguna de sus hijas.
+
+**Evaluator Feedback:**
+> The translation faithfully preserves Austen's meaning and ironic tone, with excellent rendering of the opening's satirical commentary on marriage and social expectations. Minor variations like 'debe de necesitar' (slightly less direct than 'must be in want of') and 'ideas' instead of 'views' are negligible, and the overall prose flows naturally in Spanish while maintaining the formal, period-appropriate register.
+
+</details>
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
@@ -58,9 +78,9 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
-**Model:** qwen3:4b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -70,29 +90,10 @@
 > 
 
 **Translation (Spanish):**
-> Fui a los bosques porque deseaba vivir deliberadamente, enfrentar solamente los hechos esenciales de la vida y ver si no podía aprender lo que tenía que enseñar, y no descubrir que, cuando llegara a morir, no había vivido. No deseaba vivir lo que no fuera vida; vivir es tan precioso; ni deseaba practicar la resignación, a menos que fuera completamente necesaria. Quería vivir profundamente y extraer toda la médula de la vida.
+> El estudio estaba impregnado del intenso aroma de las rosas, y cuando la ligera brisa de verano se agitaba entre los árboles del jardín, el pesado perfume de la lila, o la fragancia más sutil del espino floreciente, entraba por la puerta abierta. Desde la esquina del diván tapizado con alfombras persas en las que yacía tumbado, fumando, como solía hacer, innumerables cigarrillos, Lord Henry Wotton podía apenas vislumbrar el brillo de las flores dulces como la miel y de color ámbar de un laburno.
 
 **Evaluator Feedback:**
-> The translation preserves Thoreau's philosophical meaning and existential intensity very well, with accurate rendering of key concepts like 'deliberately,' 'essential facts,' and the vivid 'suck out all the marrow.' Minor fluency issues include slightly awkward word order in the conditional clause ('cuando llegara a morir, no había vivido') and 'practicar la resignación' which feels slightly formal compared to the original's natural rhythm.
-
-</details>
-
-### Pride and Prejudice (Jane Austen, 1813)
-
-**Model:** qwen3:8b
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Spanish):**
-> Es una verdad universalmente reconocida que un hombre soltero en posesión de una buena fortuna debe de estar en busca de una esposa. Poco importa cuán poco se conozcan las emociones o opiniones de tal hombre al primer ingreso en un vecindario, esta verdad está tan arraigada en las mentes de las familias vecinas, que se le considera la propiedad legítima de alguna de sus hijas.
-
-**Evaluator Feedback:**
-> The translation preserves the meaning and ironic tone effectively, with accurate rendering of Austen's famous opening. Minor fluency issues: 'debe de estar' is slightly awkward (better as 'debe estar'), and 'al primer ingreso' is less elegant than 'al llegar por primera vez,' but these are minor deviations that don't significantly impact the overall quality.
+> The translation preserves the sensory richness and aesthetic qualities of Wilde's prose effectively, with accurate rendering of botanical imagery and atmospheric details. Minor fluency issues exist in the restructured syntax ("el pesado perfume...entraba") which slightly disrupts the original's elegant flow, though the overall meaning and aesthetic tone remain well-maintained.
 
 </details>
 
@@ -103,10 +104,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 1 | 1.8% |
-| 🟡 Good (7-8) | 39 | 70.9% |
-| 🟠 Acceptable (5-6) | 12 | 21.8% |
-| 🔴 Poor (3-4) | 3 | 5.5% |
+| 🟢 Excellent (9-10) | 2 | 3.3% |
+| 🟡 Good (7-8) | 42 | 70.0% |
+| 🟠 Acceptable (5-6) | 13 | 21.7% |
+| 🔴 Poor (3-4) | 3 | 5.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

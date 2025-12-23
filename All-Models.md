@@ -2,6 +2,7 @@
 
 | Model                                         | Avg Score | Accuracy | Fluency | Style | Languages |
 |-----------------------------------------------|-----------|----------|---------|-------|-----------|
+| [gemma3:27b-it-qat](models/gemma3-27b-it-qat) | 🟡 7.1    | 7.6      | 7.0     | 6.8   | 95        |
 | [gemma3:27b](models/gemma3-27b)               | 🟡 7.1    | 7.7      | 7.1     | 6.8   | 95        |
 | [qwen3:30b](models/qwen3-30b)                 | 🟠 6.7    | 7.4      | 6.7     | 6.4   | 95        |
 | [gemma3:12b](models/gemma3-12b)               | 🟠 6.7    | 7.3      | 6.6     | 6.4   | 95        |
