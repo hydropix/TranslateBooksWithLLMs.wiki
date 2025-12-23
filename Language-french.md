@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.9/10 |
-| **Accuracy** | 7.3/10 |
-| **Fluency** | 6.9/10 |
-| **Style** | 6.5/10 |
-| **Total Tests** | 65 |
-| **Best Model** | [mistral-small:24b](Model-mistral-small-24b) |
+| **Average Score** | 🟠 7.0/10 |
+| **Accuracy** | 7.4/10 |
+| **Fluency** | 7.0/10 |
+| **Style** | 6.6/10 |
+| **Total Tests** | 70 |
+| **Best Model** | [ministral-3:14b](Model-ministral-3-14b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [ministral-3:14b](Model-ministral-3-14b) | 🟡 8.2 | 8.2 | 8.2 | 7.6 |
 | [mistral-small:24b](Model-mistral-small-24b) | 🟡 7.8 | 8.2 | 7.6 | 7.8 |
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟡 7.8 | 7.8 | 8.0 | 7.6 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.4 | 7.8 | 7.4 | 7.0 |
@@ -105,10 +106,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 3 | 4.6% |
-| 🟡 Good (7-8) | 42 | 64.6% |
-| 🟠 Acceptable (5-6) | 14 | 21.5% |
-| 🔴 Poor (3-4) | 6 | 9.2% |
+| 🟢 Excellent (9-10) | 4 | 5.7% |
+| 🟡 Good (7-8) | 46 | 65.7% |
+| 🟠 Acceptable (5-6) | 14 | 20.0% |
+| 🔴 Poor (3-4) | 6 | 8.6% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

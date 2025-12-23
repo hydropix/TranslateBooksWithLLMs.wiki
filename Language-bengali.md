@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🔴 4.4/10 |
-| **Accuracy** | 5.3/10 |
-| **Fluency** | 4.3/10 |
-| **Style** | 4.1/10 |
-| **Total Tests** | 65 |
-| **Best Model** | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) |
+| **Average Score** | 🔴 4.5/10 |
+| **Accuracy** | 5.4/10 |
+| **Fluency** | 4.5/10 |
+| **Style** | 4.3/10 |
+| **Total Tests** | 70 |
+| **Best Model** | [ministral-3:14b](Model-ministral-3-14b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [ministral-3:14b](Model-ministral-3-14b) | 🟠 6.6 | 7.2 | 6.2 | 6.6 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.4 | 7.2 | 6.2 | 6.2 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
 | [qwen3:4b](Model-qwen3-4b) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
@@ -62,6 +63,25 @@
 
 ### Walden (Henry David Thoreau, 1854)
 
+**Model:** ministral-3:14b
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Bengali):**
+> আমি বনে গিয়েছিলাম কারণ আমি জীবনকে সুস্পষ্টভাবে বাঁচতে চেয়েছিলাম—জীবনের মৌলিক সত্যগুলিকেই মুখোমুখি হতে, দেখতে চেয়েছিলাম কি শিখতে পারি তার কাছ থেকে, এবং যখন মৃত্যুর মুখোমুখি হব, তখন জানতে পারি যে আমি জীবনকে বাঁচিনি। আমি এমন জীবন বাঁচতে চাইনি যা জীবন নয়; জীবন তো এতই মূল্যবান! আর আমি এমনই আত্মসমর্পণ করতে চাইনি, যদি তা সম্পূর্ণ প্রয়োজনীয় না হয়। আমি গভীরভাবে বাঁচতে চেয়েছিলাম, জীবনের প্রতিটি রস আহরণ করতে—জীবনের মজ্জা শুষে নিতে।
+
+**Evaluator Feedback:**
+> The translation captures Thoreau's philosophical intent and key concepts with strong fidelity, preserving the emphasis on deliberate living and existential depth. Minor fluency issues arise from slightly awkward phrasing ("যখন মৃত্যুর মুখোমুখি হব" for "when I came to die") and the somewhat convoluted structure in places, though the poetic style and contemplative tone are well-maintained overall.
+
+</details>
+
+### Walden (Henry David Thoreau, 1854)
+
 **Model:** gemma3:12b
 **Score:** 🟡 7.0/10
 
@@ -79,25 +99,6 @@
 
 </details>
 
-### Moby-Dick (Herman Melville, 1851)
-
-**Model:** gemma3:27b
-**Score:** 🟡 7.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Bengali):**
-> আমাকে ইসমাইল বলুন। কয়েক বছর আগে – ঠিক কত বছর, তা বলাই বাহুল্য – আমার থলিতে বিশেষ অর্থ ছিল না, এবং ডাঙায় আমার মনোযোগ কাড়ার মতো কিছুই ছিল না। তাই ভাবলাম, একটু সমুদ্রযাত্রা করি এবং পৃথিবীর জলভাগটি দেখে আসি। এটি আমার মন খারাপ দূর করার এবং রক্ত সঞ্চালন স্বাভাবিক রাখার একটি উপায়। যখনই আমার মুখ গম্ভীর হয়ে আসে; যখনই আমার আত্মার মধ্যে স্যাঁতসেঁতে, ঝিরঝিরে নভেম্বরের মতো অনুভূতি হয়, তখনই আমি মনে করি যত দ্রুত সম্ভব সমুদ্রে যাওয়া উচিত।
-
-**Evaluator Feedback:**
-> The translation preserves most of the original meaning and philosophical tone, with faithful rendering of key metaphors like 'damp, drizzly November in my soul' as 'স্যাঁতসেঁতে, ঝিরঝিরে নভেম্বরের মতো অনুভূতি'—demonstrating strong understanding of Melville's introspective voice. However, some archaic formality is slightly diminished, and phrases like 'আমার থলিতে বিশেষ অর্থ ছিল না' could more elegantly capture the original's casual yet literary tone.
-
-</details>
-
 
 ---
 
@@ -106,10 +107,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 3 | 4.6% |
-| 🟠 Acceptable (5-6) | 36 | 55.4% |
-| 🔴 Poor (3-4) | 12 | 18.5% |
-| ⚫ Failed (1-2) | 14 | 21.5% |
+| 🟡 Good (7-8) | 5 | 7.1% |
+| 🟠 Acceptable (5-6) | 39 | 55.7% |
+| 🔴 Poor (3-4) | 12 | 17.1% |
+| ⚫ Failed (1-2) | 14 | 20.0% |
 
 ---
 

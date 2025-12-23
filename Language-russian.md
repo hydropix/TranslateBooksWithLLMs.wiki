@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.2/10 |
-| **Accuracy** | 6.8/10 |
-| **Fluency** | 6.2/10 |
-| **Style** | 5.9/10 |
-| **Total Tests** | 65 |
+| **Average Score** | 🟠 6.3/10 |
+| **Accuracy** | 6.9/10 |
+| **Fluency** | 6.3/10 |
+| **Style** | 6.0/10 |
+| **Total Tests** | 70 |
 | **Best Model** | [gemma3:27b](Model-gemma3-27b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -24,6 +24,7 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.6 | 7.8 | 7.6 | 7.0 |
+| [ministral-3:14b](Model-ministral-3-14b) | 🟡 7.6 | 7.8 | 7.8 | 7.2 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.4 | 7.6 | 7.4 | 7.2 |
 | [ministral-3](Model-ministral-3) | 🟡 7.4 | 7.4 | 7.6 | 6.8 |
 | [qwen3:30b](Model-qwen3-30b) | 🟡 7.2 | 7.6 | 7.4 | 6.6 |
@@ -40,6 +41,25 @@
 ---
 
 ## Translation Examples
+
+### Pride and Prejudice (Jane Austen, 1813)
+
+**Model:** ministral-3:14b
+**Score:** 🟢 9.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Russian):**
+> Это общеизвестная истина, что человек, обладающий значительным состоянием, непременно должен искать себе жену. Как бы ни были скрыты его чувства и взгляды при первом появлении в новой местности, эта истина так прочно укоренилась в умах окружающих семей, что он сразу же считается законной добычей одной из их дочерей.
+
+**Evaluator Feedback:**
+> The translation faithfully preserves Austen's ironic opening with excellent semantic fidelity, capturing the satirical tone through phrases like 'законной добычей' (rightful property/prey). The prose flows naturally in Russian with period-appropriate formality, though 'сразу же' adds slight immediacy not present in the original.
+
+</details>
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
@@ -83,25 +103,6 @@
 
 </details>
 
-### Moby-Dick (Herman Melville, 1851)
-
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Russian):**
-> Зовите меня Измаил. Лет несколько тому назад — неважно, сколько именно — не имея почти никаких денег в кошельке и не находя ничего особенного, что могло бы увлечь меня на суше, я решил немного поплавать и посмотреть на водную часть света. Это у меня способ прогнать тоску и привести в порядок кровообращение. Каждый раз, когда я замечаю, что начинаю хмуриться, когда в моей душе сырая, промозглая ноябрьская погода, я считаю наступившим время как можно скорее выйти в море.
-
-**Evaluator Feedback:**
-> The translation preserves meaning and archaic tone effectively, with strong equivalents like 'Зовите меня Измаил' and the poetic 'промозглая ноябрьская погода.' Minor fluency issues appear in 'я считаю наступившим время' (slightly awkward phrasing) and 'поплавать' (colloquial for 'sail'), where 'плавать' or 'путешествовать' might better match Melville's formal register.
-
-</details>
-
 
 ---
 
@@ -109,11 +110,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 36 | 55.4% |
-| 🟠 Acceptable (5-6) | 21 | 32.3% |
-| 🔴 Poor (3-4) | 3 | 4.6% |
-| ⚫ Failed (1-2) | 5 | 7.7% |
+| 🟢 Excellent (9-10) | 1 | 1.4% |
+| 🟡 Good (7-8) | 40 | 57.1% |
+| 🟠 Acceptable (5-6) | 21 | 30.0% |
+| 🔴 Poor (3-4) | 3 | 4.3% |
+| ⚫ Failed (1-2) | 5 | 7.1% |
 
 ---
 
