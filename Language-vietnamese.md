@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.9/10 |
-| **Accuracy** | 6.8/10 |
-| **Fluency** | 5.9/10 |
-| **Style** | 5.5/10 |
-| **Total Tests** | 30 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Average Score** | 🟠 6.2/10 |
+| **Accuracy** | 7.1/10 |
+| **Fluency** | 6.2/10 |
+| **Style** | 5.9/10 |
+| **Total Tests** | 65 |
+| **Best Model** | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,9 +23,16 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.0 | 7.8 | 6.8 | 6.8 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.8 | 7.8 | 6.8 | 6.8 |
+| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.8 | 7.4 | 6.6 | 6.6 |
+| [qwen3:30b](Model-qwen3-30b) | 🟠 6.6 | 7.4 | 6.6 | 6.6 |
+| [mistral-small:24b](Model-mistral-small-24b) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
 | [gemma3:12b](Model-gemma3-12b) | 🟠 6.4 | 7.2 | 6.4 | 5.8 |
+| [qwen3:8b](Model-qwen3-8b) | 🟠 6.2 | 7.2 | 6.2 | 6.0 |
 | [gemma3:4b](Model-gemma3-4b) | 🟠 6.2 | 7.0 | 6.2 | 6.0 |
+| [qwen3:4b](Model-qwen3-4b) | 🟠 6.0 | 7.0 | 6.0 | 5.6 |
+| [qwen3:14b](Model-qwen3-14b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
 | [ministral-3](Model-ministral-3) | 🟠 5.8 | 6.8 | 5.8 | 5.4 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🟠 5.4 | 6.2 | 5.4 | 5.0 |
 | [llama3.2](Model-llama3-2) | 🔴 4.8 | 5.8 | 4.8 | 4.2 |
@@ -34,29 +41,10 @@
 
 ## Translation Examples
 
-### Walden (Henry David Thoreau, 1854)
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
-**Model:** ministral-3
-**Score:** 🟡 7.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Vietnamese):**
-> Tôi đi vào rừng vì muốn sống một cách thực sự, muốn đối mặt chỉ với những sự thật cơ bản của cuộc sống và xem mình có thể học được điều gì từ nó, chứ không muốn đến khi chết mới phát hiện ra rằng mình chưa từng sống thật sự. Tôi không muốn sống một cuộc sống không phải là cuộc sống, vì sống thật đắt giá; cũng không muốn thực hành sự nhượng bộ, trừ khi thực sự cần thiết. Tôi muốn sống sâu sắc, hút hết tủy sống của cuộc sống.
-
-**Evaluator Feedback:**
-> The translation captures the philosophical essence and meaning of Thoreau's passage well, preserving key concepts like deliberate living and extracting life's marrow. However, some phrasings feel slightly awkward (e.g., 'sống một cách thực sự' vs. 'sống deliberately'), and the rhythmic intensity of the original's parallel structures is somewhat diminished in the Vietnamese rendering.
-
-</details>
-
-### Pride and Prejudice (Jane Austen, 1813)
-
-**Model:** gemma3:4b
-**Score:** 🟡 7.0/10
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -65,17 +53,17 @@
 > 
 
 **Translation (Vietnamese):**
-> Một chân lý đã được công nhận rộng rãi, đó là một người đàn ông độc thân sở hữu một gia sản tốt đẹp chắc hẳn phải khao khát một người vợ. Dù cảm xúc và ý kiến của người đàn ông này có ít người biết đến khi bước chân vào một khu phố mới, chân lý này vẫn được khắc sâu trong tâm trí của các gia đình xung quanh, khiến người đàn ông đó được coi là tài sản hợp pháp của một trong những cô con gái của họ.
+> Căn phòng tràn ngập hương thơm nồng nàn của hoa hồng, và khi làn gió mùa hè nhẹ thoảng qua giữa những hàng cây trong vườn, hương lilac đậm đặc lan vào qua cánh cửa mở, hoặc hương thơm dịu dàng hơn của bụi hồng dại nở rộ. Từ góc chiếc đi-van bọc túi yên ngựa Ba Tư nơi ông đang nằm, hút thuốc lá không kể xiết như thường lệ, Lord Henry Wotton vừa vặn có thể thoáng thấy ánh vàng óng ả của những bông hoa cây me tây, ngọt ngào như mật ong.
 
 **Evaluator Feedback:**
-> The translation captures the core meaning and ironic tone effectively, with accurate rendering of the satirical premise. However, the Vietnamese phrasing is somewhat formal and occasionally awkward (e.g., 'chắc hẳn phải khao khát' is slightly clunky), and the elegant irony of Austen's original is slightly diminished by more literal phrasing rather than maintaining the sophisticated narrative voice.
+> The translation captures the sensory richness and aesthetic qualities of Wilde's prose effectively, with accurate rendering of botanical imagery and atmospheric details. Minor fluency issues arise from slightly awkward phrasing ('vừa vặn có thể thoáng thấy' is somewhat clunky) and the translation of 'honey-sweet and honey-coloured' as separate concepts rather than a unified aesthetic impression, though the overall lyrical tone is well-preserved.
 
 </details>
 
 ### Walden (Henry David Thoreau, 1854)
 
-**Model:** gemma3:4b
-**Score:** 🟡 7.0/10
+**Model:** qwen3:30b
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -84,10 +72,29 @@
 > 
 
 **Translation (Vietnamese):**
-> Tôi đến khu rừng vì tôi muốn sống một cách có chủ đích, đối mặt với những sự thật cơ bản của cuộc sống và xem liệu tôi có thể học hỏi được điều gì từ nó, chứ không phải là khi sắp chết mới phát hiện ra mình đã không sống trọn vẹn. Tôi không muốn sống những điều không phải là cuộc sống, vì cuộc sống còn quý giá; cũng không muốn thực hành sự cam chịu trừ khi thật sự cần thiết. Tôi muốn sống sâu sắc và trải nghiệm hết hết những điều tốt đẹp của cuộc sống.
+> Tôi đến rừng vì mong muốn sống có chủ đích, đối diện trực tiếp với những điều cốt lõi của cuộc sống, xem liệu tôi có thể học được điều gì từ nó, và không để đến khi chết mà lại phát hiện mình chưa từng sống thực sự. Tôi không muốn sống những điều không phải là cuộc sống, vì cuộc sống quá quý giá; cũng không muốn chấp nhận sự cam chịu, trừ khi hoàn toàn không thể tránh khỏi. Tôi muốn sống sâu thẳm và hút cạn hết tinh hoa của cuộc sống.
 
 **Evaluator Feedback:**
-> The translation captures most of Thoreau's meaning accurately, though some nuances are lost—notably 'suck out all the marrow' becomes the softer 'trải nghiệm hết hết những điều tốt đẹp' (experience all the beautiful things), diminishing the visceral intensity of the original. The philosophical tone is mostly preserved but reads somewhat more conventional than Thoreau's distinctive voice.
+> The translation faithfully preserves Thoreau's meaning and philosophical intent, with strong rendering of key concepts like 'deliberately' (có chủ đích) and 'suck out all the marrow' (hút cạn hết tinh hoa). Minor fluency variations exist in phrasing, and the meditative, urgent tone is well-maintained throughout.
+
+</details>
+
+### Walden (Henry David Thoreau, 1854)
+
+**Model:** qwen3:30b-instruct
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Vietnamese):**
+> Tôi đến rừng vì tôi muốn sống một cách có chủ ý, đối diện chỉ với những sự thật thiết yếu của cuộc sống, để xem liệu tôi có thể học được điều gì mà cuộc sống muốn dạy, chứ không phải khi đến lúc chết rồi mới phát hiện ra rằng mình chưa từng sống thực sự. Tôi không muốn sống những điều không phải là cuộc sống, bởi sống là điều quý giá biết bao; cũng chẳng muốn chấp nhận sự buông xuôi, trừ khi thật sự không thể tránh khỏi. Tôi muốn sống sâu sắc, để rút tận cùng những tinh túy nhất của cuộc đời.
+
+**Evaluator Feedback:**
+> The translation captures Thoreau's philosophical intent and meaning with strong fidelity, preserving key concepts like deliberate living and extracting life's essence. Minor fluency issues exist with slightly awkward phrasing ('bởi sống là điều quý giá biết bao') and the style, while generally well-maintained, occasionally feels slightly more formal than the contemplative intimacy of the original.
 
 </details>
 
@@ -99,9 +106,9 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 9 | 30.0% |
-| 🟠 Acceptable (5-6) | 19 | 63.3% |
-| 🔴 Poor (3-4) | 2 | 6.7% |
+| 🟡 Good (7-8) | 25 | 38.5% |
+| 🟠 Acceptable (5-6) | 38 | 58.5% |
+| 🔴 Poor (3-4) | 2 | 3.1% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

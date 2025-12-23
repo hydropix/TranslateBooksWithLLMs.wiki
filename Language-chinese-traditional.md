@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.8/10 |
-| **Accuracy** | 6.3/10 |
-| **Fluency** | 5.7/10 |
-| **Style** | 5.4/10 |
-| **Total Tests** | 30 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Average Score** | 🟠 6.7/10 |
+| **Accuracy** | 7.1/10 |
+| **Fluency** | 6.6/10 |
+| **Style** | 6.4/10 |
+| **Total Tests** | 65 |
+| **Best Model** | [qwen3:30b](Model-qwen3-30b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,9 +23,16 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [qwen3:30b](Model-qwen3-30b) | 🟡 8.0 | 8.0 | 7.8 | 7.6 |
+| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.8 | 8.0 | 7.4 | 7.6 |
+| [qwen3:4b](Model-qwen3-4b) | 🟡 7.8 | 8.0 | 7.4 | 7.8 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.6 | 7.6 | 7.2 | 7.2 |
 | [gemma3:12b](Model-gemma3-12b) | 🟡 7.4 | 7.6 | 7.0 | 7.0 |
+| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟡 7.4 | 7.6 | 7.4 | 7.0 |
+| [qwen3:14b](Model-qwen3-14b) | 🟡 7.2 | 7.6 | 7.2 | 7.0 |
+| [mistral-small:24b](Model-mistral-small-24b) | 🟡 7.2 | 7.6 | 7.2 | 6.6 |
 | [ministral-3](Model-ministral-3) | 🟡 7.2 | 7.6 | 7.0 | 7.0 |
+| [qwen3:8b](Model-qwen3-8b) | 🟡 7.0 | 7.4 | 6.6 | 6.8 |
 | [gemma3:4b](Model-gemma3-4b) | 🟠 6.0 | 6.8 | 6.2 | 5.8 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🔴 4.4 | 5.0 | 4.8 | 3.6 |
 | [llama3.2](Model-llama3-2) | ⚫ 2.0 | 3.0 | 2.0 | 1.6 |
@@ -36,8 +43,8 @@
 
 ### Walden (Henry David Thoreau, 1854)
 
-**Model:** ministral-3
-**Score:** 🟡 8.0/10
+**Model:** qwen3:30b
+**Score:** 🟢 9.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -46,35 +53,16 @@
 > 
 
 **Translation (Chinese (Traditional)):**
-> 我前往森林，是因為我想要有意識地生活，只面對生命的本質真相，看看是否能從中學習它要教我的一切，而不是在臨終時才發現自己從未真正活過。我不願意虛度生命，因為活著本身如此珍貴；也不願意過於順從命運，除非萬不得已。我渴望深度地生活，要從生命中吸盡每一滴精華。
+> 我步入森林，是為了以最清醒的意識生活，直面生命的本質，探求它所要教導的真理，以免臨終之際才驚覺自己未曾真正活過。我不願過非真實的生活，因生命如此珍貴；亦不願屈服，除非萬不得已。我渴望深入生活，吸盡生命的精髓。
 
 **Evaluator Feedback:**
-> The translation faithfully preserves Thoreau's philosophical meaning and existential concerns, with excellent rendering of key concepts like 'live deliberately' (有意識地生活) and 'suck out all the marrow' (吸盡每一滴精華). Minor fluency variations exist—'虛度生命' is slightly less poetic than the original's 'live what was not life'—but the contemplative, earnest tone is well maintained throughout.
-
-</details>
-
-### Moby-Dick (Herman Melville, 1851)
-
-**Model:** ministral-3
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Chinese (Traditional)):**
-> 我是伊什梅爾。幾年前——不論精確是多久——口袋裡金錢寥寥無幾，岸上也沒有什麼特別的事物吸引我，於是我決定出海漂流一番，看看這個水域世界。這是我排遣心中鬱悶、調和血脈的方式。每當我發現自己面容陰沉、心情低落時；每當靈魂中充滿濕冷、霧霾的十一月般的沉悶，我便認為該立刻出海，盡快離開陸地。
-
-**Evaluator Feedback:**
-> The translation captures the meaning and archaic tone well, with effective rendering of Melville's metaphorical language about melancholy and the sea. Minor fluency issues include slightly awkward phrasing in "口袋裡金錢寥寥無幾" and "水域世界" which could be more idiomatic, but the overall literary quality and philosophical depth are well-preserved.
+> The translation captures Thoreau's philosophical intent and existential urgency with remarkable fidelity. The rendering of key concepts like "live deliberately" as "以最清醒的意識生活" and "suck out all the marrow of life" as "吸盡生命的精髓" demonstrates sophisticated understanding of both languages and the source material's deeper meanings. Minor stylistic variations exist (e.g., "屈服" for "practise resignation" is slightly more literal than interpretive), but the overall effect preserves Thoreau's passionate,
 
 </details>
 
 ### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
-**Model:** gemma3:12b
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -84,10 +72,29 @@
 > 
 
 **Translation (Chinese (Traditional)):**
-> 畫室瀰漫著濃郁的玫瑰香氣，每當夏日輕風吹拂過花園中的樹木，從敞開的門縫中便會傳來丁香的馥郁，或是粉花刺的更為清雅的香氣。躺臥在波斯鞍狀的長沙發角落，正按照慣例抽著無數支香菸的亨利·沃頓勳爵，可以勉強瞥見金黃色、蜜糖般香甜的槐樹花朵閃耀的光芒。
+> 書房裡瀰漫著濃郁的玫瑰香氣。當輕微的夏風在園中的樹木間吹拂時，透過敞開的門，便飄來了濃郁的丁香花香，或是更加清新的粉色薔薇的幽香。從鋪滿波斯馬鞍毯的長椅一角，他躺臥著，一如往常地抽著無數支香菸，亨利·沃頓勳爵恰好能望見一棵皂莢樹金黃而甜蜜的花朵閃爍著光澤。
 
 **Evaluator Feedback:**
-> The translation captures the sensory richness and aesthetic sensibility of Wilde's prose effectively, with accurate botanical references and appropriate vocabulary choices. Minor fluency issues arise from the complex sentence structure in the final clause, where the word order feels slightly awkward compared to natural Chinese prose flow.
+> The translation captures the sensory richness and aesthetic sensibility of Wilde's prose effectively, with accurate rendering of botanical details and atmospheric descriptions. Minor fluency issues arise from the long final sentence structure, which becomes somewhat unwieldy in Chinese despite maintaining the original's meaning and poetic quality.
+
+</details>
+
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Chinese (Traditional)):**
+> 「你曾在阿富汗待過，我看得出來。」「你到底怎麼知道的？」我驚訝地問道。「不必說了，」他一邊自笑自語，一邊說。「現在的問題是關於血紅素的。你一定也明白我這項發現的重要性吧？」「從化學的角度來看，的確很有趣，」我回答道，「但實際上—」 「我的天，這可是近年來最實用的法醫發現。難道你沒看出，它能給我們提供一種絕對可靠的血跡檢驗方法了嗎？」
+
+**Evaluator Feedback:**
+> The translation accurately captures the meaning and dialogue flow of the original text, with proper preservation of Holmes's deductive confidence and Watson's astonishment. Minor issues include slight awkwardness in "自笑自語" (self-laughing and self-talking) which could be more concise, and the phrasing "我的天" feels slightly informal compared to the original's measured tone, but overall maintains excellent fidelity to both content and Victorian-era character voice.
 
 </details>
 
@@ -98,11 +105,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 15 | 50.0% |
-| 🟠 Acceptable (5-6) | 7 | 23.3% |
-| 🔴 Poor (3-4) | 4 | 13.3% |
-| ⚫ Failed (1-2) | 4 | 13.3% |
+| 🟢 Excellent (9-10) | 1 | 1.5% |
+| 🟡 Good (7-8) | 45 | 69.2% |
+| 🟠 Acceptable (5-6) | 11 | 16.9% |
+| 🔴 Poor (3-4) | 4 | 6.2% |
+| ⚫ Failed (1-2) | 4 | 6.2% |
 
 ---
 

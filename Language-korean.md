@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🔴 4.6/10 |
-| **Accuracy** | 5.5/10 |
-| **Fluency** | 4.6/10 |
-| **Style** | 4.3/10 |
-| **Total Tests** | 30 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Average Score** | 🟠 5.3/10 |
+| **Accuracy** | 6.2/10 |
+| **Fluency** | 5.3/10 |
+| **Style** | 5.0/10 |
+| **Total Tests** | 65 |
+| **Best Model** | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,10 +23,17 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.8 | 7.4 | 6.8 | 6.4 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.8 | 7.6 | 6.8 | 6.6 |
 | [gemma3:12b](Model-gemma3-12b) | 🟠 6.2 | 7.0 | 6.0 | 5.8 |
+| [qwen3:30b](Model-qwen3-30b) | 🟠 6.0 | 7.0 | 6.0 | 5.6 |
+| [mistral-small:24b](Model-mistral-small-24b) | 🟠 6.0 | 6.8 | 6.2 | 5.6 |
+| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.0 | 6.8 | 6.0 | 5.6 |
 | [ministral-3](Model-ministral-3) | 🟠 5.8 | 6.6 | 5.8 | 5.2 |
+| [qwen3:4b](Model-qwen3-4b) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
+| [qwen3:14b](Model-qwen3-14b) | 🟠 5.6 | 6.4 | 5.8 | 5.2 |
 | [gemma3:4b](Model-gemma3-4b) | 🟠 5.6 | 6.6 | 5.6 | 5.4 |
+| [qwen3:8b](Model-qwen3-8b) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
 | [llama3.1:8b](Model-llama3-1-8b) | ⚫ 2.2 | 3.2 | 2.2 | 2.0 |
 | [llama3.2](Model-llama3-2) | ⚫ 1.0 | 1.8 | 1.0 | 1.0 |
 
@@ -72,9 +79,9 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
-**Model:** ministral-3
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 7.0/10
 
 <details>
@@ -84,12 +91,10 @@
 > 
 
 **Translation (Korean):**
-> 나는 숲으로 갔던 이유는 내가 진정으로 살아가길 원했기 때문이다. 삶의 본질적인 사실들만 직면하고, 그것이 가르쳐 줄 것을 배울 수 있는지 확인하고 싶었다. 그리고 죽어갈 때 내가 살아오지 않았다는 것을 발견하지 않기 위해서였다.
-
-나는 그저 삶이 아닌 가짜 삶을 살지 않길 원했고, 삶은 너무나 소중하기 때문에 그저 포기할 수도 없었다. 나는 깊게 살기를 원했고, 삶의 모든 영양분을 흡수하고 싶었다.
+> 아뜰리에는 짙은 장미 향기로 가득 차 있었고, 가벼운 여름 바람이 정원의 나무들 사이로 스쳐 지나갈 때마다 열린 문을 통해 풍성한 라일락 향기, 혹은 더 섬세한 분홍빛 가시덤불의 은은한 향기가 흘러 들어왔다. 그는 페르시아 안장 가방으로 만든 디반 구석에 누워 평소처럼 담배를 무수히 피우며 있었는데, 그의 시야에는 꿀처럼 달콤하고 꿀색을 띠는 금합수 꽃잎의 윤기가 어렴풋이 잡혔다.
 
 **Evaluator Feedback:**
-> The translation captures the core philosophical meaning and structure well, but loses some nuance in Thoreau's paradoxical phrasing (e.g., 'living is so dear' becomes somewhat flattened). The poetic intensity and rhythmic quality of the original prose are diminished, though the existential weight remains reasonably intact.
+> The translation captures the sensory richness and aesthetic atmosphere of Wilde's prose effectively, with accurate rendering of botanical imagery and atmospheric details. Minor issues include slightly awkward phrasing in places (e.g., '페르시아 안장 가방으로 만든 디반' is somewhat clunky) and the loss of some poetic flow in the original's rhythmic structure, though the overall aesthetic sensibility is well-preserved.
 
 </details>
 
@@ -101,10 +106,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 6 | 20.0% |
-| 🟠 Acceptable (5-6) | 14 | 46.7% |
-| 🔴 Poor (3-4) | 1 | 3.3% |
-| ⚫ Failed (1-2) | 9 | 30.0% |
+| 🟡 Good (7-8) | 17 | 26.2% |
+| 🟠 Acceptable (5-6) | 34 | 52.3% |
+| 🔴 Poor (3-4) | 5 | 7.7% |
+| ⚫ Failed (1-2) | 9 | 13.8% |
 
 ---
 

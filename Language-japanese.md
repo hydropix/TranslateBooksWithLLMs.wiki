@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🔴 4.9/10 |
-| **Accuracy** | 5.5/10 |
-| **Fluency** | 5.0/10 |
-| **Style** | 4.3/10 |
-| **Total Tests** | 30 |
+| **Average Score** | 🟠 5.4/10 |
+| **Accuracy** | 6.1/10 |
+| **Fluency** | 5.5/10 |
+| **Style** | 4.9/10 |
+| **Total Tests** | 65 |
 | **Best Model** | [gemma3:27b](Model-gemma3-27b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -24,15 +24,45 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.4 | 7.6 | 7.4 | 6.8 |
+| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.4 | 6.6 | 6.4 | 5.6 |
+| [mistral-small:24b](Model-mistral-small-24b) | 🟠 6.4 | 7.0 | 6.4 | 5.6 |
+| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.2 | 6.8 | 6.2 | 5.6 |
+| [qwen3:30b](Model-qwen3-30b) | 🟠 6.0 | 6.8 | 6.2 | 5.6 |
 | [ministral-3](Model-ministral-3) | 🟠 6.0 | 6.8 | 6.0 | 5.4 |
+| [qwen3:4b](Model-qwen3-4b) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
+| [qwen3:14b](Model-qwen3-14b) | 🟠 5.4 | 6.2 | 5.4 | 4.8 |
 | [gemma3:4b](Model-gemma3-4b) | 🟠 5.4 | 6.2 | 5.6 | 4.8 |
 | [gemma3:12b](Model-gemma3-12b) | 🟠 5.4 | 6.0 | 5.6 | 4.8 |
+| [qwen3:8b](Model-qwen3-8b) | 🟠 5.2 | 6.2 | 5.2 | 5.0 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🔴 3.4 | 4.0 | 3.6 | 2.8 |
 | [llama3.2](Model-llama3-2) | ⚫ 1.8 | 2.4 | 1.8 | 1.4 |
 
 ---
 
 ## Translation Examples
+
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Japanese):**
+> 「アフガニスタンへ行かれたことがあるようですね」
+「一体、どうしてそれがわかるのですか」と私は驚いて尋ねた。
+彼は楽しげに笑いながら、「気にしないでください」と言った。「今重要なのはヘモグロビンについてです。私のこの発見の意義がおわかりでしょうか？」
+「化学的には面白い発見でしょう。しかし、実際には――」
+「いいえ、これは長年の間でもっとも実用的な法医学上の発見です。血痕の有無を確実に判別できるということが、わかっていないのですか？」
+
+**Evaluator Feedback:**
+> The translation accurately conveys the meaning and dialogue flow of the original, with proper preservation of Holmes's deductive confidence and Watson's astonishment. Minor stylistic adjustments (「気にしないでください」 is slightly more formal than the casual dismissal of the original) and slight shifts in emphasis prevent a perfect score, but overall it captures the Victorian-era detective fiction tone effectively.
+
+</details>
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
@@ -76,25 +106,6 @@
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
-
-**Model:** gemma3:27b
-**Score:** 🟡 7.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Japanese):**
-> 好ましい財産を持つ独身男性は、必ず妻を必要としている、というのは一般的に認められている真実である。そのような男性の心境や考えが初対面の地域の人々にはほとんど知られていなくとも、この真実は周囲の人々の心に深く根付いており、彼は誰かの娘の当然の所有物であると考えられているのである。
-
-**Evaluator Feedback:**
-> The translation accurately captures the meaning and ironic tone of Austen's opening, though the Japanese phrasing is somewhat formal and rigid compared to the original's elegant flow. The key concepts—the universal 'truth,' the unmarried man's fortune, and the daughters as property—are all preserved, but the natural cadence of Austen's prose is slightly diminished in the target language.
-
-</details>
-
 
 ---
 
@@ -103,10 +114,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 5 | 16.7% |
-| 🟠 Acceptable (5-6) | 15 | 50.0% |
-| 🔴 Poor (3-4) | 4 | 13.3% |
-| ⚫ Failed (1-2) | 6 | 20.0% |
+| 🟡 Good (7-8) | 15 | 23.1% |
+| 🟠 Acceptable (5-6) | 36 | 55.4% |
+| 🔴 Poor (3-4) | 8 | 12.3% |
+| ⚫ Failed (1-2) | 6 | 9.2% |
 
 ---
 

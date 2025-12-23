@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.3/10 |
-| **Accuracy** | 6.8/10 |
-| **Fluency** | 6.4/10 |
-| **Style** | 5.9/10 |
-| **Total Tests** | 30 |
-| **Best Model** | [gemma3:12b](Model-gemma3-12b) |
+| **Average Score** | 🟠 6.9/10 |
+| **Accuracy** | 7.3/10 |
+| **Fluency** | 6.9/10 |
+| **Style** | 6.5/10 |
+| **Total Tests** | 65 |
+| **Best Model** | [mistral-small:24b](Model-mistral-small-24b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,9 +23,16 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [mistral-small:24b](Model-mistral-small-24b) | 🟡 7.8 | 8.2 | 7.6 | 7.8 |
+| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟡 7.8 | 7.8 | 8.0 | 7.6 |
+| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.4 | 7.8 | 7.4 | 7.0 |
 | [gemma3:12b](Model-gemma3-12b) | 🟡 7.4 | 7.8 | 7.6 | 7.0 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.4 | 7.4 | 7.6 | 7.0 |
+| [qwen3:14b](Model-qwen3-14b) | 🟡 7.2 | 7.8 | 7.2 | 6.8 |
+| [qwen3:30b](Model-qwen3-30b) | 🟡 7.2 | 7.8 | 7.2 | 6.8 |
 | [ministral-3](Model-ministral-3) | 🟡 7.2 | 7.4 | 7.2 | 6.6 |
+| [qwen3:8b](Model-qwen3-8b) | 🟡 7.0 | 7.4 | 7.0 | 6.4 |
+| [qwen3:4b](Model-qwen3-4b) | 🟠 6.8 | 7.4 | 6.6 | 6.4 |
 | [gemma3:4b](Model-gemma3-4b) | 🟠 6.6 | 7.2 | 6.6 | 5.8 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🟠 5.2 | 6.0 | 5.2 | 5.2 |
 | [llama3.2](Model-llama3-2) | 🔴 4.2 | 5.2 | 4.2 | 4.0 |
@@ -33,6 +40,25 @@
 ---
 
 ## Translation Examples
+
+### Pride and Prejudice (Jane Austen, 1813)
+
+**Model:** mistral-small:24b
+**Score:** 🟢 9.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (French):**
+> C'est une vérité universellement reconnue qu'un célibataire pourvu d'une belle fortune doit être en quête d'une épouse. Si peu que l'on connaisse ses sentiments ou ses opinions sur ce point, dès son arrivée dans un quartier, cette vérité est si bien ancrée dans l'esprit des familles environnantes qu'il est considéré comme la propriété légitime de l'une ou l'autre de leurs filles.
+
+**Evaluator Feedback:**
+> The translation faithfully preserves Austen's ironic meaning and satirical tone, with excellent equivalents like 'vérité universellement reconnue' and 'propriété légitime.' The prose flows naturally in French with only minor stylistic variations from the original.
+
+</details>
 
 ### Walden (Henry David Thoreau, 1854)
 
@@ -55,8 +81,8 @@
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** ministral-3
-**Score:** 🟡 8.0/10
+**Model:** qwen3:30b-instruct
+**Score:** 🟢 9.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -65,29 +91,10 @@
 > 
 
 **Translation (French):**
-> Il est un fait universellement reconnu qu’un homme célibataire en possession d’un bon patrimoine doit nécessairement chercher une épouse. Peu importe à quel point les sentiments ou les opinions d’un tel homme peuvent être méconnus dès son arrivée dans un quartier, cette vérité est si profondément ancrée dans l’esprit des familles environnantes qu’on le considère comme la propriété légitime de l’une ou l’autre de leurs filles.
+> Il est une vérité universellement reconnue qu’un homme célibataire, possédant une fortune considérable, doit nécessairement chercher une épouse. Quoique les sentiments ou les pensées de pareil homme puissent rester inconnus lorsqu’il arrive pour la première fois dans une région, cette vérité est si bien ancrée dans l’esprit des familles environnantes qu’il est considéré comme le bien légitime de l’une ou l’autre de leurs filles.
 
 **Evaluator Feedback:**
-> The translation accurately conveys Austen's meaning and ironic tone, with strong fluency in French. However, 'bon patrimoine' is slightly less elegant than 'belle fortune' would be, and 'quartier' (neighborhood/district) is less precise than the original's social context; 'propriété légitime' captures the irony well but 'rightful property' has a sharper satirical edge in English.
-
-</details>
-
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
-
-**Model:** ministral-3
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (French):**
-> « Vous avez été en Afghanistan, je le devine. » « Comment diable l’avez-vous su ? » demandai-je, stupéfait. « Peu importe, » dit-il en riant pour lui-même. « La question maintenant concerne l’hémoglobine. Sans doute voyez-vous l’importance de cette découverte à moi ? » « C’est intéressant, sans doute, du point de vue chimique, » répondis-je, « mais en pratique— » « Mais, mon cher, c’est la découverte médico-légale la plus pratique depuis des années ! Ne voyez-vous pas qu’elle nous offre un test 
-
-**Evaluator Feedback:**
-> The translation accurately preserves the meaning and dialogue flow of the original text with only minor issues. The phrase 'cette découverte à moi' is slightly awkward (should be 'cette découverte mienne' or 'ma découverte'), and 'chuckling to himself' rendered as 'riant pour lui-même' loses the subtle distinction between chuckling and laughing, but overall the Victorian tone and character dynamics are well maintained.
+> The translation faithfully preserves Austen's ironic opening with excellent semantic fidelity and natural French prose. Minor stylistic variations ("région" for neighborhood, "bien légitime" for property) are appropriate domestications that maintain the satirical tone and formal register of the original.
 
 </details>
 
@@ -98,10 +105,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 1 | 3.3% |
-| 🟡 Good (7-8) | 15 | 50.0% |
-| 🟠 Acceptable (5-6) | 8 | 26.7% |
-| 🔴 Poor (3-4) | 6 | 20.0% |
+| 🟢 Excellent (9-10) | 3 | 4.6% |
+| 🟡 Good (7-8) | 42 | 64.6% |
+| 🟠 Acceptable (5-6) | 14 | 21.5% |
+| 🔴 Poor (3-4) | 6 | 9.2% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

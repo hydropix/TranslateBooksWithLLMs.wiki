@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.2/10 |
-| **Accuracy** | 6.8/10 |
-| **Fluency** | 6.1/10 |
-| **Style** | 5.8/10 |
-| **Total Tests** | 30 |
+| **Average Score** | 🟠 6.5/10 |
+| **Accuracy** | 7.1/10 |
+| **Fluency** | 6.3/10 |
+| **Style** | 6.2/10 |
+| **Total Tests** | 65 |
 | **Best Model** | [ministral-3](Model-ministral-3) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -24,8 +24,15 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [ministral-3](Model-ministral-3) | 🟡 7.8 | 8.0 | 7.6 | 7.2 |
+| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.4 | 8.0 | 7.2 | 7.2 |
+| [qwen3:30b](Model-qwen3-30b) | 🟡 7.4 | 7.8 | 7.0 | 7.4 |
 | [gemma3:12b](Model-gemma3-12b) | 🟡 7.2 | 7.6 | 7.0 | 6.8 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.2 | 7.6 | 7.0 | 7.0 |
+| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟡 7.0 | 7.6 | 7.0 | 6.8 |
+| [mistral-small:24b](Model-mistral-small-24b) | 🟠 6.8 | 7.6 | 6.8 | 6.8 |
+| [qwen3:14b](Model-qwen3-14b) | 🟠 6.4 | 7.2 | 6.2 | 6.2 |
+| [qwen3:4b](Model-qwen3-4b) | 🟠 6.2 | 6.8 | 5.8 | 5.8 |
+| [qwen3:8b](Model-qwen3-8b) | 🟠 6.2 | 7.0 | 6.0 | 6.0 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🟠 5.6 | 6.6 | 5.6 | 5.6 |
 | [gemma3:4b](Model-gemma3-4b) | 🟠 5.4 | 6.2 | 5.4 | 4.8 |
 | [llama3.2](Model-llama3-2) | 🔴 3.8 | 4.8 | 3.8 | 3.4 |
@@ -36,7 +43,7 @@
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** ministral-3
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -46,35 +53,16 @@
 > 
 
 **Translation (German):**
-> Es ist eine allgemein anerkannte Wahrheit, dass ein unverheirateter Mann mit Vermögen, sobald er in eine Nachbarschaft kommt, zwangsläufig nach einer Ehefrau suchen muss. Wie wenig auch die Gefühle oder Ansichten eines solchen Mannes zunächst bekannt sein mögen, diese Wahrheit ist so tief in den Köpfen der umliegenden Familien verankert, dass man ihn als den rechtmäßigen Besitz von einer ihrer Töchter betrachtet.
+> Es ist eine allgemeinhin anerkannte Wahrheit, dass ein lediger Mann mit einem Vermögen unweigerlich eine Ehefrau sucht. Wenngleich die Gefühle oder Ansichten eines solchen Mannes bei seinem ersten Eintreten in eine Nachbarschaft nur wenig bekannt sein mögen, so ist diese Wahrheit doch so fest in den Köpfen der umliegenden Familien verankert, dass er als rechtmäßiges Eigentum einer ihrer Töchter betrachtet wird.
 
 **Evaluator Feedback:**
-> The translation accurately conveys Austen's meaning and maintains good fluency in German, though the ironic tone is slightly softened by the addition of 'zwangsläufig' (inevitably) which makes the satire more explicit rather than letting it emerge subtly from the absurdity of the premise itself.
-
-</details>
-
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
-
-**Model:** ministral-3
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (German):**
-> Das Atelier war erfüllt vom reichen Duft der Rosen, und wenn der leichte Sommerwind durch die Bäume des Gartens strich, drang durch die offene Tür der schwere Duft des Flieder oder das zartere Aroma der rosa blühenden Schlehe. Von der Ecke des Divans aus persischen Satteltaschen, auf dem er, wie üblich, unzählige Zigaretten rauchend lag, konnte Lord Henry Wotton gerade noch den Glanz der honigsüßen und honigfarbenen Blüten eines Goldregenbaums erblicken.
-
-**Evaluator Feedback:**
-> The translation preserves the sensory richness and aesthetic qualities of Wilde's prose effectively, with accurate rendering of botanical and olfactory details. Minor fluency issues arise from the complex sentence structure and the phrase 'Satteltaschen' (saddlebags) which, while literal, feels slightly awkward in German context compared to the original's elegant flow.
+> The translation faithfully preserves Austen's meaning and ironic tone, with excellent vocabulary choices like 'allgemeinhin anerkannte Wahrheit' and 'rechtmäßiges Eigentum.' Minor fluency concerns arise from the lengthy subordinate clause structure, which, while grammatically correct, feels slightly more formal than necessary compared to the original's conversational irony.
 
 </details>
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** ministral-3
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -84,14 +72,29 @@
 > 
 
 **Translation (German):**
-> „Sie waren in Afghanistan, das merke ich.“
-„Wie zum Teufel haben Sie das nur herausgefunden?“, fragte ich erstaunt.
-„Ach, egal“, sagte er und kicherte vor sich hin. „Jetzt geht es um Hämoglobin. Sie werden sicher die Bedeutung dieser meiner Entdeckung einsehen, oder?“
-„Interessant, zweifellos chemisch“, antwortete ich, „aber praktisch –“
-„Mein Gott, Mann, das ist die praktischste medizino-legale Entdeckung in Jahren! Sehen Sie nicht, dass sie uns einen unfehlbaren Test für Blutspuren liefert?“
+> „Sie waren in Afghanistan, wie ich sehe.“ „Wie zum Teufel wussten Sie das?“, fragte ich erstaunt. „Lassen Sie das“, sagte er und kicherte leise. „Die Frage ist nun die nach dem Hämoglobin. Sehen Sie zweifellos die Bedeutung dieses Fundes von mir?“ „Er ist zweifellos chemisch interessant“, antwortete ich, „aber in der Praxis—“ „Nun, mein lieber Mann, es ist die praktischste medizinisch-rechtliche Entdeckung seit Jahren. Sehen Sie nicht, dass sie uns einen unfehlbaren Test für Blutflecken liefert?
 
 **Evaluator Feedback:**
-> The translation accurately captures the meaning and dialogue flow of the original, with natural German phrasing. Minor issues include 'medizino-legale' (awkward compound) instead of the more standard 'medizinisch-rechtliche', and slight tone shifts in expressions like 'Mein Gott, Mann' versus Holmes's more measured British delivery.
+> The translation accurately captures the meaning and dialogue flow with only minor deviations (e.g., 'kicherte leise' is slightly more specific than 'chuckling'). The German reads naturally and maintains the Victorian-era formality, though 'mein lieber Mann' adds a touch of warmth not present in the original 'man,' and some phrasing feels marginally more formal than Doyle's original conversational tone.
+
+</details>
+
+### Walden (Henry David Thoreau, 1854)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (German):**
+> Ich ging in den Wald, weil ich bewusst leben wollte, mich nur den wesentlichen Tatsachen des Lebens stellen und sehen wollte, ob ich nicht lernen könnte, was er mir zu lehren hatte, und nicht erst im Sterben entdecken wollte, dass ich nie wirklich gelebt hatte. Ich wollte nicht ein Leben führen, das kein Leben war, denn das Leben ist kostbar. Und ich wollte auch keine Resignation üben, es sei denn, sie wäre unbedingt notwendig. Ich wollte tief leben und das Mark aus dem Leben saugen.
+
+**Evaluator Feedback:**
+> The translation faithfully preserves Thoreau's meaning and philosophical intent, with excellent rendering of key concepts like 'deliberately' (bewusst), 'essential facts' (wesentlichen Tatsachen), and the vivid 'suck out all the marrow' (das Mark aus dem Leben saugen). Minor fluency issues include slightly awkward phrasing in 'mich nur den wesentlichen Tatsachen stellen' and the restructuring of the resignation clause, which slightly softens the original's emphatic parallel construction, though 
 
 </details>
 
@@ -103,10 +106,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 15 | 50.0% |
-| 🟠 Acceptable (5-6) | 10 | 33.3% |
-| 🔴 Poor (3-4) | 4 | 13.3% |
-| ⚫ Failed (1-2) | 1 | 3.3% |
+| 🟡 Good (7-8) | 37 | 56.9% |
+| 🟠 Acceptable (5-6) | 22 | 33.8% |
+| 🔴 Poor (3-4) | 5 | 7.7% |
+| ⚫ Failed (1-2) | 1 | 1.5% |
 
 ---
 

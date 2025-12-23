@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.4/10 |
-| **Accuracy** | 6.3/10 |
-| **Fluency** | 5.3/10 |
-| **Style** | 5.2/10 |
-| **Total Tests** | 30 |
+| **Average Score** | 🟠 5.8/10 |
+| **Accuracy** | 6.7/10 |
+| **Fluency** | 5.7/10 |
+| **Style** | 5.6/10 |
+| **Total Tests** | 65 |
 | **Best Model** | [gemma3:12b](Model-gemma3-12b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -24,8 +24,15 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [gemma3:12b](Model-gemma3-12b) | 🟠 6.8 | 7.6 | 6.6 | 6.8 |
+| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.6 | 7.4 | 6.4 | 6.6 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.6 | 7.4 | 6.4 | 6.6 |
+| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
+| [qwen3:30b](Model-qwen3-30b) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
+| [qwen3:4b](Model-qwen3-4b) | 🟠 6.0 | 6.8 | 6.0 | 5.6 |
+| [qwen3:14b](Model-qwen3-14b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
 | [gemma3:4b](Model-gemma3-4b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
+| [qwen3:8b](Model-qwen3-8b) | 🟠 5.8 | 6.8 | 5.8 | 5.4 |
+| [mistral-small:24b](Model-mistral-small-24b) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
 | [ministral-3](Model-ministral-3) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🔴 4.4 | 5.2 | 4.4 | 3.8 |
 | [llama3.2](Model-llama3-2) | 🔴 3.2 | 4.0 | 3.2 | 2.6 |
@@ -33,6 +40,25 @@
 ---
 
 ## Translation Examples
+
+### Pride and Prejudice (Jane Austen, 1813)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Thai):**
+> เป็นที่ทราบกันโดยทั่วไปว่า สุภาพบุรุษผู้หนึ่งซึ่งมีทรัพย์สินสมบูรณ์ ย่อมต้องการภรรยาอย่างหลีกเลี่ยงไม่ได้ แม้ว่าความรู้สึกหรือความคิดเห็นของสุภาพบุรุษผู้นั้นจะไม่เป็นที่รู้จักมากนักเมื่อเพิ่งเข้ามาในละแวกนั้นก็ตาม ความจริงข้อนี้ฝังรากลึกอยู่ในจิตใจของครอบครัวโดยรอบ จนถือกันว่าเขาเป็นสมบัติที่ชอบธรรมของบุตรีคนใดคนหนึ่งในครอบครัวเหล่านั้น
+
+**Evaluator Feedback:**
+> The translation accurately captures the meaning and ironic tone of Austen's opening, with appropriate formal Thai vocabulary and structure. Minor fluency issues arise from the complex sentence construction, though the irony and social commentary remain well-preserved in the target language.
+
+</details>
 
 ### Walden (Henry David Thoreau, 1854)
 
@@ -72,25 +98,6 @@
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
-
-**Model:** gemma3:4b
-**Score:** 🟡 7.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Thai):**
-> เป็นความจริงที่ได้รับการยอมรับอย่างกว้างขวางว่า ผู้ชายคนเดียวที่มีฐานะร่ำรวยย่อมต้องมีความต้องการที่จะมีภรรยา แม้ว่าความรู้สึกหรือความคิดเห็นของเขาจะยังไม่เป็นที่รู้จักเมื่อเขาเข้ามาในละแวกนั้นมากนัก แต่ความจริงนี้ก็ฝังลึกอยู่ในความคิดของครอบครัวที่อยู่รอบข้าง ทำให้เขามีสถานะเป็นทรัพย์สินที่ถูกต้องตามกฎหมายของใครบางคนในบรรดาบุตรสาวของพวกเขา
-
-**Evaluator Feedback:**
-> The translation accurately conveys the core meaning and ironic tone of Austen's opening, with proper handling of the complex sentence structure and the satirical commentary on marriage expectations. Minor fluency issues arise from the length and complexity of the Thai rendering, and some stylistic nuance of Austen's wit is slightly softened in the translation.
-
-</details>
-
 
 ---
 
@@ -99,10 +106,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 8 | 26.7% |
-| 🟠 Acceptable (5-6) | 17 | 56.7% |
-| 🔴 Poor (3-4) | 2 | 6.7% |
-| ⚫ Failed (1-2) | 3 | 10.0% |
+| 🟡 Good (7-8) | 17 | 26.2% |
+| 🟠 Acceptable (5-6) | 42 | 64.6% |
+| 🔴 Poor (3-4) | 3 | 4.6% |
+| ⚫ Failed (1-2) | 3 | 4.6% |
 
 ---
 
