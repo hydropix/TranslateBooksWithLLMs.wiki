@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.3/10 |
-| **Accuracy** | 6.2/10 |
-| **Fluency** | 5.4/10 |
-| **Style** | 5.0/10 |
-| **Total Tests** | 70 |
-| **Best Model** | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) |
+| **Average Score** | 🟠 5.5/10 |
+| **Accuracy** | 6.3/10 |
+| **Fluency** | 5.5/10 |
+| **Style** | 5.1/10 |
+| **Total Tests** | 75 |
+| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.0 | 7.4 | 6.8 | 6.6 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.8 | 7.4 | 6.8 | 6.4 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.8 | 7.6 | 6.8 | 6.6 |
 | [gemma3:12b](Model-gemma3-12b) | 🟠 6.2 | 7.0 | 6.0 | 5.8 |
@@ -80,10 +81,10 @@
 
 </details>
 
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
+### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 7.0/10
+**Model:** mistralai/mistral-medium-3.1
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -92,10 +93,13 @@
 > 
 
 **Translation (Korean):**
-> 아뜰리에는 짙은 장미 향기로 가득 차 있었고, 가벼운 여름 바람이 정원의 나무들 사이로 스쳐 지나갈 때마다 열린 문을 통해 풍성한 라일락 향기, 혹은 더 섬세한 분홍빛 가시덤불의 은은한 향기가 흘러 들어왔다. 그는 페르시아 안장 가방으로 만든 디반 구석에 누워 평소처럼 담배를 무수히 피우며 있었는데, 그의 시야에는 꿀처럼 달콤하고 꿀색을 띠는 금합수 꽃잎의 윤기가 어렴풋이 잡혔다.
+> 부유한 독신 남자가 아내를 필요로 한다는 사실은 누구나 인정하는 진리이다.
+그런 남자가 처음 어떤 동네에 들어섰을 때 그의 생각이나 의도가 어떻든 간에,
+그 주변의 집안들은 이 진리를 너무도 확고히 믿기에,
+그 남자는 그들의 딸들 중 누군가의 당연한 재산으로 여겨진다.
 
 **Evaluator Feedback:**
-> The translation captures the sensory richness and aesthetic atmosphere of Wilde's prose effectively, with accurate rendering of botanical imagery and atmospheric details. Minor issues include slightly awkward phrasing in places (e.g., '페르시아 안장 가방으로 만든 디반' is somewhat clunky) and the loss of some poetic flow in the original's rhythmic structure, though the overall aesthetic sensibility is well-preserved.
+> The translation accurately conveys the meaning and captures most of Austen's ironic tone, though the opening phrase loses some of the original's universal proclamatory weight by omitting 'universally acknowledged.' The Korean flows naturally and maintains the satirical voice well, with minor stylistic adjustments that slightly soften the original's biting irony.
 
 </details>
 
@@ -107,10 +111,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 18 | 25.7% |
-| 🟠 Acceptable (5-6) | 38 | 54.3% |
-| 🔴 Poor (3-4) | 5 | 7.1% |
-| ⚫ Failed (1-2) | 9 | 12.9% |
+| 🟡 Good (7-8) | 21 | 28.0% |
+| 🟠 Acceptable (5-6) | 40 | 53.3% |
+| 🔴 Poor (3-4) | 5 | 6.7% |
+| ⚫ Failed (1-2) | 9 | 12.0% |
 
 ---
 

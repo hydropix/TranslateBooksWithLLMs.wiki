@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.0/10 |
+| **Average Score** | 🟡 7.1/10 |
 | **Accuracy** | 7.7/10 |
 | **Fluency** | 7.0/10 |
 | **Style** | 6.8/10 |
-| **Total Tests** | 70 |
+| **Total Tests** | 75 |
 | **Best Model** | [qwen3:30b-instruct](Model-qwen3-30b-instruct) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -24,6 +24,7 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟡 7.8 | 8.6 | 7.8 | 7.6 |
+| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.8 | 7.8 | 7.8 | 7.4 |
 | [gemma3:12b](Model-gemma3-12b) | 🟡 7.6 | 8.2 | 7.6 | 7.2 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.6 | 8.2 | 7.6 | 7.2 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟡 7.6 | 8.0 | 7.6 | 7.2 |
@@ -110,10 +111,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 2 | 2.9% |
-| 🟡 Good (7-8) | 51 | 72.9% |
-| 🟠 Acceptable (5-6) | 14 | 20.0% |
-| 🔴 Poor (3-4) | 3 | 4.3% |
+| 🟢 Excellent (9-10) | 2 | 2.7% |
+| 🟡 Good (7-8) | 56 | 74.7% |
+| 🟠 Acceptable (5-6) | 14 | 18.7% |
+| 🔴 Poor (3-4) | 3 | 4.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

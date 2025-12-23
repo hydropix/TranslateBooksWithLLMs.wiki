@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.3/10 |
-| **Accuracy** | 6.9/10 |
-| **Fluency** | 6.3/10 |
-| **Style** | 6.0/10 |
-| **Total Tests** | 70 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Average Score** | 🟠 6.4/10 |
+| **Accuracy** | 7.0/10 |
+| **Fluency** | 6.4/10 |
+| **Style** | 6.1/10 |
+| **Total Tests** | 75 |
+| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 8.2 | 8.4 | 7.8 | 7.8 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.6 | 7.8 | 7.6 | 7.0 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟡 7.6 | 7.8 | 7.8 | 7.2 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.4 | 7.6 | 7.4 | 7.2 |
@@ -63,8 +64,8 @@
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
+**Model:** mistralai/mistral-medium-3.1
+**Score:** 🟢 9.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -73,21 +74,21 @@
 > 
 
 **Translation (Russian):**
-> — Вы, я полагаю, бывали в Афганистане.
-— Откуда вам это известно? — спросил я, поражённый.
-— Неважно, — ответил он, посмеиваясь. — Сейчас вопрос касается гемоглобина. Сомневаюсь, что вы понимаете значение моего открытия?
-— Химически это, несомненно, любопытно, — ответил я, — но на практике…
-— Как же, это самое практичное медико-юридическое открытие за последние годы! Вы разве не видите, что оно дает нам безошибочный метод для обнаружения следов крови?
+> — Вы, я вижу, побывали в Афганистане.
+— Откуда, ради бога, вы это узнали? — удивился я.
+— Неважно, — отозвался он, тихо посмеиваясь. — А теперь речь о гемоглобине. Несомненно, вы понимаете значение моего открытия?
+— Безусловно, с химической точки зрения это интересно, — ответил я, — но на практике-то…
+— Да как же, друг мой! Это самое практическое судебно-медицинское открытие за последние годы. Разве не очевидно, что оно даёт нам безошибочный метод определения кровяных пятен?
 
 **Evaluator Feedback:**
-> The translation accurately captures the meaning and dialogue flow of the original, with strong preservation of Holmes's deductive confidence and Watson's astonishment. Minor issues include 'Сомневаюсь, что вы понимаете' (I doubt you understand) being slightly weaker than the original's confident assertion, and 'медико-юридическое' (medico-legal) being slightly more formal than necessary, but overall the Victorian tone and character voices are well-maintained.
+> The translation faithfully preserves meaning and reads naturally in Russian, with excellent dialogue flow and character voice. Minor style consideration: 'тихо посмеиваясь' (quietly chuckling) slightly softens the original's self-amusement, and 'друг мой' adds warmth not explicitly in the source, though both choices are defensible for Russian idiom.
 
 </details>
 
 ### Walden (Henry David Thoreau, 1854)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
+**Model:** mistralai/mistral-medium-3.1
+**Score:** 🟢 9.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -96,10 +97,17 @@
 > 
 
 **Translation (Russian):**
-> Я отправился в лес, потому что стремился жить осознанно, столкнуться лицом к лицу лишь с самыми существенными сторонами жизни и выяснить, чему она может научить, чтобы в конце пути не обнаружить, что я так и не жил по-настоящему. Я не хотел тратить жизнь на суррогат, ведь жизнь так дорога; и не стремился к смирению, если в нем не было крайней необходимости. Я хотел жить глубоко и извлечь из жизни всю ее сущность.
+> Я ушёл в лес, потому что хотел жить осознанно,
+лицом к лицу только с сущностью жизни,
+и узнать, смогу ли я извлечь из неё уроки,
+а не обнаружить в час смерти, что так и не жил.
+Я не хотел тратить жизнь на то, что жизнью не является —
+жизнь слишком дорога;
+не хотел смиряться, если в этом нет крайней нужды.
+Я хотел жить глубоко, высасывая весь костный мозг бытия.
 
 **Evaluator Feedback:**
-> The translation captures Thoreau's philosophical intent and most key meanings effectively, with strong preservation of the deliberate, introspective tone. Minor deviations include 'суррогат' (surrogate) being slightly more clinical than the original's implied 'what was not life,' and 'извлечь из жизни всю ее сущность' (extract all its essence) being somewhat less visceral than 'suck out all the marrow,' though both convey the essential meaning well.
+> The translation faithfully preserves Thoreau's meaning and philosophical intent, with excellent rendering of key concepts like 'deliberately' (осознанно) and the vivid metaphor of 'sucking the marrow' (высасывая костный мозг). The poetic line breaks and archaic tone effectively mirror the original's philosophical weight, though minor fluency adjustments in phrasing could enhance the natural Russian cadence.
 
 </details>
 
@@ -110,11 +118,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 1 | 1.4% |
-| 🟡 Good (7-8) | 40 | 57.1% |
-| 🟠 Acceptable (5-6) | 21 | 30.0% |
-| 🔴 Poor (3-4) | 3 | 4.3% |
-| ⚫ Failed (1-2) | 5 | 7.1% |
+| 🟢 Excellent (9-10) | 3 | 4.0% |
+| 🟡 Good (7-8) | 43 | 57.3% |
+| 🟠 Acceptable (5-6) | 21 | 28.0% |
+| 🔴 Poor (3-4) | 3 | 4.0% |
+| ⚫ Failed (1-2) | 5 | 6.7% |
 
 ---
 

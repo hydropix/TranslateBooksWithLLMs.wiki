@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.1/10 |
-| **Accuracy** | 7.7/10 |
-| **Fluency** | 7.1/10 |
-| **Style** | 6.8/10 |
-| **Total Tests** | 70 |
-| **Best Model** | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) |
+| **Average Score** | 🟡 7.2/10 |
+| **Accuracy** | 7.8/10 |
+| **Fluency** | 7.2/10 |
+| **Style** | 6.9/10 |
+| **Total Tests** | 75 |
+| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 8.2 | 8.6 | 8.2 | 8.2 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.8 | 8.2 | 7.8 | 7.4 |
 | [gemma3:12b](Model-gemma3-12b) | 🟡 7.8 | 8.4 | 7.6 | 7.8 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.8 | 8.6 | 7.8 | 7.8 |
@@ -80,10 +81,10 @@
 
 </details>
 
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
+### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
+**Model:** mistralai/mistral-medium-3.1
+**Score:** 🟢 9.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -92,10 +93,10 @@
 > 
 
 **Translation (Spanish):**
-> El estudio estaba impregnado del intenso aroma de las rosas, y cuando la ligera brisa de verano se agitaba entre los árboles del jardín, el pesado perfume de la lila, o la fragancia más sutil del espino floreciente, entraba por la puerta abierta. Desde la esquina del diván tapizado con alfombras persas en las que yacía tumbado, fumando, como solía hacer, innumerables cigarrillos, Lord Henry Wotton podía apenas vislumbrar el brillo de las flores dulces como la miel y de color ámbar de un laburno.
+> Es una verdad universalmente reconocida que un hombre soltero, poseedor de una gran fortuna, debe estar en busca de esposa. Por más que se desconozcan los sentimientos u opiniones de tal hombre al llegar por primera vez a un vecindario, esta verdad está tan arraigada en las mentes de las familias circundantes, que lo consideran propiedad legítima de alguna de sus hijas.
 
 **Evaluator Feedback:**
-> The translation preserves the sensory richness and aesthetic qualities of Wilde's prose effectively, with accurate rendering of botanical imagery and atmospheric details. Minor fluency issues exist in the restructured syntax ("el pesado perfume...entraba") which slightly disrupts the original's elegant flow, though the overall meaning and aesthetic tone remain well-maintained.
+> The translation faithfully preserves Austen's meaning and ironic tone, with excellent word choices like 'universalmente reconocida' and 'propiedad legítima' that capture the original's satirical voice. Minor stylistic variations exist ('vecindario' vs. neighborhood context), but the prose flows naturally in Spanish with authentic period-appropriate language.
 
 </details>
 
@@ -106,10 +107,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 2 | 2.9% |
-| 🟡 Good (7-8) | 52 | 74.3% |
-| 🟠 Acceptable (5-6) | 13 | 18.6% |
-| 🔴 Poor (3-4) | 3 | 4.3% |
+| 🟢 Excellent (9-10) | 4 | 5.3% |
+| 🟡 Good (7-8) | 55 | 73.3% |
+| 🟠 Acceptable (5-6) | 13 | 17.3% |
+| 🔴 Poor (3-4) | 3 | 4.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

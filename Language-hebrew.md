@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🔴 4.3/10 |
-| **Accuracy** | 5.0/10 |
-| **Fluency** | 4.3/10 |
-| **Style** | 4.1/10 |
-| **Total Tests** | 70 |
+| **Average Score** | 🔴 4.5/10 |
+| **Accuracy** | 5.2/10 |
+| **Fluency** | 4.5/10 |
+| **Style** | 4.3/10 |
+| **Total Tests** | 75 |
 | **Best Model** | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -24,6 +24,7 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.2 | 7.6 | 6.8 | 7.0 |
+| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.2 | 7.8 | 7.0 | 7.2 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.4 | 7.2 | 6.2 | 6.4 |
 | [gemma3:12b](Model-gemma3-12b) | 🟠 6.2 | 7.0 | 6.2 | 5.8 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟠 6.2 | 7.0 | 6.2 | 6.2 |
@@ -63,8 +64,8 @@
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 7.0/10
+**Model:** mistralai/mistral-medium-3.1
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -73,17 +74,19 @@
 > 
 
 **Translation (Hebrew):**
-> אמת כללית, המוכרת לכל, היא שגבר רווק ובעל הון, חייב להיות זקוק לאישה. יהיו אשר יהיו רגשותיו או דעותיו של גבר כזה עם כניסתו לשכונה חדשה, אמת זו מושרשת היטב בתודעתן של המשפחות הסובבות, עד שהוא נחשב לרכוש הלגיטימי של אחת מבנותיהן.
+> אמת מוכרת לכל היא, כי גבר רווק בעל הון נאה חייב להיות זקוק לאישה.
+למרות שרגשותיו ודעותיו של אדם כזה עלולים להיות בלתי מוכרים בעת כניסתו לראשונה לשכונה,
+אמת זו כה מושרשת במוחן של המשפחות הסובבות, עד שהוא נחשב לרכוש החוקי של אחת מבנותיהן.
 
 **Evaluator Feedback:**
-> The translation accurately conveys the meaning and captures Austen's ironic opening, though the Hebrew phrasing is somewhat formal and occasionally awkward (e.g., 'יהיו אשר יהיו' feels archaic). The ironic tone is preserved but with slightly reduced naturalness compared to the original's elegant simplicity.
+> The translation captures the meaning and ironic tone effectively, with accurate rendering of Austen's famous opening. Minor fluency issues arise from slightly formal phrasing ('זקוק להיות' could be smoother) and the structure feels marginally more rigid than the original, though the style and satirical voice remain well-preserved.
 
 </details>
 
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
+### Walden (Henry David Thoreau, 1854)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 7.0/10
+**Model:** mistralai/mistral-medium-3.1
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -92,10 +95,16 @@
 > 
 
 **Translation (Hebrew):**
-> הסטודיו היה מלא בריח עשיר של ורדים, וכאשר משב רוח הקיץ הקל הערים בין עצי הגינה, חדרו דרך הדלת הפתוחה ניחוח כבד של לילך, או הבושם העדין של שיח ורוד-פריחה. מפינת הספה, עמוסה בכריות סדל פרסיות עליה שכב, מעשן כנהוג, סיגריות רבות, יכול היה הלורד הנרי ווטון להבחין בקושי בברק הפרחים המתוקים כדבש וזהובים-דבש של לבנה.
+> הלכתי ליער כי רציתי לחיות במתכוון,
+להתמודד רק עם העובדות החיוניות של החיים,
+ולראות אם לא אוכל ללמוד מה יש לו ללמד –
+ולא, כשאגיע למותי, לגלות שלא חייתי כלל.
+לא רציתי לחיות חיים שאינם חיים, שהרי החיים יקרים כל כך;
+גם לא רציתי להתאמן בויתור, אלא אם כן זה יהיה הכרחי לחלוטין.
+רציתי לחיות בעומק, לינוק עד טיפת המוח האחרונה של החיים.
 
 **Evaluator Feedback:**
-> The translation captures most of the sensory richness and aesthetic details of Wilde's prose, with accurate rendering of the floral imagery and atmospheric description. However, the Hebrew syntax becomes somewhat awkward in places (particularly 'זהובים-דבש' and the construction of the final clause), and the lyrical flow of the original is partially compromised by structural constraints of the target language.
+> The translation faithfully preserves Thoreau's philosophical meaning and existential concerns, with strong rendering of key concepts like 'deliberately' (במתכוון) and 'essential facts' (העובדות החיוניות). The poetic structure and repetitive cadence are well-maintained, though 'לינוק עד טיפת המוח האחרונה' is a slightly creative interpretation of 'suck out all the marrow' that, while evocative, adds a layer not present in the original.
 
 </details>
 
@@ -107,10 +116,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 17 | 24.3% |
-| 🟠 Acceptable (5-6) | 19 | 27.1% |
-| 🔴 Poor (3-4) | 15 | 21.4% |
-| ⚫ Failed (1-2) | 19 | 27.1% |
+| 🟡 Good (7-8) | 21 | 28.0% |
+| 🟠 Acceptable (5-6) | 20 | 26.7% |
+| 🔴 Poor (3-4) | 15 | 20.0% |
+| ⚫ Failed (1-2) | 19 | 25.3% |
 
 ---
 

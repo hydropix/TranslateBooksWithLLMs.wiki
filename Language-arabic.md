@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.7/10 |
-| **Accuracy** | 6.4/10 |
-| **Fluency** | 5.6/10 |
-| **Style** | 5.3/10 |
-| **Total Tests** | 70 |
+| **Average Score** | 🟠 5.8/10 |
+| **Accuracy** | 6.5/10 |
+| **Fluency** | 5.7/10 |
+| **Style** | 5.4/10 |
+| **Total Tests** | 75 |
 | **Best Model** | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -26,6 +26,7 @@
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.6 | 7.8 | 7.4 | 7.2 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.6 | 8.0 | 7.6 | 7.4 |
 | [qwen3:30b](Model-qwen3-30b) | 🟡 7.0 | 7.6 | 7.0 | 6.4 |
+| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.0 | 7.6 | 6.8 | 6.8 |
 | [gemma3:12b](Model-gemma3-12b) | 🟠 6.8 | 7.6 | 6.8 | 6.6 |
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.6 | 7.2 | 6.6 | 6.0 |
 | [qwen3:14b](Model-qwen3-14b) | 🟠 6.2 | 6.8 | 6.2 | 5.8 |
@@ -107,10 +108,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 28 | 40.0% |
-| 🟠 Acceptable (5-6) | 27 | 38.6% |
-| 🔴 Poor (3-4) | 8 | 11.4% |
-| ⚫ Failed (1-2) | 7 | 10.0% |
+| 🟡 Good (7-8) | 32 | 42.7% |
+| 🟠 Acceptable (5-6) | 28 | 37.3% |
+| 🔴 Poor (3-4) | 8 | 10.7% |
+| ⚫ Failed (1-2) | 7 | 9.3% |
 
 ---
 

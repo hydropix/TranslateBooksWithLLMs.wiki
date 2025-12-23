@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.0/10 |
-| **Accuracy** | 6.6/10 |
-| **Fluency** | 6.0/10 |
-| **Style** | 5.7/10 |
-| **Total Tests** | 70 |
-| **Best Model** | [ministral-3:14b](Model-ministral-3-14b) |
+| **Average Score** | 🟠 6.1/10 |
+| **Accuracy** | 6.7/10 |
+| **Fluency** | 6.1/10 |
+| **Style** | 5.8/10 |
+| **Total Tests** | 75 |
+| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.8 | 8.0 | 7.8 | 7.6 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟡 7.6 | 8.0 | 7.4 | 7.2 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.4 | 7.6 | 7.4 | 7.0 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.2 | 7.6 | 7.4 | 7.0 |
@@ -41,6 +42,29 @@
 ---
 
 ## Translation Examples
+
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
+
+**Model:** mistralai/mistral-medium-3.1
+**Score:** 🟢 9.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Polish):**
+> — Był pan chyba w Afganistanie, domyślam się.
+— Skąd, u licha, pan wie? — zapytałem zdumiony.
+— Nie ma sprawy — odparł, chichocząc pod nosem. — Teraz chodzi o hemoglobinę. Z pewnością dostrzega pan znaczenie mojego odkrycia?
+— Bez wątpienia jest ciekawe pod względem chemicznym — odpowiedziałem — ale pod względem praktycznym…
+— Ależ, człowieku, to najpraktyczniejsze odkrycie medycyny sądowej od lat! Nie rozumie pan, że daje nam nieomylny test na plamy krwi?
+
+**Evaluator Feedback:**
+> The translation faithfully preserves the meaning and dialogue dynamics of the original, with excellent naturalization of Holmes's deductive manner and Watson's astonishment. Minor stylistic variations (e.g., 'u licha' for 'on earth', 'hemoglobinę' spelling) are appropriate Polish equivalents that maintain the period tone and character voices effectively.
+
+</details>
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
@@ -80,25 +104,6 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** qwen3:30b
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Polish):**
-> Poszedłem do lasu, ponieważ chciałem żyć celowo, stawić czoła jedynie istotnym faktom życia i zobaczyć, czy nie mogę się nauczyć, czego mi ma nauczyć, a nie odkryć, że nie żyłem, kiedy przyjdzie mi umrzeć. Nie chciałem żyć tym, co nie było życiem, bo życie jest tak cenne, ani chciałem praktykować rezygnacji, chyba że było to konieczne. Chciałem żyć głęboko i wycisnąć z życia całą miazgę.
-
-**Evaluator Feedback:**
-> The translation preserves Thoreau's philosophical meaning and intent very well, capturing the deliberate life philosophy and the famous 'suck out all the marrow' metaphor effectively with 'wycisnąć z życia całą miazgę.' Minor fluency issues arise from slightly awkward phrasing in places (e.g., 'czego mi ma nauczyć' is somewhat clunky), and the prose reads as translated rather than naturally composed, though the philosophical tone and style are well maintained overall.
-
-</details>
-
 
 ---
 
@@ -106,11 +111,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 29 | 41.4% |
-| 🟠 Acceptable (5-6) | 31 | 44.3% |
-| 🔴 Poor (3-4) | 6 | 8.6% |
-| ⚫ Failed (1-2) | 4 | 5.7% |
+| 🟢 Excellent (9-10) | 1 | 1.3% |
+| 🟡 Good (7-8) | 33 | 44.0% |
+| 🟠 Acceptable (5-6) | 31 | 41.3% |
+| 🔴 Poor (3-4) | 6 | 8.0% |
+| ⚫ Failed (1-2) | 4 | 5.3% |
 
 ---
 

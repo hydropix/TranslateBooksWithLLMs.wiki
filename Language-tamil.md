@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🔴 4.6/10 |
-| **Accuracy** | 5.5/10 |
-| **Fluency** | 4.6/10 |
-| **Style** | 4.2/10 |
-| **Total Tests** | 70 |
-| **Best Model** | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) |
+| **Average Score** | 🔴 4.7/10 |
+| **Accuracy** | 5.7/10 |
+| **Fluency** | 4.7/10 |
+| **Style** | 4.4/10 |
+| **Total Tests** | 75 |
+| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.0 | 7.6 | 6.6 | 7.0 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.2 | 7.2 | 6.2 | 6.0 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.2 | 7.2 | 6.2 | 6.0 |
 | [gemma3:12b](Model-gemma3-12b) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
@@ -41,6 +42,44 @@
 ---
 
 ## Translation Examples
+
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
+
+**Model:** mistralai/mistral-medium-3.1
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Tamil):**
+> அந்த ஓவியக் கூடம் ரோஜாமலர்களின் செழுமையான வாசனையால் நிரம்பியிருந்தது. இளம் கோடைக்காற்று தோட்ட மரங்களுக்கிடையே அசைந்தபோது, திறந்திருந்த கதவின் வழியாக மல்லிகையின் கனமான மணமோ, இளஞ்சிவப்பு மலர்களின் மெல்லிய நறுமணமோ உள்ளே புகுந்தது. பாரசீகக் குதிரைமேல் பைகளால் ஆன டிவானின் மூலை ஒன்றில் படுத்துக்கொண்டு, வழக்கம்போல் எண்ணிலடங்கா சிகரெட்டுகளை புகைத்துக்கொண்டிருந்த லார்ட் ஹென்றி வாட்டன், லபர்னம் மரத்தின் தேனினும் இனிப்பான, தேனின் நிறமுடைய மலர்களின் மினுமினுப்பை மட்டும் தெரிந்து கொள்ள முடிந்தது.
+
+**Evaluator Feedback:**
+> The translation faithfully preserves the sensory richness and aesthetic details of Wilde's prose, with accurate rendering of floral imagery and the languorous atmosphere. Minor fluency issues arise from the long, complex final sentence structure, though the poetic sensibility and Victorian aestheticism are well maintained.
+
+</details>
+
+### Walden (Henry David Thoreau, 1854)
+
+**Model:** mistralai/mistral-medium-3.1
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Tamil):**
+> நான் காட்டுக்குச் சென்றேன்—ஏனெனில், திட்டமிட்டு வாழ விரும்பினேன்; வாழ்வின் அடிப்படை உண்மைகளை மட்டுமே எதிர்கொண்டு, அதிலிருந்து நான் கற்றுக்கொள்ள முடியுமா என்று பார்க்க விரும்பினேன்; இறக்கும் போது, நான் வாழவில்லை என்று கண்டுபிடிக்காமல் இருக்கவும். வாழ்வது மிகவும் விலைமதிப்பானது, அதனால்தான் வாழ்வல்லாததை வாழ விரும்பவில்லை; அவசியமில்லாமல், துறவறத்தைப் பழகவும் விரும்பவில்லை. ஆழமாக வாழ்ந்து, வாழ்வின் எலும்புச் சத்தையெல்லாம் உறிஞ்சிக் குடிக்க விரும்பினேன்.
+
+**Evaluator Feedback:**
+> The translation captures the philosophical essence and meaning of Thoreau's passage well, with faithful rendering of key concepts like deliberate living and extracting life's marrow. Minor fluency issues arise from complex sentence structures and the phrase 'எலும்புச் சத்தையெல்லாம் உறிஞ்சிக் குடிக்க' (literally 'suck out all the bone essence'), which, while poetic, slightly differs from the original's metaphorical intensity.
+
+</details>
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
@@ -61,44 +100,6 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 7.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Tamil):**
-> நான் வேண்டுமென்றே வாழ்வதற்காகக் காடுகளுக்குச் சென்றேன், வாழ்க்கையின் அத்தியாவசியமான உண்மைகளை மட்டுமே எதிர்கொள்ளவும், அது எனக்கு என்ன கற்பிக்கிறதோ அதைக் கற்றுக்கொள்ளவும் விரும்பினேன். நான் இறக்கும்போது, நான் வாழ்ந்ததாகக் கண்டுபிடிக்காமல் இருக்க வேண்டுமென்று நினைத்தேன். வாழ்வாக இல்லாத ஒன்றை வாழ விரும்பவில்லை; வாழ்க்கை மிகவும் அருமையானது. தேவைப்பட்டால் தவிர, சமாதானத்தை ஏற்கவும் விரும்பவில்லை. ஆழமாக வாழவும், வாழ்க்கையின் சாரத்தை முழுமையாக உறிஞ்சவும் விரும்பினேன்.
-
-**Evaluator Feedback:**
-> The translation captures Thoreau's philosophical intent and most key meanings accurately, with strong rendering of the central metaphors like 'suck out all the marrow of life' (சாரத்தை உறிஞ்ச). However, some sentence constructions feel slightly awkward in Tamil, and the lyrical, meditative quality of the original prose is somewhat diminished by more literal phrasing in places.
-
-</details>
-
-### Pride and Prejudice (Jane Austen, 1813)
-
-**Model:** ministral-3
-**Score:** 🟡 7.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Tamil):**
-> உலகெங்கும் ஏற்றுக்கொள்ளப்பட்ட உண்மை ஒன்றுண்டு: ஒரு தனிமனிதன் நல்ல செல்வத்தைக் கொண்டிருக்கும்போது, அவன் திருமணம் செய்து கொள்ள வேண்டிய அவசியம் இருப்பதாகக் கருதப்படுகிறது. எவ்வளவு குறைவாகவோ அத்தனிமனிதனின் உணர்வுகள் அல்லது பார்வைகள் புதிய பகுதிக்கு வந்ததும் அறியப்படாவிட்டாலும், இந்த உண்மை அப்பகுதியைச் சுற்றியுள்ள குடும்பங்களின் மனங்களில் மிகவும் நிலையானதாகக் கருதப்படுகிறது. எனவே அவர்கள் மகள்களில் ஒருவருக்கு அவன் உரிமையாளாகக் கருதப்படுகிறான்.
-
-**Evaluator Feedback:**
-> The translation captures the core meaning and ironic tone effectively, preserving Austen's satirical commentary on marriage conventions. However, some phrasing feels slightly awkward in Tamil, and the elegant simplicity of the original's opening is somewhat diluted by more elaborate constructions.
-
-</details>
-
 
 ---
 
@@ -107,10 +108,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 5 | 7.1% |
-| 🟠 Acceptable (5-6) | 42 | 60.0% |
-| 🔴 Poor (3-4) | 10 | 14.3% |
-| ⚫ Failed (1-2) | 13 | 18.6% |
+| 🟡 Good (7-8) | 8 | 10.7% |
+| 🟠 Acceptable (5-6) | 44 | 58.7% |
+| 🔴 Poor (3-4) | 10 | 13.3% |
+| ⚫ Failed (1-2) | 13 | 17.3% |
 
 ---
 

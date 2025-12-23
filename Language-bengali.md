@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🔴 4.5/10 |
-| **Accuracy** | 5.4/10 |
-| **Fluency** | 4.5/10 |
-| **Style** | 4.3/10 |
-| **Total Tests** | 70 |
-| **Best Model** | [ministral-3:14b](Model-ministral-3-14b) |
+| **Average Score** | 🔴 4.7/10 |
+| **Accuracy** | 5.6/10 |
+| **Fluency** | 4.6/10 |
+| **Style** | 4.5/10 |
+| **Total Tests** | 75 |
+| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.0 | 7.6 | 6.6 | 7.0 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟠 6.6 | 7.2 | 6.2 | 6.6 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.4 | 7.2 | 6.2 | 6.2 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
@@ -82,8 +83,8 @@
 
 ### Walden (Henry David Thoreau, 1854)
 
-**Model:** gemma3:12b
-**Score:** 🟡 7.0/10
+**Model:** mistralai/mistral-medium-3.1
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -92,10 +93,10 @@
 > 
 
 **Translation (Bengali):**
-> আমি অরণ্যে গিয়েছিলাম কারণ আমি ইচ্ছাকৃতভাবে বাঁচতে চেয়েছিলাম, জীবনের মূল সত্যগুলির মুখোমুখি হতে এবং দেখতে চেয়েছিলাম যে আমি তা থেকে কী শিখতে পারি, এবং মৃত্যুর সময় আবিষ্কার করতে না চাই যে আমি জীবনযাপন করিনি। আমি এমন কিছু বাঁচতে চাইনি যা জীবন নয়, জীবন এত মূল্যবান; এবং আমি আত্মসমর্পণ করতে চাইনি, যতক্ষণ না তা একেবারে প্রয়োজনীয় ছিল। আমি গভীর ভাবে বাঁচতে চেয়েছিলাম এবং জীবনের সমস্ত সারEssence শুষে নিতে চেয়েছিলাম।
+> আমি বনে গিয়েছিলাম কারণ আমি সচেতনভাবে বাঁচতে চেয়েছিলাম, জীবনের মূল সত্যগুলোর মুখোমুখি হতে, দেখতে চেয়েছিলাম সেখান থেকে আমি কী শিখতে পারি—আর মৃত্যুর সময় এসে যেন আবিষ্কার না করি যে আমি আসলে বাঁচিনি। আমি সেই জীবন যাপন করতে চাইনি যা জীবন নয়, কারণ জীবন আমার কাছে অত্যন্ত মূল্যবান; আর আমি আত্মসমর্পণও অনুশীলন করতে চাইনি, যদি না তা সম্পূর্ণ প্রয়োজনীয় হয়। আমি গভীরভাবে বাঁচতে চেয়েছিলাম, জীবনের সব মজ্জা পর্যন্ত শুষে নিতে চেয়েছিলাম।
 
 **Evaluator Feedback:**
-> The translation accurately captures Thoreau's philosophical meaning and existential concerns, though the phrase 'সারEssence' (mixing Bengali with English) is a notable error that disrupts fluency. The philosophical tone is largely preserved, but some sentences feel slightly stiff compared to the original's rhythmic intensity.
+> The translation captures Thoreau's philosophical meaning and intensity remarkably well, with faithful rendering of key concepts like 'deliberately' (সচেতনভাবে) and the vivid metaphor of 'sucking the marrow' (মজ্জা শুষে নেওয়া). Minor fluency issues arise from slightly awkward phrasing in places like 'সেখান থেকে আমি কী শিখতে পারি' which could flow more naturally, but the contemplative tone and philosophical weight are well-preserved overall.
 
 </details>
 
@@ -107,10 +108,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 5 | 7.1% |
-| 🟠 Acceptable (5-6) | 39 | 55.7% |
-| 🔴 Poor (3-4) | 12 | 17.1% |
-| ⚫ Failed (1-2) | 14 | 20.0% |
+| 🟡 Good (7-8) | 9 | 12.0% |
+| 🟠 Acceptable (5-6) | 40 | 53.3% |
+| 🔴 Poor (3-4) | 12 | 16.0% |
+| ⚫ Failed (1-2) | 14 | 18.7% |
 
 ---
 
