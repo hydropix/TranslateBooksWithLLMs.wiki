@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.0/10 |
+| **Average Score** | 🟠 6.1/10 |
 | **Accuracy** | 6.9/10 |
-| **Fluency** | 5.9/10 |
-| **Style** | 5.8/10 |
-| **Total Tests** | 85 |
+| **Fluency** | 6.0/10 |
+| **Style** | 5.9/10 |
+| **Total Tests** | 100 |
 | **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -27,14 +27,17 @@
 | [gemma3:12b](Model-gemma3-12b) | 🟠 6.8 | 7.6 | 6.6 | 6.8 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟠 6.8 | 7.6 | 6.6 | 6.6 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟠 6.8 | 7.6 | 6.6 | 7.0 |
+| [translategemma:27b](Model-translategemma-27b) | 🟠 6.8 | 7.4 | 6.8 | 6.4 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.6 | 7.4 | 6.4 | 6.6 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.6 | 7.4 | 6.4 | 6.6 |
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
+| [translategemma:12b](Model-translategemma-12b) | 🟠 6.6 | 7.4 | 6.6 | 6.4 |
 | [qwen3:30b](Model-qwen3-30b) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
 | [qwen3:4b](Model-qwen3-4b) | 🟠 6.0 | 6.8 | 6.0 | 5.6 |
 | [qwen3:14b](Model-qwen3-14b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
 | [gemma3:4b](Model-gemma3-4b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
+| [translategemma:4b](Model-translategemma-4b) | 🟠 6.0 | 6.6 | 6.0 | 5.6 |
 | [qwen3:8b](Model-qwen3-8b) | 🟠 5.8 | 6.8 | 5.8 | 5.4 |
 | [mistral-small:24b](Model-mistral-small-24b) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
 | [ministral-3](Model-ministral-3) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
@@ -110,10 +113,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 27 | 31.8% |
-| 🟠 Acceptable (5-6) | 52 | 61.2% |
-| 🔴 Poor (3-4) | 3 | 3.5% |
-| ⚫ Failed (1-2) | 3 | 3.5% |
+| 🟡 Good (7-8) | 36 | 36.0% |
+| 🟠 Acceptable (5-6) | 58 | 58.0% |
+| 🔴 Poor (3-4) | 3 | 3.0% |
+| ⚫ Failed (1-2) | 3 | 3.0% |
 
 ---
 

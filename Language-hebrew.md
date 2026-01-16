@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🔴 4.8/10 |
-| **Accuracy** | 5.5/10 |
-| **Fluency** | 4.8/10 |
-| **Style** | 4.6/10 |
-| **Total Tests** | 85 |
+| **Average Score** | 🟠 5.0/10 |
+| **Accuracy** | 5.7/10 |
+| **Fluency** | 5.0/10 |
+| **Style** | 4.8/10 |
+| **Total Tests** | 100 |
 | **Best Model** | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -28,8 +28,11 @@
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 7.2 | 7.6 | 6.8 | 7.0 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟠 6.8 | 7.6 | 6.6 | 6.8 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.4 | 7.2 | 6.2 | 6.4 |
+| [translategemma:12b](Model-translategemma-12b) | 🟠 6.4 | 7.0 | 6.4 | 6.0 |
+| [translategemma:27b](Model-translategemma-27b) | 🟠 6.4 | 7.2 | 6.4 | 6.2 |
 | [gemma3:12b](Model-gemma3-12b) | 🟠 6.2 | 7.0 | 6.2 | 5.8 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟠 6.2 | 7.0 | 6.2 | 6.2 |
+| [translategemma:4b](Model-translategemma-4b) | 🟠 5.8 | 6.2 | 5.8 | 5.2 |
 | [qwen3:30b](Model-qwen3-30b) | 🟠 5.6 | 6.2 | 5.6 | 5.0 |
 | [mistral-small:24b](Model-mistral-small-24b) | 🟠 5.6 | 6.6 | 5.6 | 5.4 |
 | [ministral-3](Model-ministral-3) | 🟠 5.2 | 6.0 | 5.2 | 4.8 |
@@ -118,10 +121,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 29 | 34.1% |
-| 🟠 Acceptable (5-6) | 22 | 25.9% |
-| 🔴 Poor (3-4) | 15 | 17.6% |
-| ⚫ Failed (1-2) | 19 | 22.4% |
+| 🟡 Good (7-8) | 36 | 36.0% |
+| 🟠 Acceptable (5-6) | 29 | 29.0% |
+| 🔴 Poor (3-4) | 16 | 16.0% |
+| ⚫ Failed (1-2) | 19 | 19.0% |
 
 ---
 

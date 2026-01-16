@@ -10,10 +10,10 @@
 | Metric | Value |
 |--------|-------|
 | **Average Score** | 🟡 7.3/10 |
-| **Accuracy** | 7.9/10 |
+| **Accuracy** | 7.8/10 |
 | **Fluency** | 7.3/10 |
-| **Style** | 7.0/10 |
-| **Total Tests** | 85 |
+| **Style** | 6.9/10 |
+| **Total Tests** | 100 |
 | **Best Model** | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -30,14 +30,17 @@
 | [gemma3:12b](Model-gemma3-12b) | 🟡 7.8 | 8.4 | 7.6 | 7.8 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.8 | 8.6 | 7.8 | 7.8 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟡 7.8 | 8.2 | 7.8 | 7.8 |
+| [translategemma:12b](Model-translategemma-12b) | 🟡 7.8 | 7.8 | 7.8 | 7.0 |
 | [mistral-small:24b](Model-mistral-small-24b) | 🟡 7.6 | 8.0 | 7.4 | 7.2 |
 | [ministral-3](Model-ministral-3) | 🟡 7.6 | 8.2 | 7.4 | 7.2 |
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟡 7.6 | 7.8 | 7.6 | 7.0 |
+| [translategemma:27b](Model-translategemma-27b) | 🟡 7.4 | 7.6 | 7.6 | 6.8 |
 | [qwen3:30b](Model-qwen3-30b) | 🟡 7.2 | 7.6 | 7.4 | 6.6 |
 | [qwen3:8b](Model-qwen3-8b) | 🟡 7.0 | 7.8 | 7.0 | 6.8 |
 | [gemma3:4b](Model-gemma3-4b) | 🟡 7.0 | 7.4 | 7.2 | 6.4 |
 | [qwen3:4b](Model-qwen3-4b) | 🟠 6.8 | 7.6 | 6.6 | 6.6 |
 | [qwen3:14b](Model-qwen3-14b) | 🟠 6.8 | 7.2 | 7.0 | 6.4 |
+| [translategemma:4b](Model-translategemma-4b) | 🟠 6.8 | 7.0 | 7.2 | 5.8 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🟠 6.2 | 6.8 | 6.2 | 5.6 |
 | [llama3.2](Model-llama3-2) | 🟠 5.0 | 6.0 | 5.0 | 4.8 |
 
@@ -109,10 +112,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 6 | 7.1% |
-| 🟡 Good (7-8) | 63 | 74.1% |
-| 🟠 Acceptable (5-6) | 13 | 15.3% |
-| 🔴 Poor (3-4) | 3 | 3.5% |
+| 🟢 Excellent (9-10) | 7 | 7.0% |
+| 🟡 Good (7-8) | 74 | 74.0% |
+| 🟠 Acceptable (5-6) | 16 | 16.0% |
+| 🔴 Poor (3-4) | 3 | 3.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

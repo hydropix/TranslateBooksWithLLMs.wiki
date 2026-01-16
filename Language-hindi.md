@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.7/10 |
-| **Accuracy** | 6.6/10 |
-| **Fluency** | 5.7/10 |
-| **Style** | 5.4/10 |
-| **Total Tests** | 85 |
+| **Average Score** | 🟠 5.8/10 |
+| **Accuracy** | 6.7/10 |
+| **Fluency** | 5.8/10 |
+| **Style** | 5.5/10 |
+| **Total Tests** | 100 |
 | **Best Model** | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -27,14 +27,17 @@
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 7.0 | 7.8 | 6.8 | 6.8 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.8 | 7.8 | 6.8 | 6.6 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟠 6.8 | 7.8 | 6.8 | 7.0 |
+| [translategemma:27b](Model-translategemma-27b) | 🟠 6.8 | 7.8 | 6.8 | 6.6 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟠 6.6 | 7.2 | 6.6 | 6.2 |
+| [translategemma:12b](Model-translategemma-12b) | 🟠 6.6 | 7.2 | 6.6 | 6.0 |
 | [qwen3:30b](Model-qwen3-30b) | 🟠 6.4 | 7.2 | 6.4 | 6.2 |
 | [gemma3:12b](Model-gemma3-12b) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
 | [mistral-small:24b](Model-mistral-small-24b) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
 | [qwen3:4b](Model-qwen3-4b) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
 | [gemma3:4b](Model-gemma3-4b) | 🟠 5.4 | 6.4 | 5.4 | 5.0 |
+| [translategemma:4b](Model-translategemma-4b) | 🟠 5.4 | 6.4 | 5.4 | 4.8 |
 | [qwen3:14b](Model-qwen3-14b) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
 | [ministral-3](Model-ministral-3) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
 | [qwen3:8b](Model-qwen3-8b) | 🔴 4.0 | 5.0 | 4.0 | 3.4 |
@@ -110,10 +113,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 28 | 32.9% |
-| 🟠 Acceptable (5-6) | 44 | 51.8% |
-| 🔴 Poor (3-4) | 9 | 10.6% |
-| ⚫ Failed (1-2) | 4 | 4.7% |
+| 🟡 Good (7-8) | 35 | 35.0% |
+| 🟠 Acceptable (5-6) | 51 | 51.0% |
+| 🔴 Poor (3-4) | 10 | 10.0% |
+| ⚫ Failed (1-2) | 4 | 4.0% |
 
 ---
 
