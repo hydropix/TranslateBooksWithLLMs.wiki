@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🔴 4.7/10 |
-| **Accuracy** | 5.6/10 |
-| **Fluency** | 4.6/10 |
-| **Style** | 4.5/10 |
-| **Total Tests** | 75 |
-| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
-| **Worst Model** | [llama3.2](Model-llama3-2) |
+| **Average Score** | 🟠 6.8/10 |
+| **Accuracy** | 7.4/10 |
+| **Fluency** | 6.4/10 |
+| **Style** | 6.8/10 |
+| **Total Tests** | 5 |
+| **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
+| **Worst Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
 
 ---
 
@@ -23,21 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.0 | 7.6 | 6.6 | 7.0 |
-| [ministral-3:14b](Model-ministral-3-14b) | 🟠 6.6 | 7.2 | 6.2 | 6.6 |
-| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.4 | 7.2 | 6.2 | 6.2 |
-| [gemma3:27b](Model-gemma3-27b) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
-| [qwen3:4b](Model-qwen3-4b) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
-| [qwen3:30b](Model-qwen3-30b) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
-| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 5.2 | 6.2 | 5.2 | 5.0 |
-| [gemma3:12b](Model-gemma3-12b) | 🟠 5.0 | 6.0 | 5.0 | 4.8 |
-| [qwen3:14b](Model-qwen3-14b) | 🔴 4.8 | 5.8 | 4.6 | 4.6 |
-| [mistral-small:24b](Model-mistral-small-24b) | 🔴 4.8 | 5.8 | 4.8 | 4.4 |
-| [ministral-3](Model-ministral-3) | 🔴 4.8 | 5.8 | 4.8 | 4.4 |
-| [qwen3:8b](Model-qwen3-8b) | 🔴 4.0 | 5.0 | 4.0 | 3.8 |
-| [gemma3:4b](Model-gemma3-4b) | 🔴 3.2 | 4.2 | 3.2 | 3.0 |
-| [llama3.1:8b](Model-llama3-1-8b) | ⚫ 1.2 | 2.0 | 1.2 | 1.2 |
-| [llama3.2](Model-llama3-2) | ⚫ 1.0 | 1.8 | 1.0 | 1.0 |
+| [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟠 6.8 | 7.4 | 6.4 | 6.8 |
 
 ---
 
@@ -45,7 +31,7 @@
 
 ### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
-**Model:** gemma3:27b-it-qat
+**Model:** google/gemini-2.0-flash-001
 **Score:** 🟡 8.0/10
 
 <details>
@@ -55,17 +41,36 @@
 > 
 
 **Translation (Bengali):**
-> স্টুডিওর ঘরটি গোলাপের গাঢ় সুবাসে পরিপূর্ণ ছিল, আর হালকা গ্রীষ্মের বাতাস যখন বাগানের গাছগুলোর মধ্যে খেলা করত, তখন খোলা দরজা দিয়ে লাইলাকের ভারি সুগন্ধ ভেসে আসত, অথবা গোলাপি রঙের কাঁটাঝোপের আরও মিষ্টি সৌরভ আসত। পার্সিয়ান স্যাডল-ব্যাগের ডিভানের কোণে যেখানে তিনি শুয়েছিলেন, ধূমপান করছিলেন—যেমন তার অভ্যাস ছিল, অসংখ্য সিগারেট টেনে—লর্ড হেনরি ওটটন কেবল ল্যাবর্ণামের মধু-মিষ্টি এবং মধু-রঙের ফুলের চকচকে আভা দেখতে পাচ্ছিলেন।
+> স্টুডিওটি গোলাপের সুগন্ধে পরিপূর্ণ ছিল, এবং গ্রীষ্মের হালকা বাতাস যখন বাগানের গাছপালার মধ্যে দিয়ে বয়ে যেত, তখন খোলা দরজা দিয়ে ভেসে আসত লিলাকের ভারী সুবাস, অথবা গোলাপী থর্নের আরও সূক্ষ্ম সুগন্ধ। পারস্যের স্যাডল-ব্যাগের ডিভানের কোণে শুয়ে, নিজের অভ্যাস মতো অজস্র সিগারেট টানতে টানতে লর্ড হেনরি ওটন ল্যাবার্নামের মধু-মিষ্টি এবং মধু-বর্ণের পুষ্পগুলির ঝলক দেখতে পাচ্ছিলেন।
 
 **Evaluator Feedback:**
-> The translation faithfully preserves the sensory richness and aesthetic focus of Wilde's prose, with accurate rendering of botanical imagery and atmospheric details. Minor fluency issues arise from the complex sentence structure and some awkward phrasing (e.g., 'খেলা করত' for 'stirred'), but the poetic tone and Victorian sensibility are well maintained.
+> The translation accurately preserves Wilde's sensory-rich language and aesthetic focus, with strong rendering of the floral imagery and luxurious atmosphere. Minor fluency issues arise from slightly awkward phrasing ('টানতে টানতে' feels somewhat repetitive) and the compound adjective 'মধু-মিষ্টি এবং মধু-বর্ণের' could flow more naturally, but the overall style and meaning are well-maintained.
+
+</details>
+
+### Pride and Prejudice (Jane Austen, 1813)
+
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 7.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Bengali):**
+> এটা সর্বজনস্বীকৃত একটি সত্য যে, একজন বিত্তবান অবিবাহিত পুরুষ নিশ্চিতভাবেই একজন জীবনসঙ্গিনী খুঁজে থাকেন। কোনো ব্যক্তি যখন প্রথম কোনো এলাকায় আসেন, তখন তাঁর অনুভূতি বা উদ্দেশ্য সম্পর্কে খুব কম জানা গেলেও আশেপাশের পরিবারগুলোর মনে এই সত্যটি এমনভাবে গেঁথে থাকে যে, সেই ব্যক্তি তাদের কোনো না কোনো কন্যার ন্যায্য সম্পত্তি হিসেবে বিবেচিত হন।
+
+**Evaluator Feedback:**
+> The translation accurately captures the meaning and ironic tone of Austen's opening, with proper rendering of the key concepts (fortune, wife-seeking, property). However, the Bengali phrasing is somewhat formal and occasionally awkward (e.g., 'জীবনসঙ্গিনী খুঁজে থাকেন' feels slightly stilted), and the flowing irony of the original is slightly diminished by the more literal structural approach.
 
 </details>
 
 ### Walden (Henry David Thoreau, 1854)
 
-**Model:** ministral-3:14b
-**Score:** 🟡 8.0/10
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 7.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -74,29 +79,10 @@
 > 
 
 **Translation (Bengali):**
-> আমি বনে গিয়েছিলাম কারণ আমি জীবনকে সুস্পষ্টভাবে বাঁচতে চেয়েছিলাম—জীবনের মৌলিক সত্যগুলিকেই মুখোমুখি হতে, দেখতে চেয়েছিলাম কি শিখতে পারি তার কাছ থেকে, এবং যখন মৃত্যুর মুখোমুখি হব, তখন জানতে পারি যে আমি জীবনকে বাঁচিনি। আমি এমন জীবন বাঁচতে চাইনি যা জীবন নয়; জীবন তো এতই মূল্যবান! আর আমি এমনই আত্মসমর্পণ করতে চাইনি, যদি তা সম্পূর্ণ প্রয়োজনীয় না হয়। আমি গভীরভাবে বাঁচতে চেয়েছিলাম, জীবনের প্রতিটি রস আহরণ করতে—জীবনের মজ্জা শুষে নিতে।
+> আমি অরণ্যে গিয়েছিলাম, কারণ আমি সচেতনভাবে বাঁচতে চেয়েছিলাম, শুধুমাত্র জীবনের অপরিহার্য বাস্তবতার মুখোমুখি হতে চেয়েছিলাম, এবং দেখতে চেয়েছিলাম জীবন আমাকে কী শিক্ষা দেয়, এবং যখন আমার মৃত্যু হয়, তখন যেন আবিষ্কার না করি যে আমি বাঁচিনি। আমি সেই জীবন বাঁচতে চাইনি যা জীবন নয়, কারণ জীবন খুবই মূল্যবান; আর আমি স্বেচ্ছায় সবকিছু ছেড়ে দিতেও চাইনি, যদি না তা একেবারে প্রয়োজনীয় হয়। আমি গভীরভাবে বাঁচতে চেয়েছিলাম এবং জীবনের সমস্ত নির্যাস শুষে নিতে চেয়েছিলাম।
 
 **Evaluator Feedback:**
-> The translation captures Thoreau's philosophical intent and key concepts with strong fidelity, preserving the emphasis on deliberate living and existential depth. Minor fluency issues arise from slightly awkward phrasing ("যখন মৃত্যুর মুখোমুখি হব" for "when I came to die") and the somewhat convoluted structure in places, though the poetic style and contemplative tone are well-maintained overall.
-
-</details>
-
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** mistralai/mistral-medium-3.1
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Bengali):**
-> আমি বনে গিয়েছিলাম কারণ আমি সচেতনভাবে বাঁচতে চেয়েছিলাম, জীবনের মূল সত্যগুলোর মুখোমুখি হতে, দেখতে চেয়েছিলাম সেখান থেকে আমি কী শিখতে পারি—আর মৃত্যুর সময় এসে যেন আবিষ্কার না করি যে আমি আসলে বাঁচিনি। আমি সেই জীবন যাপন করতে চাইনি যা জীবন নয়, কারণ জীবন আমার কাছে অত্যন্ত মূল্যবান; আর আমি আত্মসমর্পণও অনুশীলন করতে চাইনি, যদি না তা সম্পূর্ণ প্রয়োজনীয় হয়। আমি গভীরভাবে বাঁচতে চেয়েছিলাম, জীবনের সব মজ্জা পর্যন্ত শুষে নিতে চেয়েছিলাম।
-
-**Evaluator Feedback:**
-> The translation captures Thoreau's philosophical meaning and intensity remarkably well, with faithful rendering of key concepts like 'deliberately' (সচেতনভাবে) and the vivid metaphor of 'sucking the marrow' (মজ্জা শুষে নেওয়া). Minor fluency issues arise from slightly awkward phrasing in places like 'সেখান থেকে আমি কী শিখতে পারি' which could flow more naturally, but the contemplative tone and philosophical weight are well-preserved overall.
+> The translation captures Thoreau's philosophical meaning and key concepts accurately, preserving the essential ideas about deliberate living and extracting life's essence. However, some phrases feel slightly awkward in Bengali (e.g., 'স্বেচ্ছায় সবকিছু ছেড়ে দিতে' for 'practise resignation'), and the rhythmic, meditative quality of the original prose is somewhat diminished, though the contemplative tone remains largely intact.
 
 </details>
 
@@ -108,10 +94,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 9 | 12.0% |
-| 🟠 Acceptable (5-6) | 40 | 53.3% |
-| 🔴 Poor (3-4) | 12 | 16.0% |
-| ⚫ Failed (1-2) | 14 | 18.7% |
+| 🟡 Good (7-8) | 3 | 60.0% |
+| 🟠 Acceptable (5-6) | 2 | 40.0% |
+| 🔴 Poor (3-4) | 0 | 0.0% |
+| ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---
 

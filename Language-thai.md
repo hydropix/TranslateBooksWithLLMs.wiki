@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.9/10 |
-| **Accuracy** | 6.8/10 |
-| **Fluency** | 5.8/10 |
-| **Style** | 5.7/10 |
-| **Total Tests** | 75 |
-| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
-| **Worst Model** | [llama3.2](Model-llama3-2) |
+| **Average Score** | 🟠 6.8/10 |
+| **Accuracy** | 7.6/10 |
+| **Fluency** | 6.6/10 |
+| **Style** | 6.6/10 |
+| **Total Tests** | 5 |
+| **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
+| **Worst Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
 
 ---
 
@@ -23,21 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.0 | 7.6 | 6.6 | 6.8 |
-| [gemma3:12b](Model-gemma3-12b) | 🟠 6.8 | 7.6 | 6.6 | 6.8 |
-| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.6 | 7.4 | 6.4 | 6.6 |
-| [gemma3:27b](Model-gemma3-27b) | 🟠 6.6 | 7.4 | 6.4 | 6.6 |
-| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
-| [qwen3:30b](Model-qwen3-30b) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
-| [qwen3:4b](Model-qwen3-4b) | 🟠 6.0 | 6.8 | 6.0 | 5.6 |
-| [qwen3:14b](Model-qwen3-14b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
-| [gemma3:4b](Model-gemma3-4b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
-| [ministral-3:14b](Model-ministral-3-14b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
-| [qwen3:8b](Model-qwen3-8b) | 🟠 5.8 | 6.8 | 5.8 | 5.4 |
-| [mistral-small:24b](Model-mistral-small-24b) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
-| [ministral-3](Model-ministral-3) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
-| [llama3.1:8b](Model-llama3-1-8b) | 🔴 4.4 | 5.2 | 4.4 | 3.8 |
-| [llama3.2](Model-llama3-2) | 🔴 3.2 | 4.0 | 3.2 | 2.6 |
+| [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟠 6.8 | 7.6 | 6.6 | 6.6 |
 
 ---
 
@@ -45,8 +31,8 @@
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 7.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -55,17 +41,36 @@
 > 
 
 **Translation (Thai):**
-> เป็นที่ทราบกันโดยทั่วไปว่า สุภาพบุรุษผู้หนึ่งซึ่งมีทรัพย์สินสมบูรณ์ ย่อมต้องการภรรยาอย่างหลีกเลี่ยงไม่ได้ แม้ว่าความรู้สึกหรือความคิดเห็นของสุภาพบุรุษผู้นั้นจะไม่เป็นที่รู้จักมากนักเมื่อเพิ่งเข้ามาในละแวกนั้นก็ตาม ความจริงข้อนี้ฝังรากลึกอยู่ในจิตใจของครอบครัวโดยรอบ จนถือกันว่าเขาเป็นสมบัติที่ชอบธรรมของบุตรีคนใดคนหนึ่งในครอบครัวเหล่านั้น
+> เป็นที่รู้กันโดยทั่วไปว่า ชายโสดผู้มั่งคั่งย่อมต้องการภรรยา ไม่ว่าความรู้สึกนึกคิดของเขาผู้นั้นจะเป็นเช่นไรเมื่อแรกย่างกรายเข้ามาในละแวกบ้าน แต่ความจริงข้อนี้ก็ฝังแน่นอยู่ในจิตใจของครอบครัวทั้งหลายในแถบนั้นเสียแล้ว ว่าเขาคือสมบัติอันชอบธรรมของลูกสาวคนใดคนหนึ่งของพวกตน
 
 **Evaluator Feedback:**
-> The translation accurately captures the meaning and ironic tone of Austen's opening, with appropriate formal Thai vocabulary and structure. Minor fluency issues arise from the complex sentence construction, though the irony and social commentary remain well-preserved in the target language.
+> The translation accurately captures the meaning and ironic tone of Austen's opening, with good preservation of the satirical commentary on marriage expectations. Minor fluency issues arise from the somewhat formal Thai construction that, while appropriate for the era, reads slightly more stilted than the original's elegant simplicity.
+
+</details>
+
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
+
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 7.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Thai):**
+> ห้องสตูดิโออบอวลไปด้วยกลิ่นกุหลาบอันหอมกรุ่น และเมื่อสายลมฤดูร้อนพัดโชยมาต้องหมู่แมกไม้ในสวน ก็จะมีกลิ่นไลแลคอันแรงกล้า หรือกลิ่นหอมละมุนละไมของต้นทอร์นสีชมพู ลอยผ่านประตูที่เปิดอยู่ จากมุมโซฟาซึ่งปูด้วยกระสอบอานม้าเปอร์เซียที่เขานอนเอกเขนกสูบบุหรี่มวนเล็กเป็นนิจสิน ลอร์ดเฮนรี วอตตัน มองเห็นประกายสีเหลืองทองดั่งน้ำผึ้งของดอกราชพฤกษ์ที่บานสะพรั่ง
+
+**Evaluator Feedback:**
+> The translation captures most of the sensory details and aesthetic richness of the original, with accurate renderings of the floral imagery and Lord Henry's leisurely pose. However, the Thai syntax becomes somewhat convoluted in places (particularly the middle section), and some delicate nuances like 'honey-sweet and honey-coloured' lose their poetic parallel structure, slightly diminishing the lyrical quality Wilde intended.
 
 </details>
 
 ### Walden (Henry David Thoreau, 1854)
 
-**Model:** gemma3:12b
-**Score:** 🟡 8.0/10
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 7.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -74,29 +79,10 @@
 > 
 
 **Translation (Thai):**
-> ข้าพเจ้าเข้าไปในป่า เพราะปรารถนาจะใช้ชีวิตอย่างตั้งใจ, เผชิญหน้ากับข้อเท็จจริงที่จำเป็นต่อการดำรงชีวิต, และดูว่าข้าพเจ้าจะสามารถเรียนรู้สิ่งที่ป่ามีไว้สอนได้หรือไม่, และมิใช่เมื่อถึงวาระสุดท้ายจึงพบว่าข้าพเจ้าไม่ได้ใช้ชีวิตเลย ข้าพเจ้าไม่ปรารถนาจะใช้ชีวิตในสิ่งที่มิใช่ชีวิต เพราะการมีชีวิตนั้นล้ำค่า; และข้าพเจ้ามิได้ปรารถนาที่จะฝึกฝนความอ่อนน้อม, เว้นแต่จะเป็นสิ่งที่หลีกเลี่ยงไม่ได้ ข้าพเจ้าปรารถนาจะใช้ชีวิตอย่างลึกซึ้ง และกลั่นเอาคุณค่าทั้งหมดจากชีวิตออกมา
+> ข้าพเจ้าเข้าไปในป่าเพราะปรารถนาจะใช้ชีวิตอย่างมีสติ ตั้งใจเผชิญหน้ากับความจริงแท้ของชีวิตเท่านั้น และใคร่รู้ว่าข้าพเจ้าจะเรียนรู้สิ่งที่ป่าสอนได้หรือไม่ และเมื่อถึงคราวต้องตาย จะได้ไม่พบว่าข้าพเจ้าไม่ได้มีชีวิตอยู่อย่างแท้จริง ข้าพเจ้าไม่ปรารถนาจะใช้ชีวิตที่ไม่ใช่ชีวิต เพราะชีวิตนั้นมีค่าเหลือเกิน และข้าพเจ้าก็ไม่ปรารถนาที่จะฝึกฝนการยอมจำนน นอกจากว่ามันจำเป็นจริงๆ ข้าพเจ้าอยากใช้ชีวิตอย่างลึกซึ้ง และดูดดื่มแก่นแท้ทั้งหมดของชีวิต
 
 **Evaluator Feedback:**
-> The translation accurately captures Thoreau's philosophical meaning and existential concerns, with thoughtful choices like 'ข้าพเจ้า' for formal first-person and 'กลั่นเอาคุณค่า' for 'suck out the marrow.' Minor fluency issues arise from comma usage and slightly formal phrasing that, while appropriate for the philosophical tone, occasionally feels less natural than native Thai prose would be.
-
-</details>
-
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** gemma3:27b
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Thai):**
-> ข้าพเจ้าเข้าไปในป่า เพราะปรารถนาที่จะใช้ชีวิตอย่างมีสติ ตั้งใจเผชิญหน้ากับความจริงที่จำเป็นของชีวิตเท่านั้น และดูว่าข้าพเจ้าจะเรียนรู้จากมันได้หรือไม่ เพื่อที่จะไม่พบเมื่อถึงเวลาตายว่าข้าพเจ้ายังไม่ได้ใช้ชีวิตอย่างแท้จริง ข้าพเจ้าไม่ปรารถนาที่จะใช้ชีวิตที่มิใช่ชีวิต เพราะชีวิตนั้นมีค่าเกินกว่าจะปล่อยทิ้งไป และข้าพเจ้าก็ไม่ปรารถนาที่จะยอมจำนนต่อโชคชะตา เว้นแต่จะจำเป็นอย่างยิ่ง ข้าพเจ้าปรารถนาที่จะดำรงชีวิตอย่างลึกซึ้ง และดื่มด่ำแก่นสารของชีวิตให้จนหมดสิ้น
-
-**Evaluator Feedback:**
-> The translation accurately captures Thoreau's philosophical meaning and existential concerns, with strong preservation of the repetitive structure emphasizing deliberate living. Minor fluency issues arise from the formal Thai register (ข้าพเจ้า) creating slightly stilted phrasing, though this appropriately reflects the text's elevated tone.
+> The translation accurately captures Thoreau's philosophical meaning and existential concerns with appropriate Thai vocabulary choices like 'มีสติ' (mindfully) and 'แก่นแท้' (essence). However, the Thai prose reads somewhat formal and occasionally awkward—particularly the double negative construction and the phrase 'ดูดดื่มแก่นแท้' (literally 'suck the essence')—which slightly diminishes the natural flow compared to the original's eloquent simplicity, though the contemplative tone is reasonably p
 
 </details>
 
@@ -108,10 +94,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 20 | 26.7% |
-| 🟠 Acceptable (5-6) | 49 | 65.3% |
-| 🔴 Poor (3-4) | 3 | 4.0% |
-| ⚫ Failed (1-2) | 3 | 4.0% |
+| 🟡 Good (7-8) | 4 | 80.0% |
+| 🟠 Acceptable (5-6) | 1 | 20.0% |
+| 🔴 Poor (3-4) | 0 | 0.0% |
+| ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---
 

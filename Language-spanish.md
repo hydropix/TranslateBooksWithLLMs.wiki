@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.2/10 |
-| **Accuracy** | 7.8/10 |
-| **Fluency** | 7.2/10 |
-| **Style** | 6.9/10 |
-| **Total Tests** | 75 |
-| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
-| **Worst Model** | [llama3.2](Model-llama3-2) |
+| **Average Score** | 🟡 8.0/10 |
+| **Accuracy** | 8.6/10 |
+| **Fluency** | 8.0/10 |
+| **Style** | 7.6/10 |
+| **Total Tests** | 5 |
+| **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
+| **Worst Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
 
 ---
 
@@ -23,21 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 8.2 | 8.6 | 8.2 | 8.2 |
-| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.8 | 8.2 | 7.8 | 7.4 |
-| [gemma3:12b](Model-gemma3-12b) | 🟡 7.8 | 8.4 | 7.6 | 7.8 |
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.8 | 8.6 | 7.8 | 7.8 |
-| [ministral-3:14b](Model-ministral-3-14b) | 🟡 7.8 | 8.2 | 7.8 | 7.8 |
-| [mistral-small:24b](Model-mistral-small-24b) | 🟡 7.6 | 8.0 | 7.4 | 7.2 |
-| [ministral-3](Model-ministral-3) | 🟡 7.6 | 8.2 | 7.4 | 7.2 |
-| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟡 7.6 | 7.8 | 7.6 | 7.0 |
-| [qwen3:30b](Model-qwen3-30b) | 🟡 7.2 | 7.6 | 7.4 | 6.6 |
-| [qwen3:8b](Model-qwen3-8b) | 🟡 7.0 | 7.8 | 7.0 | 6.8 |
-| [gemma3:4b](Model-gemma3-4b) | 🟡 7.0 | 7.4 | 7.2 | 6.4 |
-| [qwen3:4b](Model-qwen3-4b) | 🟠 6.8 | 7.6 | 6.6 | 6.6 |
-| [qwen3:14b](Model-qwen3-14b) | 🟠 6.8 | 7.2 | 7.0 | 6.4 |
-| [llama3.1:8b](Model-llama3-1-8b) | 🟠 6.2 | 6.8 | 6.2 | 5.6 |
-| [llama3.2](Model-llama3-2) | 🟠 5.0 | 6.0 | 5.0 | 4.8 |
+| [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 8.0 | 8.6 | 8.0 | 7.6 |
 
 ---
 
@@ -45,8 +31,8 @@
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟢 9.0/10
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -55,17 +41,17 @@
 > 
 
 **Translation (Spanish):**
-> Es una verdad universalmente reconocida que un hombre soltero, en posesión de una buena fortuna, debe de necesitar una esposa. Por poco que se conozcan sus sentimientos o ideas al entrar por primera vez en un vecindario, esta verdad está tan firmemente arraigada en la mente de las familias circundantes, que se le considera la propiedad legítima de alguna de sus hijas.
+> Es una verdad universalmente reconocida que un hombre soltero, poseedor de una gran fortuna, necesita una esposa. Por poco que se conozcan los sentimientos u opiniones de un hombre así al entrar por primera vez en una vecindad, esta verdad está tan bien arraigada en la mente de las familias circundantes, que se le considera la legítima propiedad de alguna u otra de sus hijas.
 
 **Evaluator Feedback:**
-> The translation faithfully preserves Austen's meaning and ironic tone, with excellent rendering of the opening's satirical commentary on marriage and social expectations. Minor variations like 'debe de necesitar' (slightly less direct than 'must be in want of') and 'ideas' instead of 'views' are negligible, and the overall prose flows naturally in Spanish while maintaining the formal, period-appropriate register.
+> The translation preserves the meaning and ironic tone effectively, with accurate rendering of Austen's social commentary. Minor fluency issues include 'necesita una esposa' (needs a wife) being slightly less elegant than the original's 'must be in want of,' and 'vecindad' feeling less precise than 'neighbourhood' in this context, though these are minor deviations from an otherwise strong translation.
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
-**Model:** gemma3:12b
-**Score:** 🟢 9.0/10
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -74,17 +60,17 @@
 > 
 
 **Translation (Spanish):**
-> Es una verdad universalmente reconocida que un hombre soltero en posesión de una buena fortuna debe estar necesitado de esposa. Por poco conocidas sean los sentimientos o puntos de vista de un hombre así al establecerse por primera vez en una comunidad, esta verdad está tan arraigada en las mentes de las familias vecinas que se le considera la propiedad legítima de una o otra de sus hijas.
+> El estudio estaba lleno del intenso aroma de las rosas, y cuando la ligera brisa estival se agitaba entre los árboles del jardín, a través de la puerta abierta llegaba el perfume denso de las lilas, o la fragancia más delicada del espino de flores rosadas. Desde la esquina del diván de alforjas persas sobre el que yacía, fumando, como era su costumbre, innumerables cigarrillos, Lord Henry Wotton alcanzaba a ver el brillo de las flores color miel y dulces como la miel de un laburno.
 
 **Evaluator Feedback:**
-> The translation faithfully preserves Austen's meaning and ironic tone, with excellent rendering of key phrases like 'universally acknowledged' to 'universalmente reconocida' and 'rightful property' to 'propiedad legítima.' Minor fluency issue: 'Por poco conocidas sean los sentimientos' has a slight grammatical awkwardness (should be 'sean los sentimientos' without 'los'), but the overall effect remains natural and captures the original's satirical voice effectively.
+> The translation accurately preserves most meanings and sensory details, with natural Spanish phrasing throughout. However, 'flores color miel y dulces como la miel' slightly awkwardly renders 'honey-sweet and honey-coloured,' and the poetic compression of Wilde's aesthetic language could be more refined to fully capture the original's languid elegance.
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** mistralai/mistral-medium-3.1
-**Score:** 🟢 9.0/10
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -93,10 +79,14 @@
 > 
 
 **Translation (Spanish):**
-> Es una verdad universalmente reconocida que un hombre soltero, poseedor de una gran fortuna, debe estar en busca de esposa. Por más que se desconozcan los sentimientos u opiniones de tal hombre al llegar por primera vez a un vecindario, esta verdad está tan arraigada en las mentes de las familias circundantes, que lo consideran propiedad legítima de alguna de sus hijas.
+> —Veo que ha estado usted en Afganistán.
+—¿Cómo demonios lo ha sabido? —le pregunté asombrado.
+—No importa —dijo, riendo entre dientes—. La cuestión ahora es sobre la hemoglobina. ¿Sin duda ve la importancia de este descubrimiento mío?
+—Es interesante, químicamente, sin duda —respondí—, pero prácticamente…
+—¡Hombre, es el descubrimiento médico-legal más práctico en años! ¿No ve que nos da una prueba infalible para las manchas de sangre?
 
 **Evaluator Feedback:**
-> The translation faithfully preserves Austen's meaning and ironic tone, with excellent word choices like 'universalmente reconocida' and 'propiedad legítima' that capture the original's satirical voice. Minor stylistic variations exist ('vecindario' vs. neighborhood context), but the prose flows naturally in Spanish with authentic period-appropriate language.
+> The translation accurately preserves the meaning and dialogue flow of the original, with excellent handling of Holmes's deductive manner and Watson's astonishment. Minor fluency issues include slightly awkward phrasing in 'la importancia de este descubrimiento mío' (more naturally 'la importancia de mi descubrimiento') and the exclamation '¡Hombre!' which, while idiomatic, slightly shifts the original's tone compared to 'Why, man.'
 
 </details>
 
@@ -107,10 +97,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 4 | 5.3% |
-| 🟡 Good (7-8) | 55 | 73.3% |
-| 🟠 Acceptable (5-6) | 13 | 17.3% |
-| 🔴 Poor (3-4) | 3 | 4.0% |
+| 🟢 Excellent (9-10) | 0 | 0.0% |
+| 🟡 Good (7-8) | 5 | 100.0% |
+| 🟠 Acceptable (5-6) | 0 | 0.0% |
+| 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

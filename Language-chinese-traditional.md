@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.8/10 |
-| **Accuracy** | 7.2/10 |
-| **Fluency** | 6.7/10 |
-| **Style** | 6.5/10 |
-| **Total Tests** | 75 |
-| **Best Model** | [qwen3:30b](Model-qwen3-30b) |
-| **Worst Model** | [llama3.2](Model-llama3-2) |
+| **Average Score** | 🟡 7.6/10 |
+| **Accuracy** | 7.8/10 |
+| **Fluency** | 7.4/10 |
+| **Style** | 7.4/10 |
+| **Total Tests** | 5 |
+| **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
+| **Worst Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
 
 ---
 
@@ -23,48 +23,15 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [qwen3:30b](Model-qwen3-30b) | 🟡 8.0 | 8.0 | 7.8 | 7.6 |
-| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.8 | 8.0 | 7.4 | 7.6 |
-| [qwen3:4b](Model-qwen3-4b) | 🟡 7.8 | 8.0 | 7.4 | 7.8 |
-| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.8 | 8.0 | 7.6 | 7.4 |
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.6 | 7.6 | 7.2 | 7.2 |
-| [gemma3:12b](Model-gemma3-12b) | 🟡 7.4 | 7.6 | 7.0 | 7.0 |
-| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟡 7.4 | 7.6 | 7.4 | 7.0 |
-| [qwen3:14b](Model-qwen3-14b) | 🟡 7.2 | 7.6 | 7.2 | 7.0 |
-| [mistral-small:24b](Model-mistral-small-24b) | 🟡 7.2 | 7.6 | 7.2 | 6.6 |
-| [ministral-3](Model-ministral-3) | 🟡 7.2 | 7.6 | 7.0 | 7.0 |
-| [ministral-3:14b](Model-ministral-3-14b) | 🟡 7.2 | 7.6 | 7.2 | 6.8 |
-| [qwen3:8b](Model-qwen3-8b) | 🟡 7.0 | 7.4 | 6.6 | 6.8 |
-| [gemma3:4b](Model-gemma3-4b) | 🟠 6.0 | 6.8 | 6.2 | 5.8 |
-| [llama3.1:8b](Model-llama3-1-8b) | 🔴 4.4 | 5.0 | 4.8 | 3.6 |
-| [llama3.2](Model-llama3-2) | ⚫ 2.0 | 3.0 | 2.0 | 1.6 |
+| [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 7.6 | 7.8 | 7.4 | 7.4 |
 
 ---
 
 ## Translation Examples
 
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** qwen3:30b
-**Score:** 🟢 9.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Chinese (Traditional)):**
-> 我步入森林，是為了以最清醒的意識生活，直面生命的本質，探求它所要教導的真理，以免臨終之際才驚覺自己未曾真正活過。我不願過非真實的生活，因生命如此珍貴；亦不願屈服，除非萬不得已。我渴望深入生活，吸盡生命的精髓。
-
-**Evaluator Feedback:**
-> The translation captures Thoreau's philosophical intent and existential urgency with remarkable fidelity. The rendering of key concepts like "live deliberately" as "以最清醒的意識生活" and "suck out all the marrow of life" as "吸盡生命的精髓" demonstrates sophisticated understanding of both languages and the source material's deeper meanings. Minor stylistic variations exist (e.g., "屈服" for "practise resignation" is slightly more literal than interpretive), but the overall effect preserves Thoreau's passionate,
-
-</details>
-
 ### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
-**Model:** gemma3:27b-it-qat
+**Model:** google/gemini-2.0-flash-001
 **Score:** 🟡 8.0/10
 
 <details>
@@ -74,16 +41,16 @@
 > 
 
 **Translation (Chinese (Traditional)):**
-> 書房裡瀰漫著濃郁的玫瑰香氣。當輕微的夏風在園中的樹木間吹拂時，透過敞開的門，便飄來了濃郁的丁香花香，或是更加清新的粉色薔薇的幽香。從鋪滿波斯馬鞍毯的長椅一角，他躺臥著，一如往常地抽著無數支香菸，亨利·沃頓勳爵恰好能望見一棵皂莢樹金黃而甜蜜的花朵閃爍著光澤。
+> 畫室裡瀰漫著濃郁的玫瑰香氣，當夏日微風拂過花園裡的樹木時，敞開的門戶便送來了紫丁香的濃烈氣息，或是粉色山楂那更為精緻的芬芳。亨利‧沃頓勛爵正躺在波斯鞍袋製成的長沙發的角落裡，依照他的習慣，抽著無數的香菸，他恰好能瞥見金鏈花那蜜糖般甜美、蜜糖般色彩的花朵的光芒。
 
 **Evaluator Feedback:**
-> The translation captures the sensory richness and aesthetic sensibility of Wilde's prose effectively, with accurate rendering of botanical details and atmospheric descriptions. Minor fluency issues arise from the long final sentence structure, which becomes somewhat unwieldy in Chinese despite maintaining the original's meaning and poetic quality.
+> The translation accurately captures Wilde's sensory-rich aestheticism and most nuances, though 'pink-flowering thorn' as '粉色山楂' (pink hawthorn) is a slight botanical liberty. The prose flows naturally in Chinese with preserved elegance, though the final clause becomes slightly dense and the rhythm differs marginally from the original's lyrical cadence.
 
 </details>
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** gemma3:27b-it-qat
+**Model:** google/gemini-2.0-flash-001
 **Score:** 🟡 8.0/10
 
 <details>
@@ -93,10 +60,29 @@
 > 
 
 **Translation (Chinese (Traditional)):**
-> 「你曾在阿富汗待過，我看得出來。」「你到底怎麼知道的？」我驚訝地問道。「不必說了，」他一邊自笑自語，一邊說。「現在的問題是關於血紅素的。你一定也明白我這項發現的重要性吧？」「從化學的角度來看，的確很有趣，」我回答道，「但實際上—」 「我的天，這可是近年來最實用的法醫發現。難道你沒看出，它能給我們提供一種絕對可靠的血跡檢驗方法了嗎？」
+> 「我看得出來，你待過阿富汗。」 「你究竟是怎麼知道的？」我驚訝地問道。「別管這個，」他自顧自地輕聲笑道。「現在的問題是關於血紅蛋白。毫無疑問，你明白我這項發現的重要性吧？」「從化學角度來說，這當然很有趣，」我回答，「但實際上——」「老兄，這可是近年來最具實用性的醫事法律發現。你難道沒看出來，這能為我們提供一種萬無一失的血跡檢測方法嗎？」
 
 **Evaluator Feedback:**
-> The translation accurately captures the meaning and dialogue flow of the original text, with proper preservation of Holmes's deductive confidence and Watson's astonishment. Minor issues include slight awkwardness in "自笑自語" (self-laughing and self-talking) which could be more concise, and the phrasing "我的天" feels slightly informal compared to the original's measured tone, but overall maintains excellent fidelity to both content and Victorian-era character voice.
+> The translation accurately preserves the meaning and dialogue flow of the original Sherlock Holmes passage, with appropriate use of Traditional Chinese punctuation and natural conversational tone. Minor deviations include "輕聲笑" (soft chuckling) being slightly more specific than the original "chuckling," and "老兄" (old buddy) adding slight informality, but these enhance rather than detract from the character voice.
+
+</details>
+
+### Walden (Henry David Thoreau, 1854)
+
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Chinese (Traditional)):**
+> 我前往林中，是因為我希望審慎地生活，只面對生命中不可或缺的事實，看看我是否能學到它所要教導的，而不是在臨終之時，才發現我未曾真正活過。我不願苟延殘喘，生命如此珍貴；我也不願輕易屈服，除非那是迫不得已。我渴望深入生活，汲取生命中所有的精髓。
+
+**Evaluator Feedback:**
+> The translation captures Thoreau's philosophical intent and most nuances effectively, with strong rendering of key concepts like deliberate living and extracting life's essence. Minor deviations include '審慎地' (cautiously) being slightly narrower than 'deliberately,' and '苟延殘喘' (merely surviving) adding connotations not in the original, though these enhance rather than distort meaning.
 
 </details>
 
@@ -107,11 +93,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 1 | 1.3% |
-| 🟡 Good (7-8) | 54 | 72.0% |
-| 🟠 Acceptable (5-6) | 12 | 16.0% |
-| 🔴 Poor (3-4) | 4 | 5.3% |
-| ⚫ Failed (1-2) | 4 | 5.3% |
+| 🟢 Excellent (9-10) | 0 | 0.0% |
+| 🟡 Good (7-8) | 5 | 100.0% |
+| 🟠 Acceptable (5-6) | 0 | 0.0% |
+| 🔴 Poor (3-4) | 0 | 0.0% |
+| ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---
 

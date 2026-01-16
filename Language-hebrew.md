@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🔴 4.5/10 |
-| **Accuracy** | 5.2/10 |
-| **Fluency** | 4.5/10 |
-| **Style** | 4.3/10 |
-| **Total Tests** | 75 |
-| **Best Model** | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) |
-| **Worst Model** | [llama3.2](Model-llama3-2) |
+| **Average Score** | 🟠 6.8/10 |
+| **Accuracy** | 7.6/10 |
+| **Fluency** | 6.6/10 |
+| **Style** | 6.8/10 |
+| **Total Tests** | 5 |
+| **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
+| **Worst Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
 
 ---
 
@@ -23,30 +23,16 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.2 | 7.6 | 6.8 | 7.0 |
-| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.2 | 7.8 | 7.0 | 7.2 |
-| [gemma3:27b](Model-gemma3-27b) | 🟠 6.4 | 7.2 | 6.2 | 6.4 |
-| [gemma3:12b](Model-gemma3-12b) | 🟠 6.2 | 7.0 | 6.2 | 5.8 |
-| [ministral-3:14b](Model-ministral-3-14b) | 🟠 6.2 | 7.0 | 6.2 | 6.2 |
-| [qwen3:30b](Model-qwen3-30b) | 🟠 5.6 | 6.2 | 5.6 | 5.0 |
-| [mistral-small:24b](Model-mistral-small-24b) | 🟠 5.6 | 6.6 | 5.6 | 5.4 |
-| [ministral-3](Model-ministral-3) | 🟠 5.2 | 6.0 | 5.2 | 4.8 |
-| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🔴 4.6 | 5.4 | 4.6 | 4.2 |
-| [gemma3:4b](Model-gemma3-4b) | 🔴 3.8 | 4.4 | 4.2 | 3.4 |
-| [qwen3:4b](Model-qwen3-4b) | 🔴 3.0 | 4.0 | 3.0 | 2.8 |
-| [llama3.1:8b](Model-llama3-1-8b) | ⚫ 2.2 | 3.0 | 2.2 | 2.0 |
-| [qwen3:14b](Model-qwen3-14b) | ⚫ 1.8 | 2.8 | 2.0 | 1.8 |
-| [qwen3:8b](Model-qwen3-8b) | ⚫ 1.6 | 2.4 | 1.6 | 1.6 |
-| [llama3.2](Model-llama3-2) | ⚫ 1.0 | 1.0 | 1.0 | 1.0 |
+| [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟠 6.8 | 7.6 | 6.6 | 6.8 |
 
 ---
 
 ## Translation Examples
 
-### Walden (Henry David Thoreau, 1854)
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 7.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -55,17 +41,17 @@
 > 
 
 **Translation (Hebrew):**
-> יצאתי ליער כי רציתי לחיות בכוונה, להתעמת רק עם העובדות החיוניות של החיים, ולראות אם אוכל ללמוד מה הוא מלמד, ולא, בעת המוות, לגלות שמעולם לא חייתי. לא רציתי לחיות חיים שאינם חיים, כי החיים יקרים כל כך; ולא רציתי לתרגל ויתור, אלא אם כן היה הכרחי לחלוטין. רציתי לחיות בעומק ולשאוב את כל לשד העצמות של החיים.
+> הסטודיו היה אפוף בניחוח עשיר של ורדים, וכאשר רוח הקיץ הקלילה טלטלה בין עצי הגן, הגיע דרך הדלת הפתוחה הריח הכבד של הלילך, או הבושם העדין יותר של העוזרר פורח הוורוד. מפינת הספה העשויה תיקי אוכף פרסיים שעליה שכב, מעשן, כמנהגו, סיגריות רבות מספור, יכול היה הלורד הנרי ווטון להבחין בהבזק של פריחת הזהב צהבהבה מתוקת הדבש של השיטה הזהובה.
 
 **Evaluator Feedback:**
-> The translation captures Thoreau's philosophical meaning and intentionality well, with strong preservation of the paradoxical structure about living deliberately. Minor fluency issues include slightly awkward phrasing in "לחיות חיים שאינם חיים" (literal 'live lives that are not lives') and "לשד העצמות" (marrow of bones) which could be more idiomatically rendered, but these choices maintain fidelity to the original's intensity and philosophical weight.
+> The translation captures most of the sensory richness and aesthetic detail of Wilde's prose, with accurate rendering of the botanical imagery and atmospheric description. However, the Hebrew syntax becomes somewhat convoluted in the final clause, and the poetic flow is slightly compromised by awkward word order that, while grammatically correct, reads less naturally than the original's elegant cadence.
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** mistralai/mistral-medium-3.1
-**Score:** 🟡 8.0/10
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 7.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -74,19 +60,17 @@
 > 
 
 **Translation (Hebrew):**
-> אמת מוכרת לכל היא, כי גבר רווק בעל הון נאה חייב להיות זקוק לאישה.
-למרות שרגשותיו ודעותיו של אדם כזה עלולים להיות בלתי מוכרים בעת כניסתו לראשונה לשכונה,
-אמת זו כה מושרשת במוחן של המשפחות הסובבות, עד שהוא נחשב לרכוש החוקי של אחת מבנותיהן.
+> "היית באפגניסטן, כך אני מבין." "איך לעזאזל ידעת את זה?" שאלתי בתדהמה. "לא משנה," אמר הוא, מצחקק לעצמו. "השאלה כעת היא בנוגע להמוגלובין. אין ספק שאתה רואה את המשמעות של התגלית שלי?" "זה מעניין, מבחינה כימית, אין ספק," השבתי, "אבל מבחינה מעשית—" "למה, בחור, זו התגלית הרפואית-משפטית הכי מעשית מזה שנים. אתה לא מבין שזה נותן לנו בדיקה חסינת טעויות לכתמי דם?"
 
 **Evaluator Feedback:**
-> The translation captures the meaning and ironic tone effectively, with accurate rendering of Austen's famous opening. Minor fluency issues arise from slightly formal phrasing ('זקוק להיות' could be smoother) and the structure feels marginally more rigid than the original, though the style and satirical voice remain well-preserved.
+> The translation accurately preserves the meaning and dialogue flow of the original text, with proper rendering of Holmes's deductive manner and Watson's astonishment. Minor fluency issues include slightly awkward phrasing in "מבחינה מעשית" and "בחור" (boy/man) which feels slightly informal for the Victorian context, though the overall tone and character voices remain recognizable.
 
 </details>
 
 ### Walden (Henry David Thoreau, 1854)
 
-**Model:** mistralai/mistral-medium-3.1
-**Score:** 🟡 8.0/10
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 7.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -95,16 +79,10 @@
 > 
 
 **Translation (Hebrew):**
-> הלכתי ליער כי רציתי לחיות במתכוון,
-להתמודד רק עם העובדות החיוניות של החיים,
-ולראות אם לא אוכל ללמוד מה יש לו ללמד –
-ולא, כשאגיע למותי, לגלות שלא חייתי כלל.
-לא רציתי לחיות חיים שאינם חיים, שהרי החיים יקרים כל כך;
-גם לא רציתי להתאמן בויתור, אלא אם כן זה יהיה הכרחי לחלוטין.
-רציתי לחיות בעומק, לינוק עד טיפת המוח האחרונה של החיים.
+> יצאתי אל היער כי רציתי לחיות מתוך כוונה, להתמודד רק עם העובדות החיוניות של החיים, ולראות אם אוכל ללמוד את מה שיש להם ללמד, ולא, כאשר אגיע למות, לגלות שלא חייתי. לא רציתי לחיות את מה שאינו חיים, החיים כל כך יקרים; וגם לא רציתי לתרגל כניעה, אלא אם כן זה היה ממש הכרחי. רציתי לחיות לעומק ולמצוץ את כל לשד החיים.
 
 **Evaluator Feedback:**
-> The translation faithfully preserves Thoreau's philosophical meaning and existential concerns, with strong rendering of key concepts like 'deliberately' (במתכוון) and 'essential facts' (העובדות החיוניות). The poetic structure and repetitive cadence are well-maintained, though 'לינוק עד טיפת המוח האחרונה' is a slightly creative interpretation of 'suck out all the marrow' that, while evocative, adds a layer not present in the original.
+> The translation preserves Thoreau's meaning and philosophical intent well, with accurate rendering of key concepts like deliberate living and essential facts. However, some phrasing feels slightly awkward in Hebrew (e.g., 'להתמודד' is more confrontational than 'to front'), and the poetic intensity of 'suck out all the marrow' becomes somewhat diminished with 'למצוץ את כל לשד,' losing some of the visceral power of the original.
 
 </details>
 
@@ -116,10 +94,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 21 | 28.0% |
-| 🟠 Acceptable (5-6) | 20 | 26.7% |
-| 🔴 Poor (3-4) | 15 | 20.0% |
-| ⚫ Failed (1-2) | 19 | 25.3% |
+| 🟡 Good (7-8) | 4 | 80.0% |
+| 🟠 Acceptable (5-6) | 1 | 20.0% |
+| 🔴 Poor (3-4) | 0 | 0.0% |
+| ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---
 

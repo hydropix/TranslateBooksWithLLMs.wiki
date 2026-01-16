@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.3/10 |
-| **Accuracy** | 7.1/10 |
-| **Fluency** | 6.2/10 |
-| **Style** | 6.0/10 |
-| **Total Tests** | 75 |
-| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
-| **Worst Model** | [llama3.2](Model-llama3-2) |
+| **Average Score** | 🟠 6.6/10 |
+| **Accuracy** | 7.6/10 |
+| **Fluency** | 6.6/10 |
+| **Style** | 6.6/10 |
+| **Total Tests** | 5 |
+| **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
+| **Worst Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
 
 ---
 
@@ -23,30 +23,16 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.2 | 7.6 | 6.8 | 7.0 |
-| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.0 | 7.8 | 6.8 | 6.8 |
-| [gemma3:27b](Model-gemma3-27b) | 🟠 6.8 | 7.8 | 6.8 | 6.8 |
-| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.8 | 7.4 | 6.6 | 6.6 |
-| [qwen3:30b](Model-qwen3-30b) | 🟠 6.6 | 7.4 | 6.6 | 6.6 |
-| [mistral-small:24b](Model-mistral-small-24b) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
-| [gemma3:12b](Model-gemma3-12b) | 🟠 6.4 | 7.2 | 6.4 | 5.8 |
-| [ministral-3:14b](Model-ministral-3-14b) | 🟠 6.4 | 7.2 | 6.4 | 6.2 |
-| [qwen3:8b](Model-qwen3-8b) | 🟠 6.2 | 7.2 | 6.2 | 6.0 |
-| [gemma3:4b](Model-gemma3-4b) | 🟠 6.2 | 7.0 | 6.2 | 6.0 |
-| [qwen3:4b](Model-qwen3-4b) | 🟠 6.0 | 7.0 | 6.0 | 5.6 |
-| [qwen3:14b](Model-qwen3-14b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
-| [ministral-3](Model-ministral-3) | 🟠 5.8 | 6.8 | 5.8 | 5.4 |
-| [llama3.1:8b](Model-llama3-1-8b) | 🟠 5.4 | 6.2 | 5.4 | 5.0 |
-| [llama3.2](Model-llama3-2) | 🔴 4.8 | 5.8 | 4.8 | 4.2 |
+| [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟠 6.6 | 7.6 | 6.6 | 6.6 |
 
 ---
 
 ## Translation Examples
 
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
+### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 7.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -55,17 +41,17 @@
 > 
 
 **Translation (Vietnamese):**
-> Căn phòng tràn ngập hương thơm nồng nàn của hoa hồng, và khi làn gió mùa hè nhẹ thoảng qua giữa những hàng cây trong vườn, hương lilac đậm đặc lan vào qua cánh cửa mở, hoặc hương thơm dịu dàng hơn của bụi hồng dại nở rộ. Từ góc chiếc đi-van bọc túi yên ngựa Ba Tư nơi ông đang nằm, hút thuốc lá không kể xiết như thường lệ, Lord Henry Wotton vừa vặn có thể thoáng thấy ánh vàng óng ả của những bông hoa cây me tây, ngọt ngào như mật ong.
+> Người ta thường công nhận một sự thật hiển nhiên rằng một người đàn ông độc thân giàu có chắc chắn phải muốn có một người vợ. Dù những cảm xúc hoặc quan điểm của một người đàn ông như vậy có thể ít được biết đến đến đâu khi anh ta mới bước chân vào một khu phố, sự thật này đã ăn sâu vào tâm trí của các gia đình xung quanh đến nỗi anh ta được coi là tài sản hợp pháp của một trong số các cô con gái của họ.
 
 **Evaluator Feedback:**
-> The translation captures the sensory richness and aesthetic qualities of Wilde's prose effectively, with accurate rendering of botanical imagery and atmospheric details. Minor fluency issues arise from slightly awkward phrasing ('vừa vặn có thể thoáng thấy' is somewhat clunky) and the translation of 'honey-sweet and honey-coloured' as separate concepts rather than a unified aesthetic impression, though the overall lyrical tone is well-preserved.
+> The translation captures the meaning accurately with good preservation of Austen's ironic tone, though the Vietnamese phrasing is somewhat awkward in places ("ít được biết đến đến đâu" has redundancy) and loses some of the elegant simplicity of the original's opening. The ironic voice is maintained but slightly diluted by the more complex sentence structure.
 
 </details>
 
 ### Walden (Henry David Thoreau, 1854)
 
-**Model:** qwen3:30b
-**Score:** 🟡 8.0/10
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 7.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -74,17 +60,17 @@
 > 
 
 **Translation (Vietnamese):**
-> Tôi đến rừng vì mong muốn sống có chủ đích, đối diện trực tiếp với những điều cốt lõi của cuộc sống, xem liệu tôi có thể học được điều gì từ nó, và không để đến khi chết mà lại phát hiện mình chưa từng sống thực sự. Tôi không muốn sống những điều không phải là cuộc sống, vì cuộc sống quá quý giá; cũng không muốn chấp nhận sự cam chịu, trừ khi hoàn toàn không thể tránh khỏi. Tôi muốn sống sâu thẳm và hút cạn hết tinh hoa của cuộc sống.
+> Tôi vào rừng vì tôi muốn sống một cách chủ tâm, chỉ đối diện với những sự thật cốt yếu của cuộc đời, và xem tôi có thể học được những gì nó dạy hay không, và để khi lìa đời, không phải nhận ra rằng mình đã chưa từng sống. Tôi không muốn sống những gì không phải là sống, sống vốn dĩ đã là một điều quý giá; tôi cũng không muốn tập sự cam chịu, trừ khi nó thực sự cần thiết. Tôi muốn sống sâu sắc và hút hết tủy sống của cuộc đời.
 
 **Evaluator Feedback:**
-> The translation faithfully preserves Thoreau's meaning and philosophical intent, with strong rendering of key concepts like 'deliberately' (có chủ đích) and 'suck out all the marrow' (hút cạn hết tinh hoa). Minor fluency variations exist in phrasing, and the meditative, urgent tone is well-maintained throughout.
+> The translation captures the philosophical essence and meaning of Thoreau's passage well, with accurate rendering of key concepts like deliberate living and essential facts. However, some phrasings feel slightly awkward in Vietnamese (e.g., 'sống một cách chủ tâm' is somewhat formal, and 'hút hết tủy sống' is literal rather than idiomatic), and the rhythmic intensity of the original's parallel structures is somewhat diminished.
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
+### Moby-Dick (Herman Melville, 1851)
 
-**Model:** qwen3:30b-instruct
-**Score:** 🟡 8.0/10
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 7.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -93,10 +79,10 @@
 > 
 
 **Translation (Vietnamese):**
-> Tôi đến rừng vì tôi muốn sống một cách có chủ ý, đối diện chỉ với những sự thật thiết yếu của cuộc sống, để xem liệu tôi có thể học được điều gì mà cuộc sống muốn dạy, chứ không phải khi đến lúc chết rồi mới phát hiện ra rằng mình chưa từng sống thực sự. Tôi không muốn sống những điều không phải là cuộc sống, bởi sống là điều quý giá biết bao; cũng chẳng muốn chấp nhận sự buông xuôi, trừ khi thật sự không thể tránh khỏi. Tôi muốn sống sâu sắc, để rút tận cùng những tinh túy nhất của cuộc đời.
+> Cứ gọi tôi là Ishmael. Cách đây vài năm—không cần biết chính xác là bao lâu—vì hầu bao chẳng rủng rỉnh gì, và cũng chẳng có điều gì đặc biệt thú vị trên bờ, tôi nghĩ mình nên dong buồm đi đây đó một chút và ngắm nhìn phần biển cả của thế giới. Đó là cách tôi xua tan nỗi u sầu và điều hòa khí huyết. Bất cứ khi nào tôi thấy mình cau có, miệng nhăn nhó; bất cứ khi nào tâm hồn tôi ẩm ướt, ảm đạm như một ngày tháng Mười Một mưa phùn, tôi đều cho rằng đã đến lúc phải ra khơi càng sớm càng tốt.
 
 **Evaluator Feedback:**
-> The translation captures Thoreau's philosophical intent and meaning with strong fidelity, preserving key concepts like deliberate living and extracting life's essence. Minor fluency issues exist with slightly awkward phrasing ('bởi sống là điều quý giá biết bao') and the style, while generally well-maintained, occasionally feels slightly more formal than the contemplative intimacy of the original.
+> The translation preserves most of the meaning and philosophical tone of the original, with good handling of metaphorical language like 'spleen' and 'damp, drizzly November.' However, some archaic formality is lost in the Vietnamese rendering, and phrases like 'dong buồm đi đây đó' feel slightly colloquial compared to the elevated prose style of Melville's original.
 
 </details>
 
@@ -108,9 +94,9 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 32 | 42.7% |
-| 🟠 Acceptable (5-6) | 41 | 54.7% |
-| 🔴 Poor (3-4) | 2 | 2.7% |
+| 🟡 Good (7-8) | 3 | 60.0% |
+| 🟠 Acceptable (5-6) | 2 | 40.0% |
+| 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

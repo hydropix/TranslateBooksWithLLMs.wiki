@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.1/10 |
-| **Accuracy** | 6.7/10 |
-| **Fluency** | 6.1/10 |
-| **Style** | 5.8/10 |
-| **Total Tests** | 75 |
-| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
-| **Worst Model** | [llama3.2](Model-llama3-2) |
+| **Average Score** | 🟡 7.8/10 |
+| **Accuracy** | 8.0/10 |
+| **Fluency** | 7.6/10 |
+| **Style** | 7.6/10 |
+| **Total Tests** | 5 |
+| **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
+| **Worst Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
 
 ---
 
@@ -23,52 +23,15 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.8 | 8.0 | 7.8 | 7.6 |
-| [ministral-3:14b](Model-ministral-3-14b) | 🟡 7.6 | 8.0 | 7.4 | 7.2 |
-| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.4 | 7.6 | 7.4 | 7.0 |
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.2 | 7.6 | 7.4 | 7.0 |
-| [qwen3:30b](Model-qwen3-30b) | 🟠 6.6 | 7.4 | 6.4 | 6.4 |
-| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.6 | 7.0 | 6.8 | 6.4 |
-| [mistral-small:24b](Model-mistral-small-24b) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
-| [gemma3:12b](Model-gemma3-12b) | 🟠 6.4 | 7.0 | 6.4 | 6.0 |
-| [qwen3:14b](Model-qwen3-14b) | 🟠 6.2 | 6.8 | 6.0 | 5.8 |
-| [ministral-3](Model-ministral-3) | 🟠 6.0 | 6.8 | 6.0 | 5.8 |
-| [qwen3:4b](Model-qwen3-4b) | 🟠 5.6 | 6.6 | 5.6 | 5.4 |
-| [gemma3:4b](Model-gemma3-4b) | 🟠 5.6 | 6.2 | 5.8 | 5.0 |
-| [qwen3:8b](Model-qwen3-8b) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
-| [llama3.1:8b](Model-llama3-1-8b) | 🔴 4.8 | 5.6 | 4.8 | 4.2 |
-| [llama3.2](Model-llama3-2) | ⚫ 2.0 | 2.6 | 2.0 | 1.6 |
+| [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 7.8 | 8.0 | 7.6 | 7.6 |
 
 ---
 
 ## Translation Examples
 
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
+### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** mistralai/mistral-medium-3.1
-**Score:** 🟢 9.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Polish):**
-> — Był pan chyba w Afganistanie, domyślam się.
-— Skąd, u licha, pan wie? — zapytałem zdumiony.
-— Nie ma sprawy — odparł, chichocząc pod nosem. — Teraz chodzi o hemoglobinę. Z pewnością dostrzega pan znaczenie mojego odkrycia?
-— Bez wątpienia jest ciekawe pod względem chemicznym — odpowiedziałem — ale pod względem praktycznym…
-— Ależ, człowieku, to najpraktyczniejsze odkrycie medycyny sądowej od lat! Nie rozumie pan, że daje nam nieomylny test na plamy krwi?
-
-**Evaluator Feedback:**
-> The translation faithfully preserves the meaning and dialogue dynamics of the original, with excellent naturalization of Holmes's deductive manner and Watson's astonishment. Minor stylistic variations (e.g., 'u licha' for 'on earth', 'hemoglobinę' spelling) are appropriate Polish equivalents that maintain the period tone and character voices effectively.
-
-</details>
-
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
-
-**Model:** gemma3:27b-it-qat
+**Model:** google/gemini-2.0-flash-001
 **Score:** 🟡 8.0/10
 
 <details>
@@ -78,16 +41,35 @@
 > 
 
 **Translation (Polish):**
-> – Widzę, że byłeś w Afganistanie – zauważył. – Skąd, do diabła, o tym wiesz? – zapytałem z osłupieniem. – Nie przejmuj się – odparł, rechotając pod nosem. – Teraz istotne jest pytanie o hemoglobinę. Nie wątpię, że dostrzegasz znaczenie tego mojego odkrycia? – Ciekawe, niewątpliwie pod względem chemicznym – odpowiedziałem – ale w praktyce… – Cóż, to najważniejsze odkrycie medyczno-sądowe od lat. Czyż nie widzisz, że daje nam ono niezawodny test na plamy krwi?
+> Jest to prawda powszechnie znana, że samotny mężczyzna, posiadający znaczny majątek, musi potrzebować żony. Jakkolwiek mało znane by były uczucia lub poglądy takiego mężczyzny, gdy po raz pierwszy pojawia się w okolicy, prawda ta jest tak mocno zakorzeniona w umysłach okolicznych rodzin, że uważany jest za prawowitą własność jednej z ich córek.
 
 **Evaluator Feedback:**
-> The translation accurately preserves the meaning and dialogue flow of the original, with natural Polish phrasing and appropriate character voice. Minor points: 'rechotając pod nosem' is slightly less precise than 'chuckling to himself,' and the exclamatory 'Cóż' slightly softens Holmes's assertiveness, but these are negligible deviations.
+> The translation accurately conveys the meaning and captures most of Austen's ironic tone, though 'musi potrzebować' is slightly less elegant than the original's implied social commentary. The prose flows naturally in Polish with good vocabulary choices, though the opening could feel marginally more authoritative to fully match the original's satirical voice.
+
+</details>
+
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
+
+**Model:** google/gemini-2.0-flash-001
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Polish):**
+> W pracowni unosił się intensywny zapach róż, a kiedy letni wiatr poruszał gałęziami drzew w ogrodzie, przez otwarte drzwi wdzierała się ciężka woń bzu albo delikatniejszy aromat różowych głogów. Z kąta divanu wyłożonego perskimi jukami, na którym leżał, paląc, jak miał w zwyczaju, niezliczone papierosy, Lord Henry Wotton mógł dostrzec jedynie przebłysk słodkich jak miód, miodowożółtych kwiatów złotokapu.
+
+**Evaluator Feedback:**
+> The translation preserves the sensory richness and aesthetic quality of Wilde's prose effectively, with accurate rendering of botanical details and atmospheric descriptions. Minor points: 'wdzierała się' (intruded) is slightly more forceful than the original's gentle 'came through,' and 'złotokapu' (laburnum) is less evocative than the original's honey-colored imagery, though these are minor deviations in an otherwise excellent translation.
 
 </details>
 
 ### Walden (Henry David Thoreau, 1854)
 
-**Model:** gemma3:27b-it-qat
+**Model:** google/gemini-2.0-flash-001
 **Score:** 🟡 8.0/10
 
 <details>
@@ -97,10 +79,10 @@
 > 
 
 **Translation (Polish):**
-> Poszedłem do lasu, ponieważ chciałem żyć świadomie, stanąć twarzą w twarz z najważniejszymi prawdami życia i zobaczyć, czy nie mógłbym się czegoś nauczyć, i nie odkryć, gdy nadejdzie śmierć, że w ogóle nie żyłem. Nie chciałem żyć życiem, które nie jest życiem, bo życie jest tak cenne; nie chciałem też ćwiczyć rezygnacji, chyba że byłaby absolutnie konieczna. Chciałem żyć głęboko i wydobyć z życia wszystkie soki.
+> Poszedłem do lasu, ponieważ chciałem żyć rozważnie, stawiać czoło tylko tym zasadniczym faktom życia i zobaczyć, czy nie nauczę się tego, czego las ma mnie nauczyć, abym, kiedy przyjdzie mi umierać, nie odkrył, że nie żyłem. Nie chciałem żyć tym, co nie jest życiem, bo żyć to skarb; nie pragnąłem też ćwiczyć się w rezygnacji, chyba że byłoby to absolutnie konieczne. Chciałem żyć głęboko i wyssać cały szpik z życia.
 
 **Evaluator Feedback:**
-> The translation faithfully preserves Thoreau's meaning and philosophical intent, with strong rendering of key concepts like 'deliberately' (świadomie) and 'essential facts' (najważniejsze prawdy). Minor fluency issues exist ('stanąć twarzą w twarz' is slightly more literal than necessary, and 'wydobyć z życia wszystkie soki' for 'suck out all the marrow' is idiomatic but slightly less visceral), yet the contemplative, deliberate tone and rhythmic quality of the original are well maintained throu
+> The translation faithfully preserves Thoreau's philosophical meaning and deliberate tone, with strong rendering of key concepts like 'żyć rozważnie' and 'wyssać cały szpik z życia.' Minor deviations include 'las ma mnie nauczyć' (adding 'las'/forest unnecessarily) and 'bo żyć to skarb' (slightly altering the original's emphasis on life being 'dear'), but these don't significantly diminish the work's impact or philosophical weight.
 
 </details>
 
@@ -111,11 +93,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 1 | 1.3% |
-| 🟡 Good (7-8) | 33 | 44.0% |
-| 🟠 Acceptable (5-6) | 31 | 41.3% |
-| 🔴 Poor (3-4) | 6 | 8.0% |
-| ⚫ Failed (1-2) | 4 | 5.3% |
+| 🟢 Excellent (9-10) | 0 | 0.0% |
+| 🟡 Good (7-8) | 5 | 100.0% |
+| 🟠 Acceptable (5-6) | 0 | 0.0% |
+| 🔴 Poor (3-4) | 0 | 0.0% |
+| ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---
 
