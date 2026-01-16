@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.2/10 |
-| **Accuracy** | 6.8/10 |
-| **Fluency** | 6.2/10 |
-| **Style** | 5.9/10 |
-| **Total Tests** | 80 |
-| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
+| **Average Score** | 🟠 6.3/10 |
+| **Accuracy** | 6.9/10 |
+| **Fluency** | 6.3/10 |
+| **Style** | 6.0/10 |
+| **Total Tests** | 85 |
+| **Best Model** | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 8.2 | 8.4 | 8.2 | 8.2 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.8 | 8.0 | 7.8 | 7.6 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 7.8 | 8.0 | 7.6 | 7.6 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟡 7.6 | 8.0 | 7.4 | 7.2 |
@@ -69,6 +70,29 @@
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
+**Model:** google/gemini-3-flash-preview
+**Score:** 🟢 9.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Polish):**
+> — Był pan w Afganistanie, jak widzę.
+— Skąd u licha pan o tym wie? — zapytałem ze zdumieniem.
+— Mniejsza o to — odparł, chichocząc pod nosem. — Teraz najważniejszą kwestią jest hemoglobina. Zapewne dostrzega pan wagę mojego odkrycia?
+— Pod względem chemicznym jest ono niewątpliwie interesujące — odpowiedziałem — lecz w praktyce...
+— Ależ drogi panie, to najbardziej praktyczne odkrycie w medycynie sądowej od lat! Nie rozumie pan, że daje nam ono nieomylny sposób na wykrywanie plam krwi?
+
+**Evaluator Feedback:**
+> The translation faithfully preserves the meaning and dialogue flow of the original text, with excellent Polish phrasing that captures Holmes's deductive manner and Watson's astonishment. Minor stylistic nuances like the exact tone of "chuckling to himself" versus "chichocząc pod nosem" are handled naturally, though "drogi panie" adds slight formality that works well in Polish literary convention.
+
+</details>
+
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
+
 **Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
@@ -86,25 +110,6 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Polish):**
-> Poszedłem do lasu, ponieważ chciałem żyć świadomie, stanąć twarzą w twarz z najważniejszymi prawdami życia i zobaczyć, czy nie mógłbym się czegoś nauczyć, i nie odkryć, gdy nadejdzie śmierć, że w ogóle nie żyłem. Nie chciałem żyć życiem, które nie jest życiem, bo życie jest tak cenne; nie chciałem też ćwiczyć rezygnacji, chyba że byłaby absolutnie konieczna. Chciałem żyć głęboko i wydobyć z życia wszystkie soki.
-
-**Evaluator Feedback:**
-> The translation faithfully preserves Thoreau's meaning and philosophical intent, with strong rendering of key concepts like 'deliberately' (świadomie) and 'essential facts' (najważniejsze prawdy). Minor fluency issues exist ('stanąć twarzą w twarz' is slightly more literal than necessary, and 'wydobyć z życia wszystkie soki' for 'suck out all the marrow' is idiomatic but slightly less visceral), yet the contemplative, deliberate tone and rhythmic quality of the original are well maintained throu
-
-</details>
-
 
 ---
 
@@ -112,11 +117,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 1 | 1.2% |
-| 🟡 Good (7-8) | 38 | 47.5% |
-| 🟠 Acceptable (5-6) | 31 | 38.8% |
-| 🔴 Poor (3-4) | 6 | 7.5% |
-| ⚫ Failed (1-2) | 4 | 5.0% |
+| 🟢 Excellent (9-10) | 2 | 2.4% |
+| 🟡 Good (7-8) | 42 | 49.4% |
+| 🟠 Acceptable (5-6) | 31 | 36.5% |
+| 🔴 Poor (3-4) | 6 | 7.1% |
+| ⚫ Failed (1-2) | 4 | 4.7% |
 
 ---
 

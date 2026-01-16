@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🔴 4.8/10 |
-| **Accuracy** | 5.8/10 |
-| **Fluency** | 4.8/10 |
-| **Style** | 4.5/10 |
-| **Total Tests** | 80 |
+| **Average Score** | 🔴 5.0/10 |
+| **Accuracy** | 5.9/10 |
+| **Fluency** | 4.9/10 |
+| **Style** | 4.6/10 |
+| **Total Tests** | 85 |
 | **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -24,6 +24,7 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.0 | 7.6 | 6.6 | 7.0 |
+| [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟠 6.6 | 7.6 | 6.6 | 6.6 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.2 | 7.2 | 6.2 | 6.0 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.2 | 7.2 | 6.2 | 6.0 |
@@ -109,10 +110,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 10 | 12.5% |
-| 🟠 Acceptable (5-6) | 47 | 58.8% |
-| 🔴 Poor (3-4) | 10 | 12.5% |
-| ⚫ Failed (1-2) | 13 | 16.2% |
+| 🟡 Good (7-8) | 13 | 15.3% |
+| 🟠 Acceptable (5-6) | 49 | 57.6% |
+| 🔴 Poor (3-4) | 10 | 11.8% |
+| ⚫ Failed (1-2) | 13 | 15.3% |
 
 ---
 

@@ -10,10 +10,10 @@
 | Metric | Value |
 |--------|-------|
 | **Average Score** | 🟠 6.8/10 |
-| **Accuracy** | 7.3/10 |
-| **Fluency** | 6.6/10 |
-| **Style** | 6.5/10 |
-| **Total Tests** | 80 |
+| **Accuracy** | 7.4/10 |
+| **Fluency** | 6.7/10 |
+| **Style** | 6.6/10 |
+| **Total Tests** | 85 |
 | **Best Model** | [ministral-3:14b](Model-ministral-3-14b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -27,6 +27,7 @@
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 8.0 | 8.0 | 8.0 | 7.6 |
 | [ministral-3](Model-ministral-3) | 🟡 7.8 | 8.0 | 7.6 | 7.2 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 7.8 | 8.4 | 7.6 | 7.6 |
+| [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 7.8 | 8.0 | 7.6 | 7.6 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.4 | 8.0 | 7.2 | 7.2 |
 | [qwen3:30b](Model-qwen3-30b) | 🟡 7.4 | 7.8 | 7.0 | 7.4 |
 | [gemma3:12b](Model-gemma3-12b) | 🟡 7.2 | 7.6 | 7.0 | 6.8 |
@@ -43,6 +44,25 @@
 ---
 
 ## Translation Examples
+
+### Pride and Prejudice (Jane Austen, 1813)
+
+**Model:** google/gemini-3-flash-preview
+**Score:** 🟢 9.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (German):**
+> Es ist eine allgemein anerkannte Wahrheit, dass ein Junggeselle, der ein beachtliches Vermögen besitzt, zu seinem Glück einer Frau bedarf. Wie wenig man auch über die Gefühle oder Absichten eines solchen Mannes bei seinem ersten Erscheinen in einer neuen Nachbarschaft wissen mag, so steht diese Wahrheit doch in den Köpfen der umliegenden Familien derart fest, dass er als das rechtmäßige Eigentum der einen oder anderen ihrer Töchter gilt.
+
+**Evaluator Feedback:**
+> The translation faithfully preserves Austen's meaning and ironic tone, with excellent structural parallelism and natural German phrasing. Minor stylistic variations (e.g., 'zu seinem Glück' vs. literal 'in want of') are appropriate domestications that maintain the original's satirical voice.
+
+</details>
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
@@ -82,25 +102,6 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (German):**
-> Ich ging in den Wald, weil ich bewusst leben wollte, mich nur den wesentlichen Tatsachen des Lebens stellen und sehen wollte, ob ich nicht lernen könnte, was er mir zu lehren hatte, und nicht erst im Sterben entdecken wollte, dass ich nie wirklich gelebt hatte. Ich wollte nicht ein Leben führen, das kein Leben war, denn das Leben ist kostbar. Und ich wollte auch keine Resignation üben, es sei denn, sie wäre unbedingt notwendig. Ich wollte tief leben und das Mark aus dem Leben saugen.
-
-**Evaluator Feedback:**
-> The translation faithfully preserves Thoreau's meaning and philosophical intent, with excellent rendering of key concepts like 'deliberately' (bewusst), 'essential facts' (wesentlichen Tatsachen), and the vivid 'suck out all the marrow' (das Mark aus dem Leben saugen). Minor fluency issues include slightly awkward phrasing in 'mich nur den wesentlichen Tatsachen stellen' and the restructuring of the resignation clause, which slightly softens the original's emphatic parallel construction, though 
-
-</details>
-
 
 ---
 
@@ -108,10 +109,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 52 | 65.0% |
-| 🟠 Acceptable (5-6) | 22 | 27.5% |
-| 🔴 Poor (3-4) | 5 | 6.2% |
+| 🟢 Excellent (9-10) | 1 | 1.2% |
+| 🟡 Good (7-8) | 56 | 65.9% |
+| 🟠 Acceptable (5-6) | 22 | 25.9% |
+| 🔴 Poor (3-4) | 5 | 5.9% |
 | ⚫ Failed (1-2) | 1 | 1.2% |
 
 ---

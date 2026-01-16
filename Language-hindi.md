@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.6/10 |
-| **Accuracy** | 6.5/10 |
-| **Fluency** | 5.6/10 |
-| **Style** | 5.3/10 |
-| **Total Tests** | 80 |
-| **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
+| **Average Score** | 🟠 5.7/10 |
+| **Accuracy** | 6.6/10 |
+| **Fluency** | 5.7/10 |
+| **Style** | 5.4/10 |
+| **Total Tests** | 85 |
+| **Best Model** | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 7.4 | 7.8 | 7.0 | 7.2 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 7.0 | 7.8 | 6.8 | 6.8 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.8 | 7.8 | 6.8 | 6.6 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟠 6.8 | 7.8 | 6.8 | 7.0 |
@@ -63,10 +64,10 @@
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 7.0/10
+**Model:** google/gemini-3-flash-preview
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -75,17 +76,17 @@
 > 
 
 **Translation (Hindi):**
-> यह एक सर्वमान्य सत्य है कि अच्छी संपत्ति रखने वाला अविवाहित पुरुष अवश्य ही पत्नी की तलाश में होता है। यद्यपि ऐसे पुरुष की भावनाएँ या विचार किसी पड़ोस में प्रवेश करते समय कितने ही अज्ञात हों, यह सत्य आसपास के परिवारों के मन में इतना दृढ़ रूप से स्थापित है कि उसे उनकी किसी एक पुत्री की संपत्ति के रूप में माना जाता है।
+> स्टुडियो गुलाबों की घनी खुशबू से सराबोर था, और जब गर्मी की हल्की हवा बगीचे के पेड़ों के बीच लहर पैदा करती, तो खुले दरवाजे से होकर बकाइन की भारी महक, या गुलाबी फूलों वाले कटीले झाड़ों की अधिक कोमल सुगंध भीतर तक चली आती। फारसी जीन-थैलों से बने दीवान के उस कोने से जहाँ वह लेटा हुआ था और अपनी आदत के अनुसार अनगिनत सिगरेटें पी रहा था, लॉर्ड हेनरी वॉटन को लेबर्नम के शहद की तरह मीठे और सुनहरे फूलों की चमक साफ़ झलक रही थी।
 
 **Evaluator Feedback:**
-> The translation accurately conveys the core meaning and ironic premise of Austen's opening, with proper preservation of the logical structure. However, some nuances are lost: 'rightful property' becomes 'संपत्ति के रूप में' (property-like), slightly weakening the satirical bite, and the rhythm of Austen's prose is somewhat diminished in the Hindi rendering, though the formal register is appropriately maintained.
+> The translation preserves the sensory richness and aesthetic quality of Wilde's prose effectively, with accurate rendering of botanical details and atmospheric descriptions. Minor fluency issues arise from slightly complex sentence construction in Hindi that, while grammatically correct, reads somewhat more labored than the original's elegant flow.
 
 </details>
 
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
+### Walden (Henry David Thoreau, 1854)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 7.0/10
+**Model:** google/gemini-3-flash-preview
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -94,10 +95,10 @@
 > 
 
 **Translation (Hindi):**
-> स्टूडियो में गुलाबों की भीनी-भीनी खुशबू फैली हुई थी, और जब हल्की ग्रीष्मकालीन हवा बगीचे के पेड़ों के बीच से गुजरी, तो खुले दरवाजे से लिलेक की प्रबल सुगंध या गुलाबी फूलों वाले कांटे की अधिक नाजुक खुशबू आती रही। फारसी जीन-बैग के बने सोफे के कोने में लेटे हुए, धूम्रपान करते हुए, जैसा कि उनका रिवाज था, अनगिनत सिगरेट पीते हुए, लॉर्ड हेनरी वॉटसन मुश्किल से लैबर्नम के शहद जैसे मीठे और शहद के रंग के फूलों की चमक देख सकते थे।
+> मैं जंगलों में इसलिए गया क्योंकि मैं सचेत होकर जीना चाहता था, ताकि मैं जीवन के केवल अनिवार्य तथ्यों का सामना कर सकूँ, और देख सकूँ कि क्या मैं वह नहीं सीख सकता जो जीवन मुझे सिखाना चाहता था, और ऐसा न हो कि जब मेरी मृत्यु का समय आए तो मुझे पता चले कि मैंने तो वास्तव में जीया ही नहीं। मैं वह नहीं जीना चाहता था जो जीवन नहीं था, क्योंकि जीना बहुत अनमोल है; और न ही मैं तब तक हार स्वीकार करना चाहता था जब तक कि वह नितांत आवश्यक न हो जाए। मैं गहराई से जीना चाहता था और जीवन के सार का पूरी तरह से आनंद लेना 
 
 **Evaluator Feedback:**
-> The translation accurately captures most sensory details and maintains the aesthetic richness of Wilde's prose, though some compound descriptors like 'honey-sweet and honey-coloured' lose subtle nuance in the Hindi rendering. The sentence structure becomes slightly unwieldy in Hindi, affecting natural flow despite preserving the ornate Victorian style reasonably well.
+> The translation captures Thoreau's philosophical meaning and existential concerns with strong fidelity, preserving key concepts like deliberate living and life's essence. While the Hindi reads somewhat formally and occasionally awkwardly (e.g., 'जीवन के सार का पूरी तरह से आनंद लेना' for 'suck out all the marrow'), it maintains the meditative, introspective tone and rhetorical structure of the original prose effectively.
 
 </details>
 
@@ -109,10 +110,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 23 | 28.7% |
-| 🟠 Acceptable (5-6) | 44 | 55.0% |
-| 🔴 Poor (3-4) | 9 | 11.2% |
-| ⚫ Failed (1-2) | 4 | 5.0% |
+| 🟡 Good (7-8) | 28 | 32.9% |
+| 🟠 Acceptable (5-6) | 44 | 51.8% |
+| 🔴 Poor (3-4) | 9 | 10.6% |
+| ⚫ Failed (1-2) | 4 | 4.7% |
 
 ---
 

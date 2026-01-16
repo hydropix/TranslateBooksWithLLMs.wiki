@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 7.0/10 |
-| **Accuracy** | 7.4/10 |
+| **Average Score** | 🟡 7.0/10 |
+| **Accuracy** | 7.5/10 |
 | **Fluency** | 7.0/10 |
-| **Style** | 6.6/10 |
-| **Total Tests** | 80 |
+| **Style** | 6.7/10 |
+| **Total Tests** | 85 |
 | **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -24,6 +24,7 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 8.0 | 8.4 | 7.8 | 7.8 |
+| [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 8.0 | 8.0 | 7.6 | 7.8 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.8 | 8.0 | 7.8 | 7.2 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.8 | 8.2 | 7.8 | 7.6 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.6 | 7.8 | 7.6 | 7.0 |
@@ -65,6 +66,25 @@
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
+**Model:** google/gemini-3-flash-preview
+**Score:** 🟢 9.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Italian):**
+> È una verità universalmente riconosciuta che uno scapolo in possesso di una solida fortuna debba essere in cerca di moglie. Per quanto poco si conoscano i sentimenti o le intenzioni di un uomo del genere al suo primo apparire nel vicinato, questa verità è così radicata nelle menti delle famiglie circostanti da considerarlo come legittima proprietà dell'una o dell'altra delle loro figlie.
+
+**Evaluator Feedback:**
+> The translation faithfully preserves Austen's meaning and ironic tone, with excellent rendering of key phrases like 'universally acknowledged' and 'rightful property.' Minor fluency issue: 'dell'una o dell'altra' is slightly more awkward than the original's parallel structure, but overall reads naturally in Italian.
+
+</details>
+
+### Pride and Prejudice (Jane Austen, 1813)
+
 **Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
@@ -82,25 +102,6 @@
 
 </details>
 
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
-
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Italian):**
-> “È stato in Afghanistan, deduco.” “Come diavolo ha saputo?” chiesi con stupore. “Non importa,” rispose, sogghignando tra sé. “La questione ora riguarda l’emoglobina. Senza dubbio comprende l’importanza di questa mia scoperta?” “È interessante, chimicamente, senza dubbio,” risposi, “ma in pratica—” “Ma certo, uomo, è la scoperta medico-legale più pratica degli ultimi anni. Non vede che ci fornisce una prova infallibile per le macchie di sangue?”
-
-**Evaluator Feedback:**
-> The translation accurately conveys the meaning and maintains the dialogue's logical flow and character dynamics. Minor issues include 'sogghignando tra sé' being slightly less idiomatic than 'ridacchiando tra sé' and 'Ma certo, uomo' feeling slightly awkward compared to the original's direct address, though these are minor stylistic choices rather than errors.
-
-</details>
-
 
 ---
 
@@ -108,10 +109,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 1 | 1.2% |
-| 🟡 Good (7-8) | 57 | 71.2% |
-| 🟠 Acceptable (5-6) | 19 | 23.8% |
-| 🔴 Poor (3-4) | 3 | 3.8% |
+| 🟢 Excellent (9-10) | 2 | 2.4% |
+| 🟡 Good (7-8) | 61 | 71.8% |
+| 🟠 Acceptable (5-6) | 19 | 22.4% |
+| 🔴 Poor (3-4) | 3 | 3.5% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---
