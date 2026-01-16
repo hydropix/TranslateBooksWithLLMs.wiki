@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.2/10 |
-| **Accuracy** | 8.2/10 |
-| **Fluency** | 8.2/10 |
-| **Style** | 7.6/10 |
-| **Total Tests** | 5 |
-| **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
-| **Worst Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
+| **Average Score** | 🟠 6.5/10 |
+| **Accuracy** | 7.1/10 |
+| **Fluency** | 6.5/10 |
+| **Style** | 6.2/10 |
+| **Total Tests** | 80 |
+| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
+| **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
 
@@ -23,15 +23,30 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 8.2 | 8.4 | 7.8 | 7.8 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 8.2 | 8.2 | 8.2 | 7.6 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.6 | 7.8 | 7.6 | 7.0 |
+| [ministral-3:14b](Model-ministral-3-14b) | 🟡 7.6 | 7.8 | 7.8 | 7.2 |
+| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.4 | 7.6 | 7.4 | 7.2 |
+| [ministral-3](Model-ministral-3) | 🟡 7.4 | 7.4 | 7.6 | 6.8 |
+| [qwen3:30b](Model-qwen3-30b) | 🟡 7.2 | 7.6 | 7.4 | 6.6 |
+| [mistral-small:24b](Model-mistral-small-24b) | 🟡 7.0 | 7.6 | 6.8 | 7.0 |
+| [gemma3:12b](Model-gemma3-12b) | 🟡 7.0 | 7.8 | 7.0 | 6.8 |
+| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟡 7.0 | 7.6 | 7.0 | 6.6 |
+| [qwen3:14b](Model-qwen3-14b) | 🟠 6.4 | 7.0 | 6.6 | 6.2 |
+| [gemma3:4b](Model-gemma3-4b) | 🟠 6.4 | 7.2 | 6.2 | 6.2 |
+| [qwen3:8b](Model-qwen3-8b) | 🟠 6.0 | 7.0 | 6.0 | 5.8 |
+| [qwen3:4b](Model-qwen3-4b) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
+| [llama3.1:8b](Model-llama3-1-8b) | 🔴 4.6 | 5.6 | 4.6 | 4.4 |
+| [llama3.2](Model-llama3-2) | ⚫ 1.0 | 1.8 | 1.0 | 1.0 |
 
 ---
 
 ## Translation Examples
 
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
+### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** google/gemini-2.0-flash-001
+**Model:** ministral-3:14b
 **Score:** 🟢 9.0/10
 
 <details>
@@ -41,21 +56,17 @@
 > 
 
 **Translation (Russian):**
-> — Полагаю, вы бывали в Афганистане.
-— Каким образом вы узнали? — изумленно спросил я.
-— Неважно, — ответил он, посмеиваясь про себя. — Сейчас вопрос в гемоглобине. Не сомневаюсь, вы видите значение моего открытия?
-— Безусловно, это интересно с химической точки зрения, — ответил я, — но практически…
-— Да поймите же, это самое важное судебно-медицинское открытие за последние годы! Неужели вы не видите, что оно дает нам безошибочный тест на кровяные пятна?
+> Это общеизвестная истина, что человек, обладающий значительным состоянием, непременно должен искать себе жену. Как бы ни были скрыты его чувства и взгляды при первом появлении в новой местности, эта истина так прочно укоренилась в умах окружающих семей, что он сразу же считается законной добычей одной из их дочерей.
 
 **Evaluator Feedback:**
-> The translation faithfully preserves all meaning and nuances of the original dialogue, with excellent naturalistic Russian that reads authentically. Minor style consideration: the Victorian formality and Sherlock's characteristic imperious tone could be marginally more pronounced, though the translation captures the essence well.
+> The translation faithfully preserves Austen's ironic opening with excellent semantic fidelity, capturing the satirical tone through phrases like 'законной добычей' (rightful property/prey). The prose flows naturally in Russian with period-appropriate formality, though 'сразу же' adds slight immediacy not present in the original.
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** google/gemini-2.0-flash-001
-**Score:** 🟡 8.0/10
+**Model:** mistralai/mistral-medium-3.1
+**Score:** 🟢 9.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -64,17 +75,21 @@
 > 
 
 **Translation (Russian):**
-> Общеизвестно, что всякий холостяк, обладающий солидным состоянием, нуждается в жене. Как бы мало ни было известно об убеждениях и вкусах такого человека при его появлении в окрестностях, эта истина настолько прочно укоренилась в сознании местных семейств, что его тут же считают законной собственностью той или иной их дочери.
+> — Вы, я вижу, побывали в Афганистане.
+— Откуда, ради бога, вы это узнали? — удивился я.
+— Неважно, — отозвался он, тихо посмеиваясь. — А теперь речь о гемоглобине. Несомненно, вы понимаете значение моего открытия?
+— Безусловно, с химической точки зрения это интересно, — ответил я, — но на практике-то…
+— Да как же, друг мой! Это самое практическое судебно-медицинское открытие за последние годы. Разве не очевидно, что оно даёт нам безошибочный метод определения кровяных пятен?
 
 **Evaluator Feedback:**
-> The translation accurately captures the meaning and ironic tone of Austen's opening, with natural Russian phrasing. Minor stylistic adjustments ("Общеизвестно" vs. "Это истина, всеми признаваемая") and the slightly softened irony in "законной собственностью" prevent a perfect score, but overall it's a strong, idiomatic rendering.
+> The translation faithfully preserves meaning and reads naturally in Russian, with excellent dialogue flow and character voice. Minor style consideration: 'тихо посмеиваясь' (quietly chuckling) slightly softens the original's self-amusement, and 'друг мой' adds warmth not explicitly in the source, though both choices are defensible for Russian idiom.
 
 </details>
 
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
+### Walden (Henry David Thoreau, 1854)
 
-**Model:** google/gemini-2.0-flash-001
-**Score:** 🟡 8.0/10
+**Model:** mistralai/mistral-medium-3.1
+**Score:** 🟢 9.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -83,10 +98,17 @@
 > 
 
 **Translation (Russian):**
-> Студия была наполнена насыщенным ароматом роз, а когда легкий летний ветер шевелил листву в саду, через открытую дверь проникал густой запах сирени или более нежный аромат розового боярышника. Лорд Генри Уоттон, полулежа на диване с персидскими седельными сумками и по обыкновению выкуривая бесчисленные сигареты, мог уловить отблеск медово-сладких и медово-желтых цветов ракитника.
+> Я ушёл в лес, потому что хотел жить осознанно,
+лицом к лицу только с сущностью жизни,
+и узнать, смогу ли я извлечь из неё уроки,
+а не обнаружить в час смерти, что так и не жил.
+Я не хотел тратить жизнь на то, что жизнью не является —
+жизнь слишком дорога;
+не хотел смиряться, если в этом нет крайней нужды.
+Я хотел жить глубоко, высасывая весь костный мозг бытия.
 
 **Evaluator Feedback:**
-> The translation accurately preserves the sensory richness and aesthetic focus of Wilde's prose, with strong rendering of the floral imagery and atmospheric details. Minor deviations include 'полулежа' (half-lying) which slightly shifts the original's recumbent posture, and the restructuring of the final clause that slightly diminishes the elegant suspended syntax of the original.
+> The translation faithfully preserves Thoreau's meaning and philosophical intent, with excellent rendering of key concepts like 'deliberately' (осознанно) and the vivid metaphor of 'sucking the marrow' (высасывая костный мозг). The poetic line breaks and archaic tone effectively mirror the original's philosophical weight, though minor fluency adjustments in phrasing could enhance the natural Russian cadence.
 
 </details>
 
@@ -97,11 +119,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 1 | 20.0% |
-| 🟡 Good (7-8) | 4 | 80.0% |
-| 🟠 Acceptable (5-6) | 0 | 0.0% |
-| 🔴 Poor (3-4) | 0 | 0.0% |
-| ⚫ Failed (1-2) | 0 | 0.0% |
+| 🟢 Excellent (9-10) | 4 | 5.0% |
+| 🟡 Good (7-8) | 47 | 58.8% |
+| 🟠 Acceptable (5-6) | 21 | 26.2% |
+| 🔴 Poor (3-4) | 3 | 3.8% |
+| ⚫ Failed (1-2) | 5 | 6.2% |
 
 ---
 

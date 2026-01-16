@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.6/10 |
-| **Accuracy** | 7.8/10 |
-| **Fluency** | 7.6/10 |
-| **Style** | 7.0/10 |
-| **Total Tests** | 5 |
-| **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
-| **Worst Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
+| **Average Score** | 🟠 6.8/10 |
+| **Accuracy** | 7.2/10 |
+| **Fluency** | 6.9/10 |
+| **Style** | 6.4/10 |
+| **Total Tests** | 80 |
+| **Best Model** | [qwen3:30b-instruct](Model-qwen3-30b-instruct) |
+| **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
 
@@ -23,34 +23,30 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟡 8.0 | 8.2 | 8.0 | 7.6 |
+| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 8.0 | 8.0 | 8.0 | 7.6 |
+| [qwen3:30b](Model-qwen3-30b) | 🟡 7.8 | 7.8 | 8.0 | 7.2 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 7.6 | 7.8 | 7.6 | 7.0 |
+| [qwen3:4b](Model-qwen3-4b) | 🟡 7.4 | 7.6 | 7.2 | 7.0 |
+| [qwen3:8b](Model-qwen3-8b) | 🟡 7.4 | 7.6 | 7.4 | 6.6 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.4 | 7.6 | 7.4 | 6.8 |
+| [ministral-3:14b](Model-ministral-3-14b) | 🟡 7.4 | 7.4 | 7.6 | 6.6 |
+| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.2 | 7.8 | 7.4 | 7.2 |
+| [qwen3:14b](Model-qwen3-14b) | 🟡 7.0 | 7.6 | 7.2 | 6.8 |
+| [mistral-small:24b](Model-mistral-small-24b) | 🟡 7.0 | 7.6 | 7.2 | 6.6 |
+| [ministral-3](Model-ministral-3) | 🟡 7.0 | 7.2 | 7.0 | 6.6 |
+| [gemma3:12b](Model-gemma3-12b) | 🟡 7.0 | 7.4 | 6.8 | 6.8 |
+| [gemma3:4b](Model-gemma3-4b) | 🟠 6.0 | 6.6 | 6.0 | 5.6 |
+| [llama3.1:8b](Model-llama3-1-8b) | 🟠 5.0 | 5.8 | 5.0 | 4.6 |
+| [llama3.2](Model-llama3-2) | ⚫ 2.2 | 3.2 | 2.2 | 2.0 |
 
 ---
 
 ## Translation Examples
 
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
-
-**Model:** google/gemini-2.0-flash-001
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Chinese (Simplified)):**
-> “看得出来，你去过阿富汗。” “天啊，你怎么知道的？” 我惊讶地问道。“别管我怎么知道的，” 他笑着自言自语道，“现在的问题是关于血红蛋白。毫无疑问，你明白我这项发现的重大意义吧？” “从化学角度来说，这当然很有趣，” 我回答道，“但实际上——” “我说，老兄，这是近年来最具实际意义的医学法律发现。你难道看不出这为我们提供了一种万无一失的血迹测试方法吗？”
-
-**Evaluator Feedback:**
-> The translation accurately captures the meaning and dialogue flow of the original text, with natural Chinese phrasing that reads smoothly. Minor style adjustments (such as "自言自语" being slightly redundant with the context, and slight formality shifts) prevent a perfect score, but the essence of Holmes's deductive brilliance and Watson's astonishment is well-preserved.
-
-</details>
-
 ### Walden (Henry David Thoreau, 1854)
 
-**Model:** google/gemini-2.0-flash-001
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -60,16 +56,16 @@
 > 
 
 **Translation (Chinese (Simplified)):**
-> 我前往林中，是因为我渴望审慎地生活，只面对生活中最本质的事实，看看我是否能学到它所能教给我的东西，而不是在临死时，才发现自己从未真正活过。我不愿苟延残喘，因为生命如此珍贵；我也不愿轻易地习于隐忍，除非确有必要。我渴望过得深刻，吮吸生命中的每一滴骨髓。
+> 我走进森林，是因为我想过一种有目的的生活，直面生活的本质，看看能不能从中有所悟，免得等到临终之时，才发现我从未真正活过。我不愿虚度光阴，活着却如同未活，生命如此珍贵；我也不想无奈地屈服，除非迫不得已。我想深刻地生活，将生命的髓汁尽情吸取。
 
 **Evaluator Feedback:**
-> The translation captures Thoreau's philosophical intent and most key meanings with strong fidelity, though 'suck out all the marrow' becomes 'suck every drop of marrow' which slightly shifts the original's visceral intensity. The prose flows naturally in Chinese with appropriate philosophical weight, and the contemplative tone is well-preserved throughout.
+> The translation faithfully captures Thoreau's philosophical intent and deliberate living philosophy with strong semantic equivalence. Minor nuances like the emphatic repetition in 'living is so dear' and the precise parallelism of the original are slightly softened, but the poetic intensity and meditative tone are well-preserved in natural, flowing Chinese prose.
 
 </details>
 
-### Moby-Dick (Herman Melville, 1851)
+### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** google/gemini-2.0-flash-001
+**Model:** qwen3:4b
 **Score:** 🟡 8.0/10
 
 <details>
@@ -79,10 +75,33 @@
 > 
 
 **Translation (Chinese (Simplified)):**
-> 我叫以实玛利。许多年前——不必确切说明是多少年以前——我发现自己囊空如洗，而且在陆地上又没有什么特别感兴趣的事情，于是我便想到海上去逛逛，见识见识一下这个世界上的水域。这是我排遣忧郁、调节情绪的一种方式。每当我发现自己嘴角紧绷，心情变得阴沉，像灵魂深处下着阴冷、潮湿的十一月雨的时候，我就认为该尽快出海了。
+> 世人皆知，凡是有富有的单身男子，必定需要一位妻子。尽管他初入邻里时的见解或情感如何鲜为人知，但此理早已根深蒂固于周围各户的头脑之中，因此他必将成为某位女儿的正当归属。
 
 **Evaluator Feedback:**
-> The translation accurately captures the meaning and maintains good readability in Chinese, with strong preservation of Melville's introspective tone. Minor stylistic adjustments (such as "嘴角紧绷" for "grim about the mouth" and the expanded metaphor for "spleen") slightly soften the archaic formality of the original, but overall successfully conveys the melancholic, contemplative voice.
+> The translation captures the meaning and ironic tone effectively, preserving Austen's satirical commentary on marriage customs. Minor fluency issues with slightly formal phrasing ('见解或情感如何鲜为人知') detract slightly from the natural flow, though the overall style and structure remain faithful to the original.
+
+</details>
+
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
+
+**Model:** qwen3:4b
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Chinese (Simplified)):**
+> “我察觉你去过阿富汗。”  
+“你到底是怎么知道的？”我惊讶地问道。  
+“算了，”他轻笑一声，“现在的问题是血红蛋白。你肯定看出了我这个发现的意义吧？”  
+“化学上确实有趣，”我回答道，“但实际应用——”  
+“天哪，伙计，这可是近年来最实用的法医发现。你没看见它能给我们一种绝对可靠的血迹检测方法吗？”
+
+**Evaluator Feedback:**
+> The translation accurately conveys the meaning and maintains the dialogue's investigative tone, though 'Never mind' becomes '算了' (forget it) which slightly softens Holmes's dismissive attitude. The Chinese flows naturally and captures the character dynamics well, though some Victorian formality is lost in the colloquial phrasing.
 
 </details>
 
@@ -94,10 +113,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 5 | 100.0% |
-| 🟠 Acceptable (5-6) | 0 | 0.0% |
-| 🔴 Poor (3-4) | 0 | 0.0% |
-| ⚫ Failed (1-2) | 0 | 0.0% |
+| 🟡 Good (7-8) | 62 | 77.5% |
+| 🟠 Acceptable (5-6) | 11 | 13.8% |
+| 🔴 Poor (3-4) | 3 | 3.8% |
+| ⚫ Failed (1-2) | 4 | 5.0% |
 
 ---
 

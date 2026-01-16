@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.4/10 |
-| **Accuracy** | 8.6/10 |
-| **Fluency** | 8.4/10 |
-| **Style** | 8.0/10 |
-| **Total Tests** | 5 |
-| **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
-| **Worst Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
+| **Average Score** | 🟡 7.1/10 |
+| **Accuracy** | 7.5/10 |
+| **Fluency** | 7.2/10 |
+| **Style** | 6.8/10 |
+| **Total Tests** | 80 |
+| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
+| **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
 
@@ -23,7 +23,22 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 8.4 | 8.4 | 8.4 | 8.0 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 8.4 | 8.6 | 8.4 | 8.0 |
+| [ministral-3:14b](Model-ministral-3-14b) | 🟡 8.2 | 8.2 | 8.2 | 7.6 |
+| [mistral-small:24b](Model-mistral-small-24b) | 🟡 7.8 | 8.2 | 7.6 | 7.8 |
+| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟡 7.8 | 7.8 | 8.0 | 7.6 |
+| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.4 | 7.8 | 7.4 | 7.0 |
+| [gemma3:12b](Model-gemma3-12b) | 🟡 7.4 | 7.8 | 7.6 | 7.0 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.4 | 7.4 | 7.6 | 7.0 |
+| [qwen3:14b](Model-qwen3-14b) | 🟡 7.2 | 7.8 | 7.2 | 6.8 |
+| [qwen3:30b](Model-qwen3-30b) | 🟡 7.2 | 7.8 | 7.2 | 6.8 |
+| [ministral-3](Model-ministral-3) | 🟡 7.2 | 7.4 | 7.2 | 6.6 |
+| [qwen3:8b](Model-qwen3-8b) | 🟡 7.0 | 7.4 | 7.0 | 6.4 |
+| [qwen3:4b](Model-qwen3-4b) | 🟠 6.8 | 7.4 | 6.6 | 6.4 |
+| [gemma3:4b](Model-gemma3-4b) | 🟠 6.6 | 7.2 | 6.6 | 5.8 |
+| [llama3.1:8b](Model-llama3-1-8b) | 🟠 5.2 | 6.0 | 5.2 | 5.2 |
+| [llama3.2](Model-llama3-2) | 🔴 4.2 | 5.2 | 4.2 | 4.0 |
 
 ---
 
@@ -31,7 +46,7 @@
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** google/gemini-2.0-flash-001
+**Model:** mistral-small:24b
 **Score:** 🟢 9.0/10
 
 <details>
@@ -41,16 +56,16 @@
 > 
 
 **Translation (French):**
-> C'est une vérité universellement reconnue qu'un célibataire fortuné doit être en quête d'une épouse. Si peu que soient connus les sentiments ou les opinions d'un tel homme à son arrivée dans une nouvelle contrée, cette vérité est si bien ancrée dans l'esprit des familles des environs qu'il est aussitôt considéré comme la propriété légitime de l'une ou l'autre de leurs filles.
+> C'est une vérité universellement reconnue qu'un célibataire pourvu d'une belle fortune doit être en quête d'une épouse. Si peu que l'on connaisse ses sentiments ou ses opinions sur ce point, dès son arrivée dans un quartier, cette vérité est si bien ancrée dans l'esprit des familles environnantes qu'il est considéré comme la propriété légitime de l'une ou l'autre de leurs filles.
 
 **Evaluator Feedback:**
-> The translation faithfully preserves Austen's ironic meaning and formal tone, with excellent lexical choices ('universellement reconnue,' 'propriété légitime') that capture the original's satirical voice. Minor stylistic variations ('nouvelle contrée' vs. 'neighbourhood') are natural adaptations that maintain fluency without compromising the source's wit.
+> The translation faithfully preserves Austen's ironic meaning and satirical tone, with excellent equivalents like 'vérité universellement reconnue' and 'propriété légitime.' The prose flows naturally in French with only minor stylistic variations from the original.
 
 </details>
 
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
+### Walden (Henry David Thoreau, 1854)
 
-**Model:** google/gemini-2.0-flash-001
+**Model:** gemma3:27b
 **Score:** 🟢 9.0/10
 
 <details>
@@ -60,17 +75,17 @@
 > 
 
 **Translation (French):**
-> « Vous avez été en Afghanistan, je crois. » « Comment diable savez-vous cela ? » demandai-je, stupéfait. « N'y faites pas attention, » dit-il, en riant sous cape. « La question qui nous occupe maintenant est celle de l'hémoglobine. Vous saisissez sans doute toute l'importance de ma découverte ? » « C'est intéressant, chimiquement, sans aucun doute, » répondis-je, « mais pratiquement… » « Mais enfin, mon cher, c'est la découverte médico-légale la plus importante de ces dernières années. Ne voyez-
+> Je suis allé dans les bois parce que je désirais vivre délibérément, affronter uniquement les faits essentiels de la vie et voir si je ne pouvais apprendre ce qu’elle avait à m’enseigner, afin de ne pas découvrir, au moment de mourir, que je n’avais pas vécu. Je ne voulais pas vivre une vie sans substance, car vivre est si précieux ; je ne voulais pas non plus me résigner, à moins que cela ne soit absolument nécessaire. Je voulais vivre intensément et extraire toute la moelle de la vie.
 
 **Evaluator Feedback:**
-> The translation faithfully preserves the meaning and dialogue flow with excellent naturalness in French. Minor stylistic considerations: 'en riant sous cape' captures the tone well, though 'chuckling to himself' could also be 'riant tout seul'; 'mon cher' adds a touch of formality that slightly shifts Holmes's character voice compared to the original's more clinical tone.
+> The translation faithfully preserves Thoreau's meaning and philosophical intent with excellent accuracy. The French flows naturally and reads as genuine philosophical prose, though 'une vie sans substance' slightly softens the original's 'what was not life,' and 'vivre intensément' is somewhat more conventional than the vivid 'live deep' metaphor.
 
 </details>
 
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
+### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** google/gemini-2.0-flash-001
-**Score:** 🟡 8.0/10
+**Model:** qwen3:30b-instruct
+**Score:** 🟢 9.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -79,10 +94,10 @@
 > 
 
 **Translation (French):**
-> Le studio embaumait la rose, et quand la légère brise d’été agitait les arbres du jardin, le lourd parfum du lilas, ou l’arôme plus délicat de l’épine rose, pénétrait par la porte ouverte. Du coin du divan de sacs de selle persans sur lequel il était allongé, fumant, comme à son habitude, d’innombrables cigarettes, Lord Henry Wotton pouvait juste apercevoir la lueur des fleurs d’un cytise, douces comme le miel et couleur de miel.
+> Il est une vérité universellement reconnue qu’un homme célibataire, possédant une fortune considérable, doit nécessairement chercher une épouse. Quoique les sentiments ou les pensées de pareil homme puissent rester inconnus lorsqu’il arrive pour la première fois dans une région, cette vérité est si bien ancrée dans l’esprit des familles environnantes qu’il est considéré comme le bien légitime de l’une ou l’autre de leurs filles.
 
 **Evaluator Feedback:**
-> The translation preserves the sensory richness and aesthetic focus of Wilde's prose with strong vocabulary choices like 'embaumait' and 'arôme.' Minor accuracy issues include 'embaumait la rose' (perfumed with rose) being slightly less precise than 'filled with the rich odour of roses,' and 'cytise' for laburnum is botanically correct but less evocative than the original's poetic description. The flowing, luxurious tone is well-maintained overall.
+> The translation faithfully preserves Austen's ironic opening with excellent semantic fidelity and natural French prose. Minor stylistic variations ("région" for neighborhood, "bien légitime" for property) are appropriate domestications that maintain the satirical tone and formal register of the original.
 
 </details>
 
@@ -93,10 +108,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 2 | 40.0% |
-| 🟡 Good (7-8) | 3 | 60.0% |
-| 🟠 Acceptable (5-6) | 0 | 0.0% |
-| 🔴 Poor (3-4) | 0 | 0.0% |
+| 🟢 Excellent (9-10) | 8 | 10.0% |
+| 🟡 Good (7-8) | 52 | 65.0% |
+| 🟠 Acceptable (5-6) | 14 | 17.5% |
+| 🔴 Poor (3-4) | 6 | 7.5% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

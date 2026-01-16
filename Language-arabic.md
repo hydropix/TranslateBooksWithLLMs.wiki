@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.2/10 |
-| **Accuracy** | 7.8/10 |
-| **Fluency** | 7.2/10 |
-| **Style** | 7.0/10 |
-| **Total Tests** | 5 |
-| **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
-| **Worst Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
+| **Average Score** | 🟠 5.8/10 |
+| **Accuracy** | 6.6/10 |
+| **Fluency** | 5.8/10 |
+| **Style** | 5.5/10 |
+| **Total Tests** | 80 |
+| **Best Model** | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) |
+| **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
 
@@ -23,7 +23,22 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.6 | 7.8 | 7.4 | 7.2 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.6 | 8.0 | 7.6 | 7.4 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 7.2 | 7.8 | 7.2 | 7.0 |
+| [qwen3:30b](Model-qwen3-30b) | 🟡 7.0 | 7.6 | 7.0 | 6.4 |
+| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.0 | 7.6 | 6.8 | 6.8 |
+| [gemma3:12b](Model-gemma3-12b) | 🟠 6.8 | 7.6 | 6.8 | 6.6 |
+| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.6 | 7.2 | 6.6 | 6.0 |
+| [qwen3:14b](Model-qwen3-14b) | 🟠 6.2 | 6.8 | 6.2 | 5.8 |
+| [ministral-3](Model-ministral-3) | 🟠 5.8 | 6.8 | 5.8 | 5.6 |
+| [ministral-3:14b](Model-ministral-3-14b) | 🟠 5.8 | 6.8 | 5.8 | 5.8 |
+| [qwen3:4b](Model-qwen3-4b) | 🟠 5.6 | 6.6 | 5.4 | 5.4 |
+| [mistral-small:24b](Model-mistral-small-24b) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
+| [gemma3:4b](Model-gemma3-4b) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
+| [qwen3:8b](Model-qwen3-8b) | 🟠 5.2 | 6.0 | 5.2 | 4.8 |
+| [llama3.1:8b](Model-llama3-1-8b) | 🔴 3.0 | 3.8 | 3.0 | 2.4 |
+| [llama3.2](Model-llama3-2) | ⚫ 1.2 | 2.0 | 1.2 | 1.0 |
 
 ---
 
@@ -31,7 +46,7 @@
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** google/gemini-2.0-flash-001
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -41,36 +56,17 @@
 > 
 
 **Translation (Arabic):**
-> من الحقائق المسلم بها عالميًا، أن أعزبًا يملك ثروة طائلة، لا بد أن يكون بحاجة إلى زوجة. ومع ذلك، فبغض النظر عن مدى ضآلة معرفة مشاعر أو آراء هذا الرجل عند دخوله حيًا لأول مرة، فإن هذه الحقيقة راسخة في أذهان العائلات المحيطة، لدرجة أنه يعتبر ملكًا مشروعًا لإحدى بناتهم.
+> من الحقائق المُسلَّمة عالميًا أن الرجل الأعزب الذي يمتلك ثروةً طائلةً، لا بد وأن يكون في حاجة إلى زوجة. وإن كانت مشاعر وآراء هذا الرجل غير معروفة عند قدومه إلى حيّ جديد، فإن هذه الحقيقة راسخة في أذهان العائلات المحيطة، بحيث يُعتبر ملكًا مُستحقًا لإحدى بناتهن.
 
 **Evaluator Feedback:**
-> The translation accurately conveys the meaning and captures the ironic tone of Austen's opening, with natural Arabic phrasing. However, some stylistic nuances—particularly the subtle irony and the rhythmic quality of the original—are slightly diminished in the target language.
-
-</details>
-
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** google/gemini-2.0-flash-001
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Arabic):**
-> ذهبتُ إلى الغابة لأنني أردتُ أن أعيش بتعمّق، وأن أواجه حقائق الحياة الجوهرية فقط، وأن أرى إن كنتُ أستطيع أن أتعلّم ما لديها لتعلمه لي، وألا أكتشف، عندما أحتضر، أنني لم أعِشْ. لم أكن أرغب في عيش ما ليس حياة، فالحياة عزيزة جدًا؛ ولا أردتُ أن أتمرّن على الاستسلام، إلا إذا كان ذلك ضروريًا للغاية. أردتُ أن أعيش بعُمق وأن أمتصّ كل نخاع الحياة.
-
-**Evaluator Feedback:**
-> The translation faithfully preserves Thoreau's philosophical meaning and existential concerns, with strong rendering of key concepts like 'deliberately' (بتعمّق) and the vivid metaphor of 'sucking the marrow of life' (امتصاص نخاع الحياة). Minor fluency variations exist in phrasing structure, and some nuance in the original's rhythmic emphasis is slightly softened, but overall the translation maintains the contemplative tone and intellectual depth of the source material.
+> The translation accurately conveys the meaning and captures most of Austen's ironic tone through phrases like 'حقائق مُسلَّمة' and 'ملكًا مُستحقًا.' The Arabic flows naturally and reads well, though the irony is slightly less biting than the original due to the directness of the phrasing in the second sentence.
 
 </details>
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** google/gemini-2.0-flash-001
-**Score:** 🟡 7.0/10
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -79,10 +75,29 @@
 > 
 
 **Translation (Arabic):**
-> "لقد كنت في أفغانستان، أدرك ذلك." فسألته في دهشة: "كيف عرفت ذلك بحق الأرض؟" فأجاب وهو يقهقه في نفسه: "لا عليك. السؤال الآن يتعلق بالهيموغلوبين. لا شك أنك ترى أهمية هذا الاكتشاف الذي توصلت إليه؟" فأجبته: "إنه مثير للاهتمام كيميائيًا، لا شك في ذلك، ولكن عمليًا—" فرد قائلًا: "يا رجل، إنه الاكتشاف الطبي القانوني الأكثر عملية منذ سنوات. ألا ترى أنه يمنحنا اختبارًا مضمونًا للكشف عن بقع الدم؟"
+> "يبدو أنك قضيتَ وقتاً في أفغانستان." "كيف عرفتَ هذا بحق السماء؟" سألتُ في دهشة. "لا يهمّ," قال وهو يضحك لنفسه. "السؤال الآن يتعلق بالهيموغلوبين. لا شك أنك تدرك أهمية هذا الاكتشاف الذي توصلتُ إليه؟" "إنه مثير للاهتمام كيميائياً، لا شكّ," أجبتُ، "ولكن عملياً—" "يا رجل، إنه أهم اكتشاف طبيّ قانونيّ منذ سنوات. ألَا ترى أنه يمنحنا اختباراً لا يُخطئ لتحديد بقع الدماء؟"
 
 **Evaluator Feedback:**
-> The translation accurately conveys the meaning and maintains the dialogue structure well, with proper characterization of Holmes's deductive manner and Watson's astonishment. Minor fluency issues include slightly awkward phrasing in places (e.g., 'أدرك ذلك' as a direct translation of 'I perceive' feels slightly formal), and the conversational flow could be more natural in colloquial Arabic, though the overall style and tone of the original are reasonably preserved.
+> The translation accurately preserves the meaning and dialogue flow of the original text, with appropriate use of Arabic conversational markers and scientific terminology. Minor stylistic adjustments in tone and the slight formality shift in some phrases prevent a perfect score, but the translation successfully captures Holmes's deductive brilliance and Watson's astonishment.
+
+</details>
+
+### Walden (Henry David Thoreau, 1854)
+
+**Model:** gemma3:27b-it-qat
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Arabic):**
+> ذهبتُ إلى الغابة لأنني تمنيتُ أن أعيشَ بوعي وإدراك، وأن أواجهَ الحقائقَ الجوهريةَ للحياةِ فحسب، وأرى إن كان بإمكاني أن أتعلمَ ما تملكُهُ أن تُعلّمني، وألا أكتشفَ حينَ يأتي الموتُ أنني لم أحيا حقًا. لم أرد أن أعيشَ ما ليس بالحياة، فالعيشُ أمرٌ نفيسٌ للغاية؛ ولم أرد أن أمارسَ الاستسلامَ إلا إذا كان ضروريًا جدًا. أردتُ أن أعيشَ بعمقٍ وأمتصَّ كلَّ لبِّ الحياة.
+
+**Evaluator Feedback:**
+> The translation faithfully preserves Thoreau's meaning and philosophical intent, with excellent use of Arabic grammatical structures and vocabulary choices like 'بوعي وإدراك' (with consciousness and awareness) and 'لبّ الحياة' (marrow of life). Minor stylistic variations exist, such as the slightly expanded 'حقًا' (truly) and occasional shifts in emphasis, but the overall contemplative and deliberate tone is well-maintained.
 
 </details>
 
@@ -94,10 +109,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 4 | 80.0% |
-| 🟠 Acceptable (5-6) | 1 | 20.0% |
-| 🔴 Poor (3-4) | 0 | 0.0% |
-| ⚫ Failed (1-2) | 0 | 0.0% |
+| 🟡 Good (7-8) | 36 | 45.0% |
+| 🟠 Acceptable (5-6) | 29 | 36.2% |
+| 🔴 Poor (3-4) | 8 | 10.0% |
+| ⚫ Failed (1-2) | 7 | 8.8% |
 
 ---
 

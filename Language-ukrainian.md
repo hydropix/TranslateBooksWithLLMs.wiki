@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.6/10 |
-| **Accuracy** | 8.0/10 |
-| **Fluency** | 7.4/10 |
-| **Style** | 7.4/10 |
-| **Total Tests** | 5 |
+| **Average Score** | 🟠 6.0/10 |
+| **Accuracy** | 6.8/10 |
+| **Fluency** | 5.9/10 |
+| **Style** | 5.8/10 |
+| **Total Tests** | 80 |
 | **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
-| **Worst Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
+| **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
 
@@ -24,33 +24,29 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 7.6 | 8.0 | 7.4 | 7.4 |
+| [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.4 | 8.0 | 7.2 | 7.6 |
+| [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.2 | 7.8 | 7.0 | 7.0 |
+| [ministral-3:14b](Model-ministral-3-14b) | 🟡 7.2 | 7.4 | 7.2 | 6.6 |
+| [gemma3:12b](Model-gemma3-12b) | 🟡 7.0 | 7.8 | 6.8 | 7.0 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.0 | 7.6 | 6.8 | 7.0 |
+| [qwen3:30b](Model-qwen3-30b) | 🟠 6.8 | 7.8 | 6.8 | 6.8 |
+| [ministral-3](Model-ministral-3) | 🟠 6.6 | 7.2 | 6.4 | 6.4 |
+| [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.6 | 7.4 | 6.6 | 6.4 |
+| [mistral-small:24b](Model-mistral-small-24b) | 🟠 6.4 | 7.2 | 6.4 | 6.4 |
+| [qwen3:14b](Model-qwen3-14b) | 🟠 6.0 | 6.8 | 6.0 | 5.8 |
+| [gemma3:4b](Model-gemma3-4b) | 🟠 5.8 | 6.8 | 5.8 | 5.8 |
+| [qwen3:4b](Model-qwen3-4b) | 🟠 5.2 | 6.2 | 5.2 | 4.6 |
+| [qwen3:8b](Model-qwen3-8b) | 🔴 4.2 | 5.2 | 4.2 | 4.0 |
+| [llama3.1:8b](Model-llama3-1-8b) | 🔴 4.0 | 5.0 | 4.0 | 3.8 |
+| [llama3.2](Model-llama3-2) | ⚫ 1.0 | 2.0 | 1.0 | 1.0 |
 
 ---
 
 ## Translation Examples
 
-### Pride and Prejudice (Jane Austen, 1813)
-
-**Model:** google/gemini-2.0-flash-001
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Ukrainian):**
-> Загальновідомо, що неодружений чоловік, який має чималий статок, конче потребує дружини. І хоч би як мало було відомо про почуття та погляди такого чоловіка, коли він уперше з’являється в околицях, ця істина настільки добре закарбована в умах тамтешніх родин, що його вже вважають законною власністю котроїсь із їхніх дочок.
-
-**Evaluator Feedback:**
-> The translation accurately conveys the meaning and captures most of Austen's ironic tone, though 'конче потребує' (desperately needs) is slightly more emphatic than the original's understated irony. The prose flows naturally in Ukrainian with good vocabulary choices, though the opening could be more elegant to fully match Austen's distinctive narrative voice.
-
-</details>
-
 ### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
-**Model:** google/gemini-2.0-flash-001
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -60,16 +56,16 @@
 > 
 
 **Translation (Ukrainian):**
-> У студії стояв насичений аромат троянд, а коли легкий літній вітерець ворушив дерева в саду, крізь відчинені двері долинав важкий запах бузку або більш ніжний аромат глоду з рожевими квітами. З кутка дивана, оббитого перськими сідельними сумками, на якому він лежав і курив, як завжди, незліченну кількість цигарок, лорд Генрі Воттон міг ледь вловити сяйво медово-солодких і медово-жовтих квітів рокітника.
+> У студії панував густий аромат троянд, а коли легкий літній вітерець завихрювався серед дерев саду, крізь відчинені двері долинав важкий запах бузку або ніжніший аромат квіток шипшини. З кутка дивану, оббитого перськими дорожніми килимами, на якому він лежав, палив, як звичайно, незліченну кількість цигарок, лорд Генрі Воттон міг ледь помітити блиск медово-солодких і медово-жовтих квітів глухабука.
 
 **Evaluator Feedback:**
-> The translation preserves the sensory richness and aesthetic focus of Wilde's prose with strong vocabulary choices (насичений аромат, ніжний аромат, медово-солодких). Minor fluency issues arise from the long, complex sentence structure that feels slightly strained in Ukrainian, though this partially reflects the original's ornate style.
+> The translation preserves the sensory richness and aesthetic focus of Wilde's prose with strong accuracy in conveying the floral imagery and atmosphere. Minor fluency issues arise from the complex sentence structure and the somewhat awkward phrasing of "дорожними килимами" (travel carpets) instead of a more elegant rendering, plus "глухабука" is an unusual botanical term that may not resonate as smoothly as the original's "laburnum."
 
 </details>
 
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
+### Walden (Henry David Thoreau, 1854)
 
-**Model:** google/gemini-2.0-flash-001
+**Model:** gemma3:27b-it-qat
 **Score:** 🟡 8.0/10
 
 <details>
@@ -79,14 +75,29 @@
 > 
 
 **Translation (Ukrainian):**
-> — Я так розумію, ви були в Афганістані.
-— Звідки ви це взяли? — здивовано запитав я.
-— Неважливо, — відповів він, тихо посміюючись. — Зараз мова про гемоглобін. Без сумніву, ви бачите важливість мого відкриття?
-— Звісно, це цікаво з хімічної точки зору, але практично…
-— Та це ж, чоловіче, найпрактичніше судово-медичне відкриття за останні роки! Хіба ви не розумієте, що це дає нам безпомилковий тест на плями крові?
+> Я пішов у ліс, бо прагнув жити свідомо, лицем до найважливіших фактів життя, і побачити, чи не можу я чогось навчитися в нього, і щоб, коли прийде моя година, не виявилося, що я й не жив. Я не хотів жити тим, що не є життям, адже життя таке цінне; ні й не прагнув примиритися з долею, якщо тільки це не було абсолютно необхідно. Я хотів жити глибоко і висмоктати всю сутність життя.
 
 **Evaluator Feedback:**
-> The translation accurately preserves the meaning and dialogue flow of the original text, with natural Ukrainian phrasing that captures Holmes's characteristic enthusiasm and Watson's bewilderment. Minor deviations include 'тихо посміюючись' (quietly chuckling) versus the original's implied self-amusement, and slight variations in emphasis, but these do not significantly impact the overall quality.
+> The translation captures the philosophical essence and meaning of Thoreau's passage well, with faithful rendering of key concepts like deliberate living and extracting life's marrow. Minor stylistic adjustments ('примиритися з долею' for resignation, 'висмоктати всю сутність' for suck out marrow) slightly soften the original's intensity and directness, though the Ukrainian remains eloquent and natural.
+
+</details>
+
+### Pride and Prejudice (Jane Austen, 1813)
+
+**Model:** ministral-3
+**Score:** 🟡 8.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Ukrainian):**
+> Це загальновизнана істина, що одинак, який володіє добрим статком, мусить шукати собі дружину. Наскільки б мало відомі були почуття чи погляди такого чоловіка, коли він вперше з'являється в околицях, ця істина так міцно закріпилася в уяві оточуючих родин, що його вважають законним майном однієї з їхніх дочок.
+
+**Evaluator Feedback:**
+> The translation faithfully preserves Austen's meaning and ironic tone, with accurate rendering of key concepts like 'universally acknowledged' and the satirical property metaphor. Minor fluency issues arise from slightly awkward phrasing ('мусить шукати' is somewhat stiff) and the construction 'Наскільки б мало відомі були' feels less elegant than the original's flow, though it remains comprehensible and maintains the literary register.
 
 </details>
 
@@ -98,10 +109,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 5 | 100.0% |
-| 🟠 Acceptable (5-6) | 0 | 0.0% |
-| 🔴 Poor (3-4) | 0 | 0.0% |
-| ⚫ Failed (1-2) | 0 | 0.0% |
+| 🟡 Good (7-8) | 39 | 48.8% |
+| 🟠 Acceptable (5-6) | 27 | 33.8% |
+| 🔴 Poor (3-4) | 8 | 10.0% |
+| ⚫ Failed (1-2) | 6 | 7.5% |
 
 ---
 
