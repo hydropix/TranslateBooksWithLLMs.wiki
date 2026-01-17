@@ -10,10 +10,10 @@
 | Metric | Value |
 |--------|-------|
 | **Average Score** | 🟠 6.8/10 |
-| **Accuracy** | 7.4/10 |
+| **Accuracy** | 7.3/10 |
 | **Fluency** | 6.7/10 |
 | **Style** | 6.5/10 |
-| **Total Tests** | 100 |
+| **Total Tests** | 115 |
 | **Best Model** | [ministral-3:14b](Model-ministral-3-14b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -28,6 +28,7 @@
 | [ministral-3](Model-ministral-3) | 🟡 7.8 | 8.0 | 7.6 | 7.2 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 7.8 | 8.4 | 7.6 | 7.6 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 7.8 | 8.0 | 7.6 | 7.6 |
+| [translategemma:27b-it-q8_0](Model-translategemma-27b-it-q8_0) | 🟡 7.8 | 7.8 | 7.6 | 7.2 |
 | [translategemma:27b](Model-translategemma-27b) | 🟡 7.6 | 7.6 | 7.6 | 7.0 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.4 | 8.0 | 7.2 | 7.2 |
 | [qwen3:30b](Model-qwen3-30b) | 🟡 7.4 | 7.8 | 7.0 | 7.4 |
@@ -37,8 +38,10 @@
 | [mistral-small:24b](Model-mistral-small-24b) | 🟠 6.8 | 7.6 | 6.8 | 6.8 |
 | [translategemma:12b](Model-translategemma-12b) | 🟠 6.8 | 7.4 | 6.6 | 6.4 |
 | [qwen3:14b](Model-qwen3-14b) | 🟠 6.4 | 7.2 | 6.2 | 6.2 |
+| [translategemma:12b-it-q4_K_M](Model-translategemma-12b-it-q4_k_m) | 🟠 6.4 | 7.2 | 6.4 | 6.0 |
 | [qwen3:4b](Model-qwen3-4b) | 🟠 6.2 | 6.8 | 5.8 | 5.8 |
 | [qwen3:8b](Model-qwen3-8b) | 🟠 6.2 | 7.0 | 6.0 | 6.0 |
+| [translategemma:4b-it-q4_K_M](Model-translategemma-4b-it-q4_k_m) | 🟠 6.2 | 6.8 | 6.2 | 5.6 |
 | [translategemma:4b](Model-translategemma-4b) | 🟠 5.8 | 6.6 | 6.0 | 5.4 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🟠 5.6 | 6.6 | 5.6 | 5.6 |
 | [gemma3:4b](Model-gemma3-4b) | 🟠 5.4 | 6.2 | 5.4 | 4.8 |
@@ -112,11 +115,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 1 | 1.0% |
-| 🟡 Good (7-8) | 65 | 65.0% |
-| 🟠 Acceptable (5-6) | 28 | 28.0% |
-| 🔴 Poor (3-4) | 5 | 5.0% |
-| ⚫ Failed (1-2) | 1 | 1.0% |
+| 🟢 Excellent (9-10) | 1 | 0.9% |
+| 🟡 Good (7-8) | 75 | 65.2% |
+| 🟠 Acceptable (5-6) | 33 | 28.7% |
+| 🔴 Poor (3-4) | 5 | 4.3% |
+| ⚫ Failed (1-2) | 1 | 0.9% |
 
 ---
 

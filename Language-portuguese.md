@@ -10,10 +10,10 @@
 | Metric | Value |
 |--------|-------|
 | **Average Score** | 🟡 7.2/10 |
-| **Accuracy** | 7.8/10 |
-| **Fluency** | 7.1/10 |
+| **Accuracy** | 7.7/10 |
+| **Fluency** | 7.2/10 |
 | **Style** | 6.8/10 |
-| **Total Tests** | 100 |
+| **Total Tests** | 115 |
 | **Best Model** | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -27,10 +27,12 @@
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟡 7.8 | 8.6 | 7.8 | 7.6 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.8 | 7.8 | 7.8 | 7.4 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 7.8 | 8.4 | 7.8 | 7.6 |
+| [translategemma:12b-it-q4_K_M](Model-translategemma-12b-it-q4_k_m) | 🟡 7.8 | 8.0 | 8.0 | 6.8 |
 | [gemma3:12b](Model-gemma3-12b) | 🟡 7.6 | 8.2 | 7.6 | 7.2 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.6 | 8.2 | 7.6 | 7.2 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟡 7.6 | 8.0 | 7.6 | 7.2 |
 | [translategemma:27b](Model-translategemma-27b) | 🟡 7.6 | 7.6 | 7.6 | 6.6 |
+| [translategemma:27b-it-q8_0](Model-translategemma-27b-it-q8_0) | 🟡 7.6 | 8.0 | 7.6 | 7.0 |
 | [qwen3:14b](Model-qwen3-14b) | 🟡 7.4 | 8.2 | 7.4 | 7.2 |
 | [qwen3:30b](Model-qwen3-30b) | 🟡 7.4 | 8.4 | 7.4 | 7.4 |
 | [mistral-small:24b](Model-mistral-small-24b) | 🟡 7.4 | 8.2 | 7.2 | 7.4 |
@@ -40,6 +42,7 @@
 | [qwen3:4b](Model-qwen3-4b) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
 | [gemma3:4b](Model-gemma3-4b) | 🟠 6.6 | 7.4 | 6.6 | 6.4 |
 | [translategemma:4b](Model-translategemma-4b) | 🟠 6.6 | 6.8 | 6.8 | 5.8 |
+| [translategemma:4b-it-q4_K_M](Model-translategemma-4b-it-q4_k_m) | 🟠 6.6 | 7.0 | 7.0 | 5.6 |
 | [ministral-3](Model-ministral-3) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🟠 6.4 | 6.8 | 6.4 | 6.0 |
 | [llama3.2](Model-llama3-2) | 🔴 4.8 | 5.8 | 4.8 | 4.6 |
@@ -90,10 +93,10 @@
 
 </details>
 
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
+### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
+**Model:** translategemma:12b-it-q4_K_M
+**Score:** 🟢 9.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -102,10 +105,10 @@
 > 
 
 **Translation (Portuguese):**
-> "Esteve no Afeganistão, percebo." "Como é que soube?" perguntei, espantado. "Não importa", disse ele, rindo baixinho. "A questão agora é sobre a hemoglobina. Sem dúvida percebe a importância desta minha descoberta?" "É interessante, quimicamente, sem dúvida", respondi, "mas na prática—" "Ora, é a descoberta médico-legal mais prática dos últimos anos. Não vê que nos dá um teste infalível para manchas de sangue?"
+> É uma verdade universalmente reconhecida que um homem solteiro, possuidor de uma boa fortuna, deve estar em busca de uma esposa. Por mais desconhecidos que sejam os sentimentos ou opiniões de tal homem ao entrar em um novo bairro, essa verdade está tão arraigada na mente das famílias vizinhas que ele é considerado a propriedade legítima de uma ou outra de suas filhas.
 
 **Evaluator Feedback:**
-> The translation accurately preserves the meaning and dialogue flow of the original, with excellent handling of Holmes's deductive manner and Watson's astonishment. Minor fluency issues include "Como é que soube?" which is slightly more colloquial than the original's directness, and "Ora" feels marginally less natural than the original's emphatic "Why, man."
+> The translation faithfully preserves Austen's meaning and ironic tone with excellent fluency in Portuguese. Minor stylistic consideration: 'bairro' (neighborhood/district) is slightly less formal than Austen's original context, and the ironic distance could be marginally sharper, but overall this is a highly competent translation that captures the opening's wit and social commentary.
 
 </details>
 
@@ -116,10 +119,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 2 | 2.0% |
-| 🟡 Good (7-8) | 78 | 78.0% |
-| 🟠 Acceptable (5-6) | 17 | 17.0% |
-| 🔴 Poor (3-4) | 3 | 3.0% |
+| 🟢 Excellent (9-10) | 3 | 2.6% |
+| 🟡 Good (7-8) | 90 | 78.3% |
+| 🟠 Acceptable (5-6) | 19 | 16.5% |
+| 🔴 Poor (3-4) | 3 | 2.6% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---
