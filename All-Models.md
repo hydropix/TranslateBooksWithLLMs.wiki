@@ -16,6 +16,7 @@
 | [gemma3:12b](Model-gemma3-12b)                                       | 🟠 6.7    | 7.3      | 6.6     | 6.4   | 95        |
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct)                       | 🟠 6.6    | 7.2      | 6.6     | 6.2   | 95        |
 | [mistral-small:24b](Model-mistral-small-24b)                         | 🟠 6.4    | 7.2      | 6.4     | 6.2   | 95        |
+| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest)                   | 🟠 6.4    | 7.0      | 6.6     | 5.8   | 95        |
 | [ministral-3](Model-ministral-3)                                     | 🟠 6.3    | 7.0      | 6.2     | 5.9   | 95        |
 | [translategemma:4b](Model-translategemma-4b)                         | 🟠 6.1    | 6.5      | 6.3     | 5.3   | 95        |
 | [qwen3:14b](Model-qwen3-14b)                                         | 🟠 6.0    | 6.7      | 6.0     | 5.7   | 95        |

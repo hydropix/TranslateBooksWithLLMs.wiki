@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.8/10 |
+| **Average Score** | 🟠 6.9/10 |
 | **Accuracy** | 7.2/10 |
-| **Fluency** | 6.7/10 |
-| **Style** | 6.4/10 |
-| **Total Tests** | 115 |
-| **Best Model** | [qwen3:30b](Model-qwen3-30b) |
+| **Fluency** | 6.9/10 |
+| **Style** | 6.5/10 |
+| **Total Tests** | 120 |
+| **Best Model** | [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🟡 8.8 | 9.0 | 9.4 | 8.6 |
 | [qwen3:30b](Model-qwen3-30b) | 🟡 8.0 | 8.0 | 7.8 | 7.6 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.8 | 8.0 | 7.4 | 7.6 |
 | [qwen3:4b](Model-qwen3-4b) | 🟡 7.8 | 8.0 | 7.4 | 7.8 |
@@ -51,6 +52,25 @@
 
 ## Translation Examples
 
+### Moby-Dick (Herman Melville, 1851)
+
+**Model:** glm-4.7-flash:latest
+**Score:** 🟢 9.5/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Chinese (Traditional)):**
+> 叫我以實瑪利。幾年前——隨便多久都好——囊中羞澀，或是一文不名，岸上又無特別值得一顧之事，我便想著出航遊歷一番，看看這水天一色的世界。這是我排解鬱氣、通暢氣血的一種法子。每當我發覺自己的神色變得鬱鬱寡歡；每當我靈魂裡陰雨連綿、愁雲慘淡，我便認為時機已到，越早揚帆出海越好。
+
+**Evaluator Feedback:**
+> The translation captures the iconic opening with exceptional grace, using sophisticated Chinese idioms like '囊中羞澀' and '愁雲慘淡' that perfectly mirror Melville's melancholic yet adventurous tone. The rendering of 'driving off the spleen and regulating the circulation' into traditional medical terminology is particularly inspired.
+
+</details>
+
 ### Walden (Henry David Thoreau, 1854)
 
 **Model:** qwen3:30b
@@ -70,29 +90,10 @@
 
 </details>
 
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
-
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Chinese (Traditional)):**
-> 書房裡瀰漫著濃郁的玫瑰香氣。當輕微的夏風在園中的樹木間吹拂時，透過敞開的門，便飄來了濃郁的丁香花香，或是更加清新的粉色薔薇的幽香。從鋪滿波斯馬鞍毯的長椅一角，他躺臥著，一如往常地抽著無數支香菸，亨利·沃頓勳爵恰好能望見一棵皂莢樹金黃而甜蜜的花朵閃爍著光澤。
-
-**Evaluator Feedback:**
-> The translation captures the sensory richness and aesthetic sensibility of Wilde's prose effectively, with accurate rendering of botanical details and atmospheric descriptions. Minor fluency issues arise from the long final sentence structure, which becomes somewhat unwieldy in Chinese despite maintaining the original's meaning and poetic quality.
-
-</details>
-
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
+**Model:** glm-4.7-flash:latest
+**Score:** 🟢 9.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -101,10 +102,14 @@
 > 
 
 **Translation (Chinese (Traditional)):**
-> 「你曾在阿富汗待過，我看得出來。」「你到底怎麼知道的？」我驚訝地問道。「不必說了，」他一邊自笑自語，一邊說。「現在的問題是關於血紅素的。你一定也明白我這項發現的重要性吧？」「從化學的角度來看，的確很有趣，」我回答道，「但實際上—」 「我的天，這可是近年來最實用的法醫發現。難道你沒看出，它能給我們提供一種絕對可靠的血跡檢驗方法了嗎？」
+> 「你在阿富汗待過，我看出來了。」
+「究竟是怎樣看出來的？」我驚訝地問道。
+「無妨，」他自顧自地輕笑著說。「現在的問題是關於血紅蛋白。無疑地，你看出我這項發現的重要性了吧？」
+「這一點確實有趣，從化學角度來說，」我回答道，「但實際上——」
+「哎呀，朋友，這是這幾年來最實用的法醫學發現。你沒看見嗎？這給了我們一項檢測血跡的不二法門？」
 
 **Evaluator Feedback:**
-> The translation accurately captures the meaning and dialogue flow of the original text, with proper preservation of Holmes's deductive confidence and Watson's astonishment. Minor issues include slight awkwardness in "自笑自語" (self-laughing and self-talking) which could be more concise, and the phrasing "我的天" feels slightly informal compared to the original's measured tone, but overall maintains excellent fidelity to both content and Victorian-era character voice.
+> The translation is highly accurate and captures the Victorian detective tone well. The choice of '法醫學' for 'medico-legal' is precise, though '不二法門' for 'infallible test' is slightly more idiomatic/poetic than the technical original.
 
 </details>
 
@@ -115,11 +120,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 1 | 0.9% |
-| 🟡 Good (7-8) | 83 | 72.2% |
-| 🟠 Acceptable (5-6) | 20 | 17.4% |
-| 🔴 Poor (3-4) | 7 | 6.1% |
-| ⚫ Failed (1-2) | 4 | 3.5% |
+| 🟢 Excellent (9-10) | 4 | 3.3% |
+| 🟡 Good (7-8) | 85 | 70.8% |
+| 🟠 Acceptable (5-6) | 20 | 16.7% |
+| 🔴 Poor (3-4) | 7 | 5.8% |
+| ⚫ Failed (1-2) | 4 | 3.3% |
 
 ---
 

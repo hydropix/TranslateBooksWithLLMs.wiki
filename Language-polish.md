@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.4/10 |
-| **Accuracy** | 6.9/10 |
+| **Average Score** | 🟠 6.3/10 |
+| **Accuracy** | 6.8/10 |
 | **Fluency** | 6.4/10 |
-| **Style** | 6.0/10 |
-| **Total Tests** | 115 |
+| **Style** | 5.9/10 |
+| **Total Tests** | 120 |
 | **Best Model** | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -44,6 +44,7 @@
 | [gemma3:4b](Model-gemma3-4b) | 🟠 5.6 | 6.2 | 5.8 | 5.0 |
 | [qwen3:8b](Model-qwen3-8b) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
 | [translategemma:4b-it-q4_K_M](Model-translategemma-4b-it-q4_k_m) | 🟠 5.4 | 5.8 | 6.0 | 4.8 |
+| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🟠 5.4 | 6.4 | 5.2 | 4.6 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🔴 4.8 | 5.6 | 4.8 | 4.2 |
 | [llama3.2](Model-llama3-2) | ⚫ 2.0 | 2.6 | 2.0 | 1.6 |
 
@@ -124,10 +125,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 2 | 1.7% |
-| 🟡 Good (7-8) | 59 | 51.3% |
-| 🟠 Acceptable (5-6) | 41 | 35.7% |
-| 🔴 Poor (3-4) | 9 | 7.8% |
-| ⚫ Failed (1-2) | 4 | 3.5% |
+| 🟡 Good (7-8) | 60 | 50.0% |
+| 🟠 Acceptable (5-6) | 45 | 37.5% |
+| 🔴 Poor (3-4) | 9 | 7.5% |
+| ⚫ Failed (1-2) | 4 | 3.3% |
 
 ---
 

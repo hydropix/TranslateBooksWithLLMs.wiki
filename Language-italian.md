@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 7.0/10 |
+| **Average Score** | 🟡 7.0/10 |
 | **Accuracy** | 7.4/10 |
 | **Fluency** | 7.1/10 |
 | **Style** | 6.5/10 |
-| **Total Tests** | 115 |
+| **Total Tests** | 120 |
 | **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -25,6 +25,7 @@
 |-------|---------|----------|---------|-------|
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 8.0 | 8.4 | 7.8 | 7.8 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 8.0 | 8.0 | 7.6 | 7.8 |
+| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🟡 8.0 | 8.0 | 8.4 | 7.6 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.8 | 8.0 | 7.8 | 7.2 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.8 | 8.2 | 7.8 | 7.6 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.6 | 7.8 | 7.6 | 7.0 |
@@ -89,10 +90,10 @@
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
+### Moby-Dick (Herman Melville, 1851)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
+**Model:** glm-4.7-flash:latest
+**Score:** 🟢 9.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -101,10 +102,10 @@
 > 
 
 **Translation (Italian):**
-> È una verità universalmente riconosciuta che uno scapolo in possesso di una discreta fortuna debba necessariamente desiderare una moglie. Per quanto sconosciuti possano essere i sentimenti e le intenzioni di un tale uomo al suo ingresso in un nuovo quartiere, questa verità è talmente radicata nella mente delle famiglie circostanti, che egli viene considerato la legittima proprietà di una delle loro figlie.
+> Chiamami Ismaele. Alcuni anni fa — non importa quanto precisamente — avendo nel mio borsellino poco o niente, e non avendo nulla di particolare che mi interessi sulla terraferma, pensai di mettermi in viaggio per un po' e di vedere la parte acquosa del mondo. È un modo che ho di disperdere il cattivo umore e di regolare la circolazione. Ogni volta che mi sento diventare cupo e torvo; ogni volta che è un novembre umido e grigio nella mia anima, considero che sia giunto il momento di mettermi al l
 
 **Evaluator Feedback:**
-> The translation accurately conveys the meaning and maintains the ironic tone of Austen's opening, though 'discreta fortuna' (modest fortune) slightly softens the original's emphasis on 'good fortune,' and 'una delle loro figlie' (one of their daughters) loses the subtle implication that any daughter would do, present in the original's 'some one or other.'
+> The translation is highly accurate and captures the narrative voice well, though it slightly modernizes Melville's archaic syntax. 'Spleen' is translated as 'cattivo umore', which is semantically correct but loses the specific 19th-century medical-literary connotation of the original.
 
 </details>
 
@@ -115,10 +116,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 2 | 1.7% |
-| 🟡 Good (7-8) | 81 | 70.4% |
-| 🟠 Acceptable (5-6) | 29 | 25.2% |
-| 🔴 Poor (3-4) | 3 | 2.6% |
+| 🟢 Excellent (9-10) | 3 | 2.5% |
+| 🟡 Good (7-8) | 85 | 70.8% |
+| 🟠 Acceptable (5-6) | 29 | 24.2% |
+| 🔴 Poor (3-4) | 3 | 2.5% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

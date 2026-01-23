@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.3/10 |
+| **Average Score** | 🟡 7.4/10 |
 | **Accuracy** | 7.8/10 |
-| **Fluency** | 7.3/10 |
-| **Style** | 6.9/10 |
-| **Total Tests** | 115 |
-| **Best Model** | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) |
+| **Fluency** | 7.4/10 |
+| **Style** | 7.0/10 |
+| **Total Tests** | 120 |
+| **Best Model** | [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🟡 8.8 | 9.0 | 9.0 | 8.4 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 8.4 | 8.6 | 8.2 | 7.8 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 8.2 | 8.6 | 8.2 | 8.2 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 8.0 | 8.6 | 8.0 | 7.6 |
@@ -50,6 +51,25 @@
 ---
 
 ## Translation Examples
+
+### Pride and Prejudice (Jane Austen, 1813)
+
+**Model:** glm-4.7-flash:latest
+**Score:** 🟢 10.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Spanish):**
+> Es un axioma universalmente reconocido: que un soltero en posesión de una buena fortuna debe necesitar una esposa. Poco importa que los sentimientos o miras de tal hombre sean poco conocidos en su primera llegada a la vecindad; esta verdad está tan fijada en la mente de las familias de alrededor, que se le considera como propiedad legítima de alguna de sus hijas.
+
+**Evaluator Feedback:**
+> An excellent translation that captures the iconic irony of the opening; the choice of 'axioma' for 'truth' effectively elevates the satirical tone. The syntax is elegant and perfectly mirrors the formal 19th-century prose of the original.
+
+</details>
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
@@ -89,25 +109,6 @@
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
-
-**Model:** mistralai/mistral-medium-3.1
-**Score:** 🟢 9.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Spanish):**
-> Es una verdad universalmente reconocida que un hombre soltero, poseedor de una gran fortuna, debe estar en busca de esposa. Por más que se desconozcan los sentimientos u opiniones de tal hombre al llegar por primera vez a un vecindario, esta verdad está tan arraigada en las mentes de las familias circundantes, que lo consideran propiedad legítima de alguna de sus hijas.
-
-**Evaluator Feedback:**
-> The translation faithfully preserves Austen's meaning and ironic tone, with excellent word choices like 'universalmente reconocida' and 'propiedad legítima' that capture the original's satirical voice. Minor stylistic variations exist ('vecindario' vs. neighborhood context), but the prose flows naturally in Spanish with authentic period-appropriate language.
-
-</details>
-
 
 ---
 
@@ -115,10 +116,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 8 | 7.0% |
-| 🟡 Good (7-8) | 87 | 75.7% |
-| 🟠 Acceptable (5-6) | 17 | 14.8% |
-| 🔴 Poor (3-4) | 3 | 2.6% |
+| 🟢 Excellent (9-10) | 11 | 9.2% |
+| 🟡 Good (7-8) | 89 | 74.2% |
+| 🟠 Acceptable (5-6) | 17 | 14.2% |
+| 🔴 Poor (3-4) | 3 | 2.5% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

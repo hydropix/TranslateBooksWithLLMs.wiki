@@ -10,10 +10,10 @@
 | Metric | Value |
 |--------|-------|
 | **Average Score** | 🟠 6.4/10 |
-| **Accuracy** | 7.2/10 |
+| **Accuracy** | 7.1/10 |
 | **Fluency** | 6.4/10 |
-| **Style** | 6.1/10 |
-| **Total Tests** | 115 |
+| **Style** | 6.0/10 |
+| **Total Tests** | 120 |
 | **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -44,6 +44,7 @@
 | [qwen3:4b](Model-qwen3-4b) | 🟠 6.0 | 7.0 | 6.0 | 5.6 |
 | [qwen3:14b](Model-qwen3-14b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
 | [ministral-3](Model-ministral-3) | 🟠 5.8 | 6.8 | 5.8 | 5.4 |
+| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🟠 5.6 | 6.2 | 6.0 | 5.0 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🟠 5.4 | 6.2 | 5.4 | 5.0 |
 | [llama3.2](Model-llama3-2) | 🔴 4.8 | 5.8 | 4.8 | 4.2 |
 
@@ -116,10 +117,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 57 | 49.6% |
-| 🟠 Acceptable (5-6) | 56 | 48.7% |
+| 🟡 Good (7-8) | 59 | 49.2% |
+| 🟠 Acceptable (5-6) | 58 | 48.3% |
 | 🔴 Poor (3-4) | 2 | 1.7% |
-| ⚫ Failed (1-2) | 0 | 0.0% |
+| ⚫ Failed (1-2) | 1 | 0.8% |
 
 ---
 

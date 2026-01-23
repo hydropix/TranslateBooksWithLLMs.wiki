@@ -11,9 +11,9 @@
 |--------|-------|
 | **Average Score** | 🟠 5.8/10 |
 | **Accuracy** | 6.7/10 |
-| **Fluency** | 5.8/10 |
-| **Style** | 5.5/10 |
-| **Total Tests** | 115 |
+| **Fluency** | 5.7/10 |
+| **Style** | 5.4/10 |
+| **Total Tests** | 120 |
 | **Best Model** | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -44,6 +44,7 @@
 | [qwen3:14b](Model-qwen3-14b) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
 | [ministral-3](Model-ministral-3) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
 | [qwen3:8b](Model-qwen3-8b) | 🔴 4.0 | 5.0 | 4.0 | 3.4 |
+| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🔴 4.0 | 5.2 | 4.0 | 3.2 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🔴 3.8 | 4.8 | 3.8 | 3.4 |
 | [llama3.2](Model-llama3-2) | ⚫ 2.6 | 3.4 | 2.6 | 2.6 |
 
@@ -116,10 +117,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 41 | 35.7% |
-| 🟠 Acceptable (5-6) | 60 | 52.2% |
-| 🔴 Poor (3-4) | 10 | 8.7% |
-| ⚫ Failed (1-2) | 4 | 3.5% |
+| 🟡 Good (7-8) | 41 | 34.2% |
+| 🟠 Acceptable (5-6) | 62 | 51.7% |
+| 🔴 Poor (3-4) | 12 | 10.0% |
+| ⚫ Failed (1-2) | 5 | 4.2% |
 
 ---
 

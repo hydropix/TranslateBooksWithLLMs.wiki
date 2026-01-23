@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.9/10 |
+| **Average Score** | 🟠 6.0/10 |
 | **Accuracy** | 6.6/10 |
 | **Fluency** | 6.0/10 |
 | **Style** | 5.5/10 |
-| **Total Tests** | 115 |
-| **Best Model** | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) |
+| **Total Tests** | 120 |
+| **Best Model** | [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🟡 7.8 | 8.2 | 8.0 | 7.2 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 7.6 | 8.0 | 7.4 | 7.4 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.4 | 7.6 | 7.4 | 6.8 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.4 | 7.8 | 7.0 | 7.4 |
@@ -50,6 +51,26 @@
 ---
 
 ## Translation Examples
+
+### Pride and Prejudice (Jane Austen, 1813)
+
+**Model:** glm-4.7-flash:latest
+**Score:** 🟢 9.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Japanese):**
+> 世界ではよく知られた事実として、財産のある独身男性は、必ず妻を必要としているものだ。
+しかし、その男性が初めて近所に住み始めたとき、彼がどのような感情や見解を持っているかなど、それほどよく知られていなくとも、周囲の家族の間ではこの真理は確信めいたものとして根強く植え付けられており、彼はある娘、あるいは別の娘の当然の所有物であると見なされているのである。
+
+**Evaluator Feedback:**
+> The translation is highly accurate and captures the ironic tone of the original opening perfectly. While the phrasing is natural, it leans slightly toward a modern prose style rather than the classic literary elegance often associated with Austen's Japanese translations.
+
+</details>
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
@@ -97,25 +118,6 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** gemma3:27b
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Japanese):**
-> 私は、意識的に生きるために森へ行った。人生の根本的な事実のみに正面から向き合い、森が何を教えてくれるか学び、そして、死ぬときに、自分が本当に生きたことがないということに気づかないようにしようと思ったのだ。生きる価値もないような生き方はしたくなかった。命はそれほど大切だからだ。また、必要に迫られなければ、諦めたり観念したりするのも望まなかった。私は、人生の奥深くに分け入り、その髄まで味わい尽くしたかったのである。
-
-**Evaluator Feedback:**
-> The translation captures Thoreau's philosophical intent and most key meanings accurately, with strong rendering of the central metaphors like 'suck out all the marrow of life' (髄まで味わい尽くす). Minor deviations include slightly softened intensity in some passages and occasional shifts in emphasis, though the contemplative tone and existential weight are well-preserved overall.
-
-</details>
-
 
 ---
 
@@ -123,11 +125,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 42 | 36.5% |
-| 🟠 Acceptable (5-6) | 59 | 51.3% |
-| 🔴 Poor (3-4) | 8 | 7.0% |
-| ⚫ Failed (1-2) | 6 | 5.2% |
+| 🟢 Excellent (9-10) | 1 | 0.8% |
+| 🟡 Good (7-8) | 46 | 38.3% |
+| 🟠 Acceptable (5-6) | 59 | 49.2% |
+| 🔴 Poor (3-4) | 8 | 6.7% |
+| ⚫ Failed (1-2) | 6 | 5.0% |
 
 ---
 
