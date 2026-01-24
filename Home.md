@@ -5,7 +5,6 @@
 This wiki contains translation quality benchmarks for various LLM models across 19 languages.
 
 **Important:** These benchmarks evaluate translation quality on challenging literary texts featuring complex vocabulary, stylistic devices, and nuanced expressions. Performance on simpler content (technical documentation, news articles, or straightforward informative texts) is typically 15-25% higher.
-s.
 
 ## Score Legend
 
