@@ -9,10 +9,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.3/10 |
-| **Accuracy** | 6.8/10 |
-| **Fluency** | 6.4/10 |
-| **Style** | 5.9/10 |
+| **Average Score** | 🟠 6.4/10 |
+| **Accuracy** | 6.9/10 |
+| **Fluency** | 6.5/10 |
+| **Style** | 6.0/10 |
 | **Total Tests** | 120 |
 | **Best Model** | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
@@ -29,8 +29,8 @@
 | [ministral-3:14b](Model-ministral-3-14b) | 🟡 7.6 | 8.0 | 7.4 | 7.2 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.4 | 7.6 | 7.4 | 7.0 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.2 | 7.6 | 7.4 | 7.0 |
-| [translategemma:27b](Model-translategemma-27b) | 🟡 7.2 | 7.4 | 7.4 | 6.6 |
 | [translategemma:27b-it-q8_0](Model-translategemma-27b-it-q8_0) | 🟡 7.2 | 7.4 | 7.2 | 6.8 |
+| [translategemma:27b](Model-translategemma-27b) | 🟠 6.8 | 7.3 | 7.4 | 6.2 |
 | [qwen3:30b](Model-qwen3-30b) | 🟠 6.6 | 7.4 | 6.4 | 6.4 |
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.6 | 7.0 | 6.8 | 6.4 |
 | [translategemma:12b-it-q4_K_M](Model-translategemma-12b-it-q4_k_m) | 🟠 6.6 | 7.0 | 7.0 | 5.8 |
@@ -44,7 +44,6 @@
 | [gemma3:4b](Model-gemma3-4b) | 🟠 5.6 | 6.2 | 5.8 | 5.0 |
 | [qwen3:8b](Model-qwen3-8b) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
 | [translategemma:4b-it-q4_K_M](Model-translategemma-4b-it-q4_k_m) | 🟠 5.4 | 5.8 | 6.0 | 4.8 |
-| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🟠 5.4 | 6.4 | 5.2 | 4.6 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🔴 4.8 | 5.6 | 4.8 | 4.2 |
 | [llama3.2](Model-llama3-2) | ⚫ 2.0 | 2.6 | 2.0 | 1.6 |
 
@@ -100,8 +99,8 @@
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
+**Model:** translategemma:27b
+**Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
@@ -110,10 +109,10 @@
 > 
 
 **Translation (Polish):**
-> – Widzę, że byłeś w Afganistanie – zauważył. – Skąd, do diabła, o tym wiesz? – zapytałem z osłupieniem. – Nie przejmuj się – odparł, rechotając pod nosem. – Teraz istotne jest pytanie o hemoglobinę. Nie wątpię, że dostrzegasz znaczenie tego mojego odkrycia? – Ciekawe, niewątpliwie pod względem chemicznym – odpowiedziałem – ale w praktyce… – Cóż, to najważniejsze odkrycie medyczno-sądowe od lat. Czyż nie widzisz, że daje nam ono niezawodny test na plamy krwi?
+> – Widzę, że byłeś w Afganistanie – powiedział. – Skąd to wiesz? – zapytałem z niedowierzaniem. – Nie ważne – odparł, cicho się śmiejąc. – Teraz ważniejsze jest to, co odkryłem na temat hemoglobiny. Czy dostrzegasz, jak ważne jest to odkrycie? – Interesujące, niewątpliwie, z chemicznego punktu widzenia – odpowiedziałem – ale w praktyce… – No właśnie, to jest niezwykle praktyczne odkrycie w dziedzinie medycyny sądowej. Czy nie widzisz, że daje nam ono niezawodny sposób na identyfikację plam krwi?
 
 **Evaluator Feedback:**
-> The translation accurately preserves the meaning and dialogue flow of the original, with natural Polish phrasing and appropriate character voice. Minor points: 'rechotając pod nosem' is slightly less precise than 'chuckling to himself,' and the exclamatory 'Cóż' slightly softens Holmes's assertiveness, but these are negligible deviations.
+> The translation is highly accurate and fluent, though it slightly modernizes the tone; 'Nie ważne' should be written as 'Nieważne', and the use of 'ty' (you) instead of the formal 'pan' is a stylistic choice that deviates from traditional Polish translations of Holmes.
 
 </details>
 
@@ -125,10 +124,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 2 | 1.7% |
-| 🟡 Good (7-8) | 60 | 50.0% |
-| 🟠 Acceptable (5-6) | 45 | 37.5% |
+| 🟡 Good (7-8) | 63 | 52.5% |
+| 🟠 Acceptable (5-6) | 41 | 34.2% |
 | 🔴 Poor (3-4) | 9 | 7.5% |
-| ⚫ Failed (1-2) | 4 | 3.3% |
+| ⚫ Failed (1-2) | 5 | 4.2% |
 
 ---
 

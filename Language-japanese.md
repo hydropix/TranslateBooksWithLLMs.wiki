@@ -10,11 +10,11 @@
 | Metric | Value |
 |--------|-------|
 | **Average Score** | 🟠 6.0/10 |
-| **Accuracy** | 6.6/10 |
-| **Fluency** | 6.0/10 |
+| **Accuracy** | 6.7/10 |
+| **Fluency** | 6.1/10 |
 | **Style** | 5.5/10 |
 | **Total Tests** | 120 |
-| **Best Model** | [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) |
+| **Best Model** | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,14 +23,13 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🟡 7.8 | 8.2 | 8.0 | 7.2 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 7.6 | 8.0 | 7.4 | 7.4 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.4 | 7.6 | 7.4 | 6.8 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.4 | 7.8 | 7.0 | 7.4 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 7.4 | 8.0 | 7.0 | 7.4 |
+| [translategemma:27b](Model-translategemma-27b) | 🟡 7.3 | 8.2 | 7.5 | 6.7 |
 | [translategemma:27b-it-q8_0](Model-translategemma-27b-it-q8_0) | 🟠 6.8 | 7.4 | 6.8 | 6.4 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟠 6.6 | 7.2 | 6.6 | 6.0 |
-| [translategemma:27b](Model-translategemma-27b) | 🟠 6.6 | 7.4 | 6.6 | 6.2 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.4 | 6.6 | 6.4 | 5.6 |
 | [mistral-small:24b](Model-mistral-small-24b) | 🟠 6.4 | 7.0 | 6.4 | 5.6 |
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.2 | 6.8 | 6.2 | 5.6 |
@@ -52,9 +51,9 @@
 
 ## Translation Examples
 
-### Pride and Prejudice (Jane Austen, 1813)
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
-**Model:** glm-4.7-flash:latest
+**Model:** translategemma:27b
 **Score:** 🟢 9.0/10
 
 <details>
@@ -64,11 +63,10 @@
 > 
 
 **Translation (Japanese):**
-> 世界ではよく知られた事実として、財産のある独身男性は、必ず妻を必要としているものだ。
-しかし、その男性が初めて近所に住み始めたとき、彼がどのような感情や見解を持っているかなど、それほどよく知られていなくとも、周囲の家族の間ではこの真理は確信めいたものとして根強く植え付けられており、彼はある娘、あるいは別の娘の当然の所有物であると見なされているのである。
+> アトリエはバラの濃厚な香りで満たされ、庭の木々の間を夏のそよ風が吹き抜けると、開かれたドアからライラックの濃厚な香り、あるいはピンク色の花を咲かせる茨の繊細な香りが漂ってきた。ペルシャの鞍袋で作られたソファの隅で、いつものように数えきれないほどのタバコをくゆらせながら横たわっていたロード・ヘンリー・ウォットンは、蜂蜜のように甘く、蜂蜜色をしたニセアカシアの花の輝きを、かすかに捉えることができた。
 
 **Evaluator Feedback:**
-> The translation is highly accurate and captures the ironic tone of the original opening perfectly. While the phrasing is natural, it leans slightly toward a modern prose style rather than the classic literary elegance often associated with Austen's Japanese translations.
+> The translation captures Wilde's decadent aestheticism and sensory details with high precision, though 'laburnum' is more accurately 'kingusari' (golden chain tree) rather than 'niseakasia' (black locust). The prose maintains a sophisticated, literary rhythm that suits the Victorian source material perfectly.
 
 </details>
 

@@ -10,9 +10,9 @@
 | Metric | Value |
 |--------|-------|
 | **Average Score** | 🟠 6.8/10 |
-| **Accuracy** | 7.2/10 |
-| **Fluency** | 6.8/10 |
-| **Style** | 6.3/10 |
+| **Accuracy** | 7.3/10 |
+| **Fluency** | 6.9/10 |
+| **Style** | 6.4/10 |
 | **Total Tests** | 120 |
 | **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
@@ -26,7 +26,7 @@
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 8.2 | 8.4 | 7.8 | 7.8 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 8.2 | 8.2 | 8.2 | 7.6 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 8.2 | 8.2 | 8.2 | 7.4 |
-| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🟡 7.8 | 8.2 | 8.0 | 7.2 |
+| [translategemma:27b](Model-translategemma-27b) | 🟡 8.2 | 8.5 | 8.3 | 7.4 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.6 | 7.8 | 7.6 | 7.0 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟡 7.6 | 7.8 | 7.8 | 7.2 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.4 | 7.6 | 7.4 | 7.2 |
@@ -34,7 +34,6 @@
 | [translategemma:12b-it-q4_K_M](Model-translategemma-12b-it-q4_k_m) | 🟡 7.4 | 7.8 | 7.4 | 6.8 |
 | [translategemma:27b-it-q8_0](Model-translategemma-27b-it-q8_0) | 🟡 7.4 | 7.6 | 7.6 | 6.6 |
 | [qwen3:30b](Model-qwen3-30b) | 🟡 7.2 | 7.6 | 7.4 | 6.6 |
-| [translategemma:27b](Model-translategemma-27b) | 🟡 7.2 | 7.6 | 7.2 | 6.6 |
 | [mistral-small:24b](Model-mistral-small-24b) | 🟡 7.0 | 7.6 | 6.8 | 7.0 |
 | [gemma3:12b](Model-gemma3-12b) | 🟡 7.0 | 7.8 | 7.0 | 6.8 |
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟡 7.0 | 7.6 | 7.0 | 6.6 |
@@ -51,6 +50,44 @@
 ---
 
 ## Translation Examples
+
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
+
+**Model:** translategemma:27b
+**Score:** 🟢 10.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Russian):**
+> — Похоже, вы побывали в Афганистане, — заметил он. — Откуда вы узнали? — спросил я, поражённый. — Неважно, — ответил он, усмехаясь. — Сейчас вопрос в другом: речь идёт о гемоглобине. Несомненно, вы понимаете, какое значение имеет моё открытие? — С химической точки зрения это, безусловно, интересно, — ответил я, — но на практике… — Да как же! Это самое практичное медико-криминалистическое открытие за последние годы. Разве вы не понимаете, что оно даёт нам безошибочный способ определения наличия п
+
+**Evaluator Feedback:**
+> The translation is exceptionally accurate and captures the formal yet sharp tone of the original characters. The choice of 'медико-криминалистическое' for 'medico-legal' is a precise and professional adaptation for the Russian context.
+
+</details>
+
+### Pride and Prejudice (Jane Austen, 1813)
+
+**Model:** translategemma:27b
+**Score:** 🟢 9.5/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Russian):**
+> Всем известно, что одинокий мужчина, обладающий состоянием, непременно нуждается в жене. И хотя чувства и намерения такого мужчины могут быть совершенно неизвестны окружающим, когда он впервые появляется в каком-либо районе, эта истина настолько прочно укоренилась в сознании местных семей, что он считается законной добычей для одной из их дочерей.
+
+**Evaluator Feedback:**
+> The translation is exceptionally accurate and fluent, capturing the dry irony of the original. The choice of 'законной добычей' for 'rightful property' is a clever stylistic adaptation that preserves Austen's predatory undertones in a natural Russian idiom.
+
+</details>
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
@@ -71,55 +108,6 @@
 
 </details>
 
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
-
-**Model:** mistralai/mistral-medium-3.1
-**Score:** 🟢 9.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Russian):**
-> — Вы, я вижу, побывали в Афганистане.
-— Откуда, ради бога, вы это узнали? — удивился я.
-— Неважно, — отозвался он, тихо посмеиваясь. — А теперь речь о гемоглобине. Несомненно, вы понимаете значение моего открытия?
-— Безусловно, с химической точки зрения это интересно, — ответил я, — но на практике-то…
-— Да как же, друг мой! Это самое практическое судебно-медицинское открытие за последние годы. Разве не очевидно, что оно даёт нам безошибочный метод определения кровяных пятен?
-
-**Evaluator Feedback:**
-> The translation faithfully preserves meaning and reads naturally in Russian, with excellent dialogue flow and character voice. Minor style consideration: 'тихо посмеиваясь' (quietly chuckling) slightly softens the original's self-amusement, and 'друг мой' adds warmth not explicitly in the source, though both choices are defensible for Russian idiom.
-
-</details>
-
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** mistralai/mistral-medium-3.1
-**Score:** 🟢 9.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Russian):**
-> Я ушёл в лес, потому что хотел жить осознанно,
-лицом к лицу только с сущностью жизни,
-и узнать, смогу ли я извлечь из неё уроки,
-а не обнаружить в час смерти, что так и не жил.
-Я не хотел тратить жизнь на то, что жизнью не является —
-жизнь слишком дорога;
-не хотел смиряться, если в этом нет крайней нужды.
-Я хотел жить глубоко, высасывая весь костный мозг бытия.
-
-**Evaluator Feedback:**
-> The translation faithfully preserves Thoreau's meaning and philosophical intent, with excellent rendering of key concepts like 'deliberately' (осознанно) and the vivid metaphor of 'sucking the marrow' (высасывая костный мозг). The poetic line breaks and archaic tone effectively mirror the original's philosophical weight, though minor fluency adjustments in phrasing could enhance the natural Russian cadence.
-
-</details>
-
 
 ---
 
@@ -127,9 +115,9 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 6 | 5.0% |
-| 🟡 Good (7-8) | 77 | 64.2% |
-| 🟠 Acceptable (5-6) | 29 | 24.2% |
+| 🟢 Excellent (9-10) | 9 | 7.5% |
+| 🟡 Good (7-8) | 75 | 62.5% |
+| 🟠 Acceptable (5-6) | 28 | 23.3% |
 | 🔴 Poor (3-4) | 3 | 2.5% |
 | ⚫ Failed (1-2) | 5 | 4.2% |
 

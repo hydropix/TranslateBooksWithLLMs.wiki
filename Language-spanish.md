@@ -14,7 +14,7 @@
 | **Fluency** | 7.4/10 |
 | **Style** | 7.0/10 |
 | **Total Tests** | 120 |
-| **Best Model** | [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) |
+| **Best Model** | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,8 +23,8 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🟡 8.8 | 9.0 | 9.0 | 8.4 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 8.4 | 8.6 | 8.2 | 7.8 |
+| [translategemma:27b](Model-translategemma-27b) | 🟡 8.2 | 8.4 | 8.6 | 7.8 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 8.2 | 8.6 | 8.2 | 8.2 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 8.0 | 8.6 | 8.0 | 7.6 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.8 | 8.2 | 7.8 | 7.4 |
@@ -37,7 +37,6 @@
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟡 7.6 | 7.8 | 7.6 | 7.0 |
 | [translategemma:12b-it-q4_K_M](Model-translategemma-12b-it-q4_k_m) | 🟡 7.6 | 7.6 | 7.6 | 6.6 |
 | [translategemma:27b-it-q8_0](Model-translategemma-27b-it-q8_0) | 🟡 7.6 | 8.2 | 7.4 | 7.4 |
-| [translategemma:27b](Model-translategemma-27b) | 🟡 7.4 | 7.6 | 7.6 | 6.8 |
 | [qwen3:30b](Model-qwen3-30b) | 🟡 7.2 | 7.6 | 7.4 | 6.6 |
 | [qwen3:8b](Model-qwen3-8b) | 🟡 7.0 | 7.8 | 7.0 | 6.8 |
 | [gemma3:4b](Model-gemma3-4b) | 🟡 7.0 | 7.4 | 7.2 | 6.4 |
@@ -54,7 +53,7 @@
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** glm-4.7-flash:latest
+**Model:** translategemma:27b
 **Score:** 🟢 10.0/10
 
 <details>
@@ -64,17 +63,17 @@
 > 
 
 **Translation (Spanish):**
-> Es un axioma universalmente reconocido: que un soltero en posesión de una buena fortuna debe necesitar una esposa. Poco importa que los sentimientos o miras de tal hombre sean poco conocidos en su primera llegada a la vecindad; esta verdad está tan fijada en la mente de las familias de alrededor, que se le considera como propiedad legítima de alguna de sus hijas.
+> Es una verdad universalmente reconocida que un hombre soltero que posea una buena fortuna debe estar necesitado de una esposa. Por poco que se conozcan los sentimientos o las intenciones de un hombre al llegar a un barrio, esta verdad está tan arraigada en las mentes de las familias vecinas que se le considera como la legítima propiedad de alguna de sus hijas.
 
 **Evaluator Feedback:**
-> An excellent translation that captures the iconic irony of the opening; the choice of 'axioma' for 'truth' effectively elevates the satirical tone. The syntax is elegant and perfectly mirrors the formal 19th-century prose of the original.
+> This is a classic, highly accurate translation that perfectly captures Austen's ironic tone and formal syntax. The choice of 'legítima propiedad' and 'arraigada' maintains the precise weight of the original vocabulary.
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟢 9.0/10
+**Model:** translategemma:27b
+**Score:** 🟢 10.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -83,17 +82,21 @@
 > 
 
 **Translation (Spanish):**
-> Es una verdad universalmente reconocida que un hombre soltero, en posesión de una buena fortuna, debe de necesitar una esposa. Por poco que se conozcan sus sentimientos o ideas al entrar por primera vez en un vecindario, esta verdad está tan firmemente arraigada en la mente de las familias circundantes, que se le considera la propiedad legítima de alguna de sus hijas.
+> —Parece que ha estado en Afganistán —dijo.
+—¿Cómo diablos lo supo? —pregunté, asombrado.
+—No importa —respondió, riendo entre dientes—. Ahora, la cuestión es sobre la hemoglobina. ¿No ve usted la importancia de este descubrimiento mío?
+—Es interesante, sin duda, desde el punto de vista químico —respondí—. Pero en la práctica...
+—¡Vamos, hombre, es el descubrimiento médico-legal más práctico de los últimos años! ¿No ve que nos proporciona una prueba infalible para detectar manchas de sangre?
 
 **Evaluator Feedback:**
-> The translation faithfully preserves Austen's meaning and ironic tone, with excellent rendering of the opening's satirical commentary on marriage and social expectations. Minor variations like 'debe de necesitar' (slightly less direct than 'must be in want of') and 'ideas' instead of 'views' are negligible, and the overall prose flows naturally in Spanish while maintaining the formal, period-appropriate register.
+> The translation is exceptional, capturing the Victorian formality and the specific character voices of Holmes and Watson perfectly. The choice of '¿Cómo diablos lo supo?' and 'médico-legal' demonstrates a high level of linguistic and contextual precision.
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
+### Moby-Dick (Herman Melville, 1851)
 
-**Model:** gemma3:12b
-**Score:** 🟢 9.0/10
+**Model:** translategemma:27b
+**Score:** 🟢 9.5/10
 
 <details>
 <summary>View Translation</summary>
@@ -102,10 +105,10 @@
 > 
 
 **Translation (Spanish):**
-> Es una verdad universalmente reconocida que un hombre soltero en posesión de una buena fortuna debe estar necesitado de esposa. Por poco conocidas sean los sentimientos o puntos de vista de un hombre así al establecerse por primera vez en una comunidad, esta verdad está tan arraigada en las mentes de las familias vecinas que se le considera la propiedad legítima de una o otra de sus hijas.
+> Llámame Ismael. Hace algunos años —no importa exactamente cuántos—, con poco o ningún dinero en el bolsillo y sin nada en particular que me interesara en tierra firme, pensé que navegaría un poco y exploraría la parte acuática del mundo. Es una forma que tengo de alejar la melancolía y regular la circulación. Cada vez que me siento sombrío; cada vez que hay un noviembre húmedo y lluvioso en mi alma, considero que es el momento de salir al mar lo antes posible.
 
 **Evaluator Feedback:**
-> The translation faithfully preserves Austen's meaning and ironic tone, with excellent rendering of key phrases like 'universally acknowledged' to 'universalmente reconocida' and 'rightful property' to 'propiedad legítima.' Minor fluency issue: 'Por poco conocidas sean los sentimientos' has a slight grammatical awkwardness (should be 'sean los sentimientos' without 'los'), but the overall effect remains natural and captures the original's satirical voice effectively.
+> The translation is exceptionally accurate and captures the narrative voice perfectly; the choice of 'melancolía' for 'spleen' is a culturally and historically appropriate equivalent.
 
 </details>
 
@@ -116,8 +119,8 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 11 | 9.2% |
-| 🟡 Good (7-8) | 89 | 74.2% |
+| 🟢 Excellent (9-10) | 12 | 10.0% |
+| 🟡 Good (7-8) | 88 | 73.3% |
 | 🟠 Acceptable (5-6) | 17 | 14.2% |
 | 🔴 Poor (3-4) | 3 | 2.5% |
 | ⚫ Failed (1-2) | 0 | 0.0% |

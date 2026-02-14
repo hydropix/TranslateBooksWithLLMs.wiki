@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.2/10 |
-| **Accuracy** | 6.0/10 |
-| **Fluency** | 5.2/10 |
-| **Style** | 4.8/10 |
+| **Average Score** | 🟠 5.3/10 |
+| **Accuracy** | 6.2/10 |
+| **Fluency** | 5.3/10 |
+| **Style** | 5.0/10 |
 | **Total Tests** | 120 |
-| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
+| **Best Model** | [translategemma:27b](Model-translategemma-27b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,10 +23,10 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [translategemma:27b](Model-translategemma-27b) | 🟡 7.3 | 8.1 | 7.6 | 6.8 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.0 | 7.6 | 6.6 | 7.0 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟠 6.6 | 7.6 | 6.6 | 6.6 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
-| [translategemma:27b](Model-translategemma-27b) | 🟠 6.4 | 7.2 | 6.4 | 6.0 |
 | [translategemma:12b-it-q4_K_M](Model-translategemma-12b-it-q4_k_m) | 🟠 6.4 | 7.2 | 6.4 | 6.0 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.2 | 7.2 | 6.2 | 6.0 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.2 | 7.2 | 6.2 | 6.0 |
@@ -42,7 +42,6 @@
 | [translategemma:4b-it-q4_K_M](Model-translategemma-4b-it-q4_k_m) | 🟠 5.0 | 6.0 | 5.0 | 4.4 |
 | [qwen3:14b](Model-qwen3-14b) | 🔴 4.8 | 5.8 | 4.8 | 4.2 |
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🔴 4.6 | 5.6 | 4.6 | 4.2 |
-| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🔴 4.2 | 4.8 | 4.4 | 3.6 |
 | [qwen3:4b](Model-qwen3-4b) | 🔴 4.0 | 4.8 | 4.2 | 3.4 |
 | [qwen3:8b](Model-qwen3-8b) | ⚫ 2.8 | 3.8 | 2.8 | 2.4 |
 | [llama3.1:8b](Model-llama3-1-8b) | ⚫ 1.4 | 2.0 | 1.4 | 1.2 |
@@ -54,8 +53,8 @@
 
 ### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
-**Model:** mistralai/mistral-medium-3.1
-**Score:** 🟡 8.0/10
+**Model:** translategemma:27b
+**Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
@@ -64,36 +63,17 @@
 > 
 
 **Translation (Tamil):**
-> அந்த ஓவியக் கூடம் ரோஜாமலர்களின் செழுமையான வாசனையால் நிரம்பியிருந்தது. இளம் கோடைக்காற்று தோட்ட மரங்களுக்கிடையே அசைந்தபோது, திறந்திருந்த கதவின் வழியாக மல்லிகையின் கனமான மணமோ, இளஞ்சிவப்பு மலர்களின் மெல்லிய நறுமணமோ உள்ளே புகுந்தது. பாரசீகக் குதிரைமேல் பைகளால் ஆன டிவானின் மூலை ஒன்றில் படுத்துக்கொண்டு, வழக்கம்போல் எண்ணிலடங்கா சிகரெட்டுகளை புகைத்துக்கொண்டிருந்த லார்ட் ஹென்றி வாட்டன், லபர்னம் மரத்தின் தேனினும் இனிப்பான, தேனின் நிறமுடைய மலர்களின் மினுமினுப்பை மட்டும் தெரிந்து கொள்ள முடிந்தது.
+> அறை முழுவதும் ரோஜாக்களின் நறுமணம் கமழ்ந்து கொண்டிருந்தது. இலேசான கோடை காற்று, தோட்டத்திலுள்ள மரங்களின் இடையே வீசும்போது, திறந்த கதவு வழியாக லில்லாக் மலர்களின் அடர்த்தியான வாசனை அல்லது இளஞ்சிவப்பு நிற மலர்களின் மென்மையான நறுமணம் வீசியது. பாரசீக தோல் பைகளின் மீது அமைந்திருந்த திவானின் ஓரத்தில், அவர் படுத்து, வழக்கம்போல எண்ணற்ற சிகரெட்டுகளைப் பிடித்துக் கொண்டு இருந்தபோது, லார்ட் ஹென்றி வாட்டன், லேபர்னம் மரத்தின் தேன் போன்ற இனிமையான மற்றும் தேன் நிறத்தில் இருந்த பூக்களைப் பார்க்க முடிந்தது.
 
 **Evaluator Feedback:**
-> The translation faithfully preserves the sensory richness and aesthetic details of Wilde's prose, with accurate rendering of floral imagery and the languorous atmosphere. Minor fluency issues arise from the long, complex final sentence structure, though the poetic sensibility and Victorian aestheticism are well maintained.
-
-</details>
-
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** mistralai/mistral-medium-3.1
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Tamil):**
-> நான் காட்டுக்குச் சென்றேன்—ஏனெனில், திட்டமிட்டு வாழ விரும்பினேன்; வாழ்வின் அடிப்படை உண்மைகளை மட்டுமே எதிர்கொண்டு, அதிலிருந்து நான் கற்றுக்கொள்ள முடியுமா என்று பார்க்க விரும்பினேன்; இறக்கும் போது, நான் வாழவில்லை என்று கண்டுபிடிக்காமல் இருக்கவும். வாழ்வது மிகவும் விலைமதிப்பானது, அதனால்தான் வாழ்வல்லாததை வாழ விரும்பவில்லை; அவசியமில்லாமல், துறவறத்தைப் பழகவும் விரும்பவில்லை. ஆழமாக வாழ்ந்து, வாழ்வின் எலும்புச் சத்தையெல்லாம் உறிஞ்சிக் குடிக்க விரும்பினேன்.
-
-**Evaluator Feedback:**
-> The translation captures the philosophical essence and meaning of Thoreau's passage well, with faithful rendering of key concepts like deliberate living and extracting life's marrow. Minor fluency issues arise from complex sentence structures and the phrase 'எலும்புச் சத்தையெல்லாம் உறிஞ்சிக் குடிக்க' (literally 'suck out all the bone essence'), which, while poetic, slightly differs from the original's metaphorical intensity.
+> The translation accurately captures the sensory details and Wilde's aesthetic tone, though the phrasing for 'Persian saddle-bags' is slightly literal and the sentence structure in the second half is a bit functional compared to the original's flowing prose.
 
 </details>
 
 ### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 7.0/10
+**Model:** translategemma:27b
+**Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
@@ -102,10 +82,29 @@
 > 
 
 **Translation (Tamil):**
-> “நீங்கள் ஆப்கானிஸ்தானுக்குச் சென்றிருக்கிறீர்கள் என்று எனக்குத் தோன்றுகிறது.” “எப்படி உங்களுக்கு அது தெரிந்தது?” என்று நான் ஆச்சரியத்துடன் கேட்டேன். “விடுங்கள்,” என்று அவர் தனக்குத்தானே சிரித்துக் கொண்டார். “இப்போது கேள்வி ஹீமோகுளோபின் பற்றியது. இந்த எனது கண்டுபிடிப்பின் முக்கியத்துவத்தை நீங்கள் நிச்சயமாகப் புரிந்துகொண்டிருப்பீர்கள்?” “ரசாயன ரீதியாக இது சுவாரஸ்யமானது என்பதில் சந்தேகமில்லை,” என்று நான் பதிலளித்தேன், “ஆனால் நடைமுறையில்—” “ஏன், மனிதரே, இது பல ஆண்டுகளாகக் கண்டறியப்பட்ட மிக முக்கிய
+> “நீங்கள் ஆப்கானிஸ்தானில் இருந்திருக்கிறீர்கள் என்று நான் நினைக்கிறேன்.” “நீங்கள் அதை எப்படி தெரிந்து கொண்டீர்கள்?” என்று நான் ஆச்சரியத்துடன் கேட்டேன். “அதைப் பற்றி இப்போது பேச வேண்டாம்,” என்று அவர் சிரித்துக்கொண்டே கூறினார். “இப்போது நாம் ஹீமோகுளோபின் பற்றி பேசலாம். நான் கண்டுபிடித்த இந்த விஷயத்தின் முக்கியத்துவத்தை நீங்கள் உணர்கிறீர்களா?” “இது வேதியியல் ரீதியாக சுவாரஸ்யமானதுதான்,” என்று நான் பதிலளித்தேன், “ஆனால் நடைமுறையில்—” “இல்லை, இது பல ஆண்டுகளாக கண்டுபிடிக்கப்பட்ட மிக முக்கியமான மருத்துவ ம
 
 **Evaluator Feedback:**
-> The translation accurately captures the meaning and dialogue structure of the original, preserving Holmes's deductive nature and Watson's astonishment. Minor fluency issues exist with slightly formal constructions that could sound more natural in Tamil conversational speech, and some stylistic nuances of Victorian-era dialogue are slightly muted.
+> The translation is highly accurate and captures the essence of the dialogue well, though the rendering of 'medico-legal' as 'மருத்துவ மற்றும் சட்டப்பூர்வ' is slightly literal compared to the specialized term 'மருத்துவ-சட்ட' (forensic). The tone is appropriately formal, matching the Victorian era of the original text.
+
+</details>
+
+### Walden (Henry David Thoreau, 1854)
+
+**Model:** translategemma:27b
+**Score:** 🟡 8.5/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Tamil):**
+> நான் வேண்டுமென்றே வாழ்க்கையை ஆழமாக வாழவும், வாழ்க்கையின் இன்றியமையாத உண்மைகளை மட்டும் எதிர்கொள்ளவும், காடுகளுக்குச் சென்றேன். மேலும், அது எனக்கு என்ன சொல்ல விரும்புகிறதோ, அதை நான் கற்றுக்கொள்ள முடியுமா என்று பார்க்க விரும்பினேன். நான் இறக்கும்போது, நான் உண்மையில் வாழவில்லை என்று கண்டுபிடிக்க விரும்பவில்லை. வாழ்க்கையல்லாத ஒன்றை வாழவும் நான் விரும்பவில்லை, ஏனெனில் வாழ்க்கை மிகவும் மதிப்புமிக்கது. மேலும், அது முற்றிலும் அவசியமானதாக இல்லாவிட்டால், நான் மனதை கட்டுப்படுத்திக் கொள்ளவும் விரும்பவில்லை. 
+
+**Evaluator Feedback:**
+> The translation accurately captures Thoreau's philosophical intent, particularly the famous 'marrow of life' metaphor (translated as 'essence'). While 'resignation' is rendered slightly simply as 'controlling the mind,' the overall tone remains contemplative and natural in Tamil.
 
 </details>
 
@@ -117,10 +116,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 19 | 15.8% |
-| 🟠 Acceptable (5-6) | 74 | 61.7% |
-| 🔴 Poor (3-4) | 13 | 10.8% |
-| ⚫ Failed (1-2) | 14 | 11.7% |
+| 🟡 Good (7-8) | 24 | 20.0% |
+| 🟠 Acceptable (5-6) | 72 | 60.0% |
+| 🔴 Poor (3-4) | 11 | 9.2% |
+| ⚫ Failed (1-2) | 13 | 10.8% |
 
 ---
 

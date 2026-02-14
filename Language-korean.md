@@ -9,10 +9,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.7/10 |
-| **Accuracy** | 6.5/10 |
-| **Fluency** | 5.7/10 |
-| **Style** | 5.3/10 |
+| **Average Score** | 🟠 5.8/10 |
+| **Accuracy** | 6.6/10 |
+| **Fluency** | 5.8/10 |
+| **Style** | 5.4/10 |
 | **Total Tests** | 120 |
 | **Best Model** | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
@@ -25,6 +25,7 @@
 |-------|---------|----------|---------|-------|
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 7.2 | 7.8 | 7.0 | 6.8 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 7.2 | 7.8 | 7.0 | 7.0 |
+| [translategemma:27b](Model-translategemma-27b) | 🟡 7.1 | 7.8 | 7.3 | 6.4 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.0 | 7.4 | 6.8 | 6.6 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.8 | 7.4 | 6.8 | 6.4 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.8 | 7.6 | 6.8 | 6.6 |
@@ -36,14 +37,12 @@
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.0 | 6.8 | 6.0 | 5.6 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟠 6.0 | 6.8 | 6.0 | 5.6 |
 | [translategemma:12b](Model-translategemma-12b) | 🟠 6.0 | 6.8 | 6.0 | 5.4 |
-| [translategemma:27b](Model-translategemma-27b) | 🟠 6.0 | 6.8 | 6.0 | 5.6 |
 | [ministral-3](Model-ministral-3) | 🟠 5.8 | 6.6 | 5.8 | 5.2 |
 | [qwen3:4b](Model-qwen3-4b) | 🟠 5.6 | 6.6 | 5.6 | 5.2 |
 | [qwen3:14b](Model-qwen3-14b) | 🟠 5.6 | 6.4 | 5.8 | 5.2 |
 | [gemma3:4b](Model-gemma3-4b) | 🟠 5.6 | 6.6 | 5.6 | 5.4 |
 | [translategemma:4b-it-q4_K_M](Model-translategemma-4b-it-q4_k_m) | 🟠 5.6 | 6.4 | 5.6 | 5.0 |
 | [translategemma:4b](Model-translategemma-4b) | 🟠 5.4 | 6.2 | 5.6 | 4.8 |
-| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🟠 5.4 | 6.2 | 5.6 | 4.6 |
 | [qwen3:8b](Model-qwen3-8b) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
 | [llama3.1:8b](Model-llama3-1-8b) | ⚫ 2.2 | 3.2 | 2.2 | 2.0 |
 | [llama3.2](Model-llama3-2) | ⚫ 1.0 | 1.8 | 1.0 | 1.0 |
@@ -51,6 +50,25 @@
 ---
 
 ## Translation Examples
+
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
+
+**Model:** translategemma:27b
+**Score:** 🟢 9.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Korean):**
+> “아프가니스탄에 다녀오신 것 같습니다.” “어떻게 그렇게 아셨습니까?” 저는 깜짝 놀라 물었습니다. 그는 웃으며 “신경 쓰지 마세요.”라고 말했습니다. “이제 문제는 헤모글로빈입니다. 제가 발견한 이 사실이 얼마나 중요한지 아시겠죠?” “화학적으로는 흥미롭지만, 실제로 적용하기에는…”이라고 대답했습니다. “아, 이 발견은 수년간 가장 실용적인 의학 및 법의학적 발견입니다. 이것이 혈흔을 완벽하게 식별할 수 있는 방법을 제공한다는 것을 모르십니까?”
+
+**Evaluator Feedback:**
+> The translation is highly accurate and captures the core meaning of the dialogue perfectly. While the tone is appropriately formal, the use of '신경 쓰지 마세요' for 'Never mind' is slightly modern, though it remains clear and functional within the context.
+
+</details>
 
 ### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
@@ -90,28 +108,6 @@
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
-
-**Model:** mistralai/mistral-medium-3.1
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Korean):**
-> 부유한 독신 남자가 아내를 필요로 한다는 사실은 누구나 인정하는 진리이다.
-그런 남자가 처음 어떤 동네에 들어섰을 때 그의 생각이나 의도가 어떻든 간에,
-그 주변의 집안들은 이 진리를 너무도 확고히 믿기에,
-그 남자는 그들의 딸들 중 누군가의 당연한 재산으로 여겨진다.
-
-**Evaluator Feedback:**
-> The translation accurately conveys the meaning and captures most of Austen's ironic tone, though the opening phrase loses some of the original's universal proclamatory weight by omitting 'universally acknowledged.' The Korean flows naturally and maintains the satirical voice well, with minor stylistic adjustments that slightly soften the original's biting irony.
-
-</details>
-
 
 ---
 
@@ -119,10 +115,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 39 | 32.5% |
-| 🟠 Acceptable (5-6) | 65 | 54.2% |
-| 🔴 Poor (3-4) | 7 | 5.8% |
+| 🟢 Excellent (9-10) | 1 | 0.8% |
+| 🟡 Good (7-8) | 41 | 34.2% |
+| 🟠 Acceptable (5-6) | 64 | 53.3% |
+| 🔴 Poor (3-4) | 5 | 4.2% |
 | ⚫ Failed (1-2) | 9 | 7.5% |
 
 ---

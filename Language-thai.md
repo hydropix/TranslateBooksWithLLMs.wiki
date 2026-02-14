@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.0/10 |
-| **Accuracy** | 6.8/10 |
-| **Fluency** | 5.9/10 |
-| **Style** | 5.7/10 |
+| **Average Score** | 🟠 6.2/10 |
+| **Accuracy** | 7.0/10 |
+| **Fluency** | 6.1/10 |
+| **Style** | 5.9/10 |
 | **Total Tests** | 120 |
-| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
+| **Best Model** | [translategemma:27b](Model-translategemma-27b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,11 +23,11 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [translategemma:27b](Model-translategemma-27b) | 🟡 7.7 | 8.1 | 7.9 | 7.0 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.0 | 7.6 | 6.6 | 6.8 |
 | [gemma3:12b](Model-gemma3-12b) | 🟠 6.8 | 7.6 | 6.6 | 6.8 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟠 6.8 | 7.6 | 6.6 | 6.6 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟠 6.8 | 7.6 | 6.6 | 7.0 |
-| [translategemma:27b](Model-translategemma-27b) | 🟠 6.8 | 7.4 | 6.8 | 6.4 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.6 | 7.4 | 6.4 | 6.6 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.6 | 7.4 | 6.4 | 6.6 |
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
@@ -45,17 +45,54 @@
 | [mistral-small:24b](Model-mistral-small-24b) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
 | [ministral-3](Model-ministral-3) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🔴 4.4 | 5.2 | 4.4 | 3.8 |
-| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🔴 3.8 | 4.8 | 3.8 | 3.0 |
 | [llama3.2](Model-llama3-2) | 🔴 3.2 | 4.0 | 3.2 | 2.6 |
 
 ---
 
 ## Translation Examples
 
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
+
+**Model:** translategemma:27b
+**Score:** 🟢 9.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Thai):**
+> “ดูเหมือนว่าคุณเคยไปอัฟกานิสถานมานะครับ” “คุณรู้ได้อย่างไร” ผมถามด้วยความประหลาดใจ “ไม่เป็นไร” เขาตอบพร้อมหัวเราะคิกคัก “คำถามตอนนี้คือเรื่องของฮีโมโกลบิน คุณคงเห็นถึงความสำคัญของการค้นพบครั้งนี้ของผม ใช่ไหม?” “ผมยอมรับว่ามันน่าสนใจในแง่วิทยาศาสตร์” ผมตอบ “แต่ในแง่ของการนำไปใช้…” “นี่เป็นสิ่งที่ใช้งานได้จริงมากที่สุดในการแพทย์และกฎหมายในช่วงหลายปีที่ผ่านมา คุณไม่เห็นหรือว่ามันเป็นการทดสอบที่แม่นยำสำหรับคราบเลือด?”
+
+**Evaluator Feedback:**
+> The translation is highly accurate and captures the essence of the dialogue well. While 'medico-legal' is simplified to 'medicine and law' and 'infallible' to 'accurate,' the overall tone remains professional and fits the characters.
+
+</details>
+
+### Walden (Henry David Thoreau, 1854)
+
+**Model:** translategemma:27b
+**Score:** 🟢 9.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Thai):**
+> ข้าพเจ้าเข้าไปในป่า เพราะปรารถนาที่จะใช้ชีวิตอย่างมีสติ ตั้งใจเผชิญหน้ากับความจริงที่สำคัญของชีวิต และดูว่าข้าพเจ้าจะสามารถเรียนรู้สิ่งที่ป่าสอนได้หรือไม่ และเมื่อถึงเวลาที่ข้าพเจ้าจะต้องตาย ข้าพเจ้าจะได้ไม่ต้องค้นพบว่าข้าพเจ้ายังไม่ได้ใช้ชีวิตอย่างเต็มที่ ข้าพเจ้าไม่ปรารถนาที่จะใช้ชีวิตในสิ่งที่ไม่ได้เป็นชีวิต เพราะชีวิตนั้นมีค่ามาก และข้าพเจ้าไม่ปรารถนาที่จะยอมจำนนต่อโชคชะตา เว้นแต่จะเป็นสิ่งที่หลีกเลี่ยงไม่ได้ ข้าพเจ้าต้องการที่จะใช้ชีวิตอย่างลึกซึ้ง และดื่มด่ำกับแก่นแท้ของชีวิตให้มากที่สุด
+
+**Evaluator Feedback:**
+> The translation captures the philosophical weight of Thoreau's prose with high accuracy, though 'suck out all the marrow' is slightly softened to 'ดื่มด่ำกับแก่นแท้' (indulge in the essence). The use of 'อย่างมีสติ' for 'deliberately' adds a Buddhist nuance appropriate for Thai readers, while maintaining the original's reflective tone.
+
+</details>
+
 ### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
+**Model:** translategemma:27b
+**Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
@@ -64,48 +101,10 @@
 > 
 
 **Translation (Thai):**
-> เป็นที่ทราบกันโดยทั่วไปว่า สุภาพบุรุษผู้หนึ่งซึ่งมีทรัพย์สินสมบูรณ์ ย่อมต้องการภรรยาอย่างหลีกเลี่ยงไม่ได้ แม้ว่าความรู้สึกหรือความคิดเห็นของสุภาพบุรุษผู้นั้นจะไม่เป็นที่รู้จักมากนักเมื่อเพิ่งเข้ามาในละแวกนั้นก็ตาม ความจริงข้อนี้ฝังรากลึกอยู่ในจิตใจของครอบครัวโดยรอบ จนถือกันว่าเขาเป็นสมบัติที่ชอบธรรมของบุตรีคนใดคนหนึ่งในครอบครัวเหล่านั้น
+> เป็นที่ยอมรับกันโดยทั่วไปว่า ชายโสดผู้หนึ่งที่มีฐานะร่ำรวย ย่อมต้องการภรรยา แม้ว่าเราอาจไม่รู้ถึงความรู้สึกหรือความคิดของเขาเมื่อเขาเพิ่งย้ายเข้ามาในละแวกบ้าน ความจริงข้อนี้ฝังรากลึกอยู่ในจิตใจของครอบครัวต่างๆ ในบริเวณนั้น จนพวกเขาคิดว่าเขาเป็นสมบัติที่ถูกต้องตามกฎหมายของลูกสาวคนใดคนหนึ่งในบ้านของพวกเขา
 
 **Evaluator Feedback:**
-> The translation accurately captures the meaning and ironic tone of Austen's opening, with appropriate formal Thai vocabulary and structure. Minor fluency issues arise from the complex sentence construction, though the irony and social commentary remain well-preserved in the target language.
-
-</details>
-
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** gemma3:12b
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Thai):**
-> ข้าพเจ้าเข้าไปในป่า เพราะปรารถนาจะใช้ชีวิตอย่างตั้งใจ, เผชิญหน้ากับข้อเท็จจริงที่จำเป็นต่อการดำรงชีวิต, และดูว่าข้าพเจ้าจะสามารถเรียนรู้สิ่งที่ป่ามีไว้สอนได้หรือไม่, และมิใช่เมื่อถึงวาระสุดท้ายจึงพบว่าข้าพเจ้าไม่ได้ใช้ชีวิตเลย ข้าพเจ้าไม่ปรารถนาจะใช้ชีวิตในสิ่งที่มิใช่ชีวิต เพราะการมีชีวิตนั้นล้ำค่า; และข้าพเจ้ามิได้ปรารถนาที่จะฝึกฝนความอ่อนน้อม, เว้นแต่จะเป็นสิ่งที่หลีกเลี่ยงไม่ได้ ข้าพเจ้าปรารถนาจะใช้ชีวิตอย่างลึกซึ้ง และกลั่นเอาคุณค่าทั้งหมดจากชีวิตออกมา
-
-**Evaluator Feedback:**
-> The translation accurately captures Thoreau's philosophical meaning and existential concerns, with thoughtful choices like 'ข้าพเจ้า' for formal first-person and 'กลั่นเอาคุณค่า' for 'suck out the marrow.' Minor fluency issues arise from comma usage and slightly formal phrasing that, while appropriate for the philosophical tone, occasionally feels less natural than native Thai prose would be.
-
-</details>
-
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** gemma3:27b
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Thai):**
-> ข้าพเจ้าเข้าไปในป่า เพราะปรารถนาที่จะใช้ชีวิตอย่างมีสติ ตั้งใจเผชิญหน้ากับความจริงที่จำเป็นของชีวิตเท่านั้น และดูว่าข้าพเจ้าจะเรียนรู้จากมันได้หรือไม่ เพื่อที่จะไม่พบเมื่อถึงเวลาตายว่าข้าพเจ้ายังไม่ได้ใช้ชีวิตอย่างแท้จริง ข้าพเจ้าไม่ปรารถนาที่จะใช้ชีวิตที่มิใช่ชีวิต เพราะชีวิตนั้นมีค่าเกินกว่าจะปล่อยทิ้งไป และข้าพเจ้าก็ไม่ปรารถนาที่จะยอมจำนนต่อโชคชะตา เว้นแต่จะจำเป็นอย่างยิ่ง ข้าพเจ้าปรารถนาที่จะดำรงชีวิตอย่างลึกซึ้ง และดื่มด่ำแก่นสารของชีวิตให้จนหมดสิ้น
-
-**Evaluator Feedback:**
-> The translation accurately captures Thoreau's philosophical meaning and existential concerns, with strong preservation of the repetitive structure emphasizing deliberate living. Minor fluency issues arise from the formal Thai register (ข้าพเจ้า) creating slightly stilted phrasing, though this appropriately reflects the text's elevated tone.
+> The translation accurately captures the meaning and structure of the original text, though 'rightful property' is translated as 'legal property' (ถูกต้องตามกฎหมาย), which slightly shifts the ironic social 'right' to a more literal legal context.
 
 </details>
 
@@ -116,11 +115,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 41 | 34.2% |
-| 🟠 Acceptable (5-6) | 68 | 56.7% |
-| 🔴 Poor (3-4) | 7 | 5.8% |
-| ⚫ Failed (1-2) | 4 | 3.3% |
+| 🟢 Excellent (9-10) | 2 | 1.7% |
+| 🟡 Good (7-8) | 44 | 36.7% |
+| 🟠 Acceptable (5-6) | 67 | 55.8% |
+| 🔴 Poor (3-4) | 4 | 3.3% |
+| ⚫ Failed (1-2) | 3 | 2.5% |
 
 ---
 

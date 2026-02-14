@@ -9,10 +9,10 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 5.8/10 |
+| **Average Score** | 🟠 5.9/10 |
 | **Accuracy** | 6.7/10 |
-| **Fluency** | 5.7/10 |
-| **Style** | 5.4/10 |
+| **Fluency** | 5.9/10 |
+| **Style** | 5.5/10 |
 | **Total Tests** | 120 |
 | **Best Model** | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
@@ -27,7 +27,7 @@
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 7.0 | 7.8 | 6.8 | 6.8 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.8 | 7.8 | 6.8 | 6.6 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟠 6.8 | 7.8 | 6.8 | 7.0 |
-| [translategemma:27b](Model-translategemma-27b) | 🟠 6.8 | 7.8 | 6.8 | 6.6 |
+| [translategemma:27b](Model-translategemma-27b) | 🟠 6.8 | 7.4 | 7.1 | 6.3 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟠 6.6 | 7.2 | 6.6 | 6.2 |
 | [translategemma:12b](Model-translategemma-12b) | 🟠 6.6 | 7.2 | 6.6 | 6.0 |
@@ -44,13 +44,50 @@
 | [qwen3:14b](Model-qwen3-14b) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
 | [ministral-3](Model-ministral-3) | 🟠 5.2 | 6.2 | 5.2 | 4.8 |
 | [qwen3:8b](Model-qwen3-8b) | 🔴 4.0 | 5.0 | 4.0 | 3.4 |
-| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🔴 4.0 | 5.2 | 4.0 | 3.2 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🔴 3.8 | 4.8 | 3.8 | 3.4 |
 | [llama3.2](Model-llama3-2) | ⚫ 2.6 | 3.4 | 2.6 | 2.6 |
 
 ---
 
 ## Translation Examples
+
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
+
+**Model:** translategemma:27b
+**Score:** 🟢 9.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Hindi):**
+> “मुझे लगता है कि आप अफगानिस्तान में रहे हैं।” “आपने यह कैसे जाना?” मैंने आश्चर्य से पूछा। “कोई बात नहीं,” उसने मुस्कुराते हुए कहा। “अब सवाल हीमोग्लोबिन के बारे में है। क्या आप मेरी इस खोज के महत्व को समझते हैं?” “यह रासायनिक रूप से दिलचस्प है, इसमें कोई शक नहीं,” मैंने उत्तर दिया, “लेकिन व्यावहारिक रूप से—” “नहीं, मेरे दोस्त, यह वर्षों में की गई सबसे व्यावहारिक चिकित्सा-कानूनी खोज है। क्या आपको नहीं लगता कि यह हमें रक्त के धब्बों के लिए एक अचूक परीक्षण प्रदान करता है?”
+
+**Evaluator Feedback:**
+> The translation is highly accurate and captures the essence of the dialogue well. While 'Why, man' is translated as 'नहीं, मेरे दोस्त' (No, my friend), which slightly alters the tone of Holmes's exclamation, the overall flow and technical terminology like 'medico-legal' are handled excellently.
+
+</details>
+
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
+
+**Model:** translategemma:27b
+**Score:** 🟡 8.5/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Hindi):**
+> स्टूडियो में गुलाब की मनमोहक खुशबू फैली हुई थी, और जब हल्की गर्मी की हवा बगीचे के पेड़ों के बीच से गुजरती, तो खुले दरवाजे से लिलेक की तीखी सुगंध या गुलाबी फूलों वाले कांटेदार पौधे की अधिक सूक्ष्म खुशबू आती थी। फ़ारसी सैडल-बैग से बने सोफे के कोने में, जिस पर वह लेटा हुआ था और हमेशा की तरह, ढेर सारी सिगरेट पी रहा था, लॉर्ड हेनरी वॉटसन मुश्किल से लेबर्नम के शहद जैसे मीठे और शहद के रंग के फूलों की चमक देख सकता था।
+
+**Evaluator Feedback:**
+> The translation is highly accurate and captures the sensory details well, though 'Wotton' was incorrectly rendered as 'Watson'. The prose is fluent, though some of the decadent aestheticism of Wilde's phrasing feels slightly more literal in Hindi.
+
+</details>
 
 ### Walden (Henry David Thoreau, 1854)
 
@@ -71,44 +108,6 @@
 
 </details>
 
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
-
-**Model:** google/gemini-3-flash-preview
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Hindi):**
-> स्टुडियो गुलाबों की घनी खुशबू से सराबोर था, और जब गर्मी की हल्की हवा बगीचे के पेड़ों के बीच लहर पैदा करती, तो खुले दरवाजे से होकर बकाइन की भारी महक, या गुलाबी फूलों वाले कटीले झाड़ों की अधिक कोमल सुगंध भीतर तक चली आती। फारसी जीन-थैलों से बने दीवान के उस कोने से जहाँ वह लेटा हुआ था और अपनी आदत के अनुसार अनगिनत सिगरेटें पी रहा था, लॉर्ड हेनरी वॉटन को लेबर्नम के शहद की तरह मीठे और सुनहरे फूलों की चमक साफ़ झलक रही थी।
-
-**Evaluator Feedback:**
-> The translation preserves the sensory richness and aesthetic quality of Wilde's prose effectively, with accurate rendering of botanical details and atmospheric descriptions. Minor fluency issues arise from slightly complex sentence construction in Hindi that, while grammatically correct, reads somewhat more labored than the original's elegant flow.
-
-</details>
-
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** google/gemini-3-flash-preview
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Hindi):**
-> मैं जंगलों में इसलिए गया क्योंकि मैं सचेत होकर जीना चाहता था, ताकि मैं जीवन के केवल अनिवार्य तथ्यों का सामना कर सकूँ, और देख सकूँ कि क्या मैं वह नहीं सीख सकता जो जीवन मुझे सिखाना चाहता था, और ऐसा न हो कि जब मेरी मृत्यु का समय आए तो मुझे पता चले कि मैंने तो वास्तव में जीया ही नहीं। मैं वह नहीं जीना चाहता था जो जीवन नहीं था, क्योंकि जीना बहुत अनमोल है; और न ही मैं तब तक हार स्वीकार करना चाहता था जब तक कि वह नितांत आवश्यक न हो जाए। मैं गहराई से जीना चाहता था और जीवन के सार का पूरी तरह से आनंद लेना 
-
-**Evaluator Feedback:**
-> The translation captures Thoreau's philosophical meaning and existential concerns with strong fidelity, preserving key concepts like deliberate living and life's essence. While the Hindi reads somewhat formally and occasionally awkwardly (e.g., 'जीवन के सार का पूरी तरह से आनंद लेना' for 'suck out all the marrow'), it maintains the meditative, introspective tone and rhetorical structure of the original prose effectively.
-
-</details>
-
 
 ---
 
@@ -116,10 +115,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 41 | 34.2% |
-| 🟠 Acceptable (5-6) | 62 | 51.7% |
-| 🔴 Poor (3-4) | 12 | 10.0% |
+| 🟢 Excellent (9-10) | 1 | 0.8% |
+| 🟡 Good (7-8) | 44 | 36.7% |
+| 🟠 Acceptable (5-6) | 60 | 50.0% |
+| 🔴 Poor (3-4) | 10 | 8.3% |
 | ⚫ Failed (1-2) | 5 | 4.2% |
 
 ---

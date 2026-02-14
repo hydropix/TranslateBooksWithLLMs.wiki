@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.4/10 |
-| **Accuracy** | 7.1/10 |
-| **Fluency** | 6.4/10 |
-| **Style** | 6.0/10 |
+| **Average Score** | 🟠 6.5/10 |
+| **Accuracy** | 7.2/10 |
+| **Fluency** | 6.5/10 |
+| **Style** | 6.1/10 |
 | **Total Tests** | 120 |
-| **Best Model** | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) |
+| **Best Model** | [translategemma:27b](Model-translategemma-27b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,12 +23,12 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [translategemma:27b](Model-translategemma-27b) | 🟡 7.5 | 7.8 | 7.9 | 6.7 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.2 | 7.6 | 6.8 | 7.0 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.0 | 7.8 | 6.8 | 6.8 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 7.0 | 7.6 | 6.8 | 6.8 |
 | [gemma3:27b](Model-gemma3-27b) | 🟠 6.8 | 7.8 | 6.8 | 6.8 |
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟠 6.8 | 7.4 | 6.6 | 6.6 |
-| [translategemma:27b](Model-translategemma-27b) | 🟠 6.8 | 7.2 | 7.0 | 6.0 |
 | [translategemma:27b-it-q8_0](Model-translategemma-27b-it-q8_0) | 🟠 6.8 | 7.4 | 6.6 | 6.4 |
 | [qwen3:30b](Model-qwen3-30b) | 🟠 6.6 | 7.4 | 6.6 | 6.6 |
 | [mistral-small:24b](Model-mistral-small-24b) | 🟠 6.6 | 7.6 | 6.6 | 6.4 |
@@ -44,13 +44,50 @@
 | [qwen3:4b](Model-qwen3-4b) | 🟠 6.0 | 7.0 | 6.0 | 5.6 |
 | [qwen3:14b](Model-qwen3-14b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
 | [ministral-3](Model-ministral-3) | 🟠 5.8 | 6.8 | 5.8 | 5.4 |
-| [glm-4.7-flash:latest](Model-glm-4-7-flash-latest) | 🟠 5.6 | 6.2 | 6.0 | 5.0 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🟠 5.4 | 6.2 | 5.4 | 5.0 |
 | [llama3.2](Model-llama3-2) | 🔴 4.8 | 5.8 | 4.8 | 4.2 |
 
 ---
 
 ## Translation Examples
+
+### Pride and Prejudice (Jane Austen, 1813)
+
+**Model:** translategemma:27b
+**Score:** 🟢 9.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Vietnamese):**
+> Một chân lý hiển nhiên là, một người đàn ông độc thân, sở hữu một gia sản kha khá, chắc chắn sẽ cần một người vợ. Dù cảm xúc hay quan điểm của người đàn ông đó có thể không được biết đến nhiều khi anh ta mới đến một khu dân cư, nhưng chân lý này đã ăn sâu vào tâm trí của các gia đình xung quanh, đến mức anh ta được coi như là tài sản hợp pháp của một trong những cô con gái của họ.
+
+**Evaluator Feedback:**
+> The translation is highly accurate and captures the meaning perfectly; however, the phrasing 'tài sản hợp pháp' is slightly more legalistic than the original 'rightful property', which carries a more social, ironic connotation in Austen's English.
+
+</details>
+
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
+
+**Model:** translategemma:27b
+**Score:** 🟡 8.5/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (Vietnamese):**
+> “Tôi nhận thấy anh đã từng ở Afghanistan,” ông nói. “Thật kỳ lạ, làm sao ông biết được?” Tôi hỏi, giọng đầy kinh ngạc. “Không cần phải giải thích,” ông đáp, cười khẽ. “Vấn đề bây giờ là về hemoglobin. Chắc hẳn anh thấy tầm quan trọng của phát hiện này của tôi chứ?” “Về mặt hóa học thì có lẽ thú vị,” tôi trả lời, “nhưng về mặt thực tế thì…” “Ồ, đây là một phát hiện y học và pháp y thực tế quan trọng nhất trong nhiều năm qua. Anh không thấy rằng nó mang đến một phương pháp kiểm tra không thể sai s
+
+**Evaluator Feedback:**
+> The translation is highly accurate and captures the essence of the dialogue well, though 'Không cần phải giải thích' is slightly more formal than the dismissive 'Never mind'. The technical terms are handled correctly, and the flow feels natural for a classic detective novel.
+
+</details>
 
 ### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
@@ -71,44 +108,6 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** qwen3:30b
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Vietnamese):**
-> Tôi đến rừng vì mong muốn sống có chủ đích, đối diện trực tiếp với những điều cốt lõi của cuộc sống, xem liệu tôi có thể học được điều gì từ nó, và không để đến khi chết mà lại phát hiện mình chưa từng sống thực sự. Tôi không muốn sống những điều không phải là cuộc sống, vì cuộc sống quá quý giá; cũng không muốn chấp nhận sự cam chịu, trừ khi hoàn toàn không thể tránh khỏi. Tôi muốn sống sâu thẳm và hút cạn hết tinh hoa của cuộc sống.
-
-**Evaluator Feedback:**
-> The translation faithfully preserves Thoreau's meaning and philosophical intent, with strong rendering of key concepts like 'deliberately' (có chủ đích) and 'suck out all the marrow' (hút cạn hết tinh hoa). Minor fluency variations exist in phrasing, and the meditative, urgent tone is well-maintained throughout.
-
-</details>
-
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** qwen3:30b-instruct
-**Score:** 🟡 8.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (Vietnamese):**
-> Tôi đến rừng vì tôi muốn sống một cách có chủ ý, đối diện chỉ với những sự thật thiết yếu của cuộc sống, để xem liệu tôi có thể học được điều gì mà cuộc sống muốn dạy, chứ không phải khi đến lúc chết rồi mới phát hiện ra rằng mình chưa từng sống thực sự. Tôi không muốn sống những điều không phải là cuộc sống, bởi sống là điều quý giá biết bao; cũng chẳng muốn chấp nhận sự buông xuôi, trừ khi thật sự không thể tránh khỏi. Tôi muốn sống sâu sắc, để rút tận cùng những tinh túy nhất của cuộc đời.
-
-**Evaluator Feedback:**
-> The translation captures Thoreau's philosophical intent and meaning with strong fidelity, preserving key concepts like deliberate living and extracting life's essence. Minor fluency issues exist with slightly awkward phrasing ('bởi sống là điều quý giá biết bao') and the style, while generally well-maintained, occasionally feels slightly more formal than the contemplative intimacy of the original.
-
-</details>
-
 
 ---
 
@@ -116,11 +115,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 59 | 49.2% |
-| 🟠 Acceptable (5-6) | 58 | 48.3% |
+| 🟢 Excellent (9-10) | 1 | 0.8% |
+| 🟡 Good (7-8) | 61 | 50.8% |
+| 🟠 Acceptable (5-6) | 56 | 46.7% |
 | 🔴 Poor (3-4) | 2 | 1.7% |
-| ⚫ Failed (1-2) | 1 | 0.8% |
+| ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---
 
