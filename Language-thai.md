@@ -10,10 +10,10 @@
 | Metric | Value |
 |--------|-------|
 | **Average Score** | 🟠 6.2/10 |
-| **Accuracy** | 7.0/10 |
-| **Fluency** | 6.1/10 |
+| **Accuracy** | 7.1/10 |
+| **Fluency** | 6.2/10 |
 | **Style** | 5.9/10 |
-| **Total Tests** | 120 |
+| **Total Tests** | 130 |
 | **Best Model** | [translategemma:27b](Model-translategemma-27b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -24,6 +24,7 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [translategemma:27b](Model-translategemma-27b) | 🟡 7.7 | 8.1 | 7.9 | 7.0 |
+| [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 7.2 | 8.0 | 7.2 | 6.4 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.0 | 7.6 | 6.6 | 6.8 |
 | [gemma3:12b](Model-gemma3-12b) | 🟠 6.8 | 7.6 | 6.6 | 6.8 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟠 6.8 | 7.6 | 6.6 | 6.6 |
@@ -35,6 +36,7 @@
 | [qwen3:30b](Model-qwen3-30b) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
 | [translategemma:12b-it-q4_K_M](Model-translategemma-12b-it-q4_k_m) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
 | [translategemma:27b-it-q8_0](Model-translategemma-27b-it-q8_0) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
+| [qwen3.5:9b](Model-qwen3-5-9b) | 🟠 6.2 | 7.4 | 6.0 | 5.4 |
 | [qwen3:4b](Model-qwen3-4b) | 🟠 6.0 | 6.8 | 6.0 | 5.6 |
 | [qwen3:14b](Model-qwen3-14b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
 | [gemma3:4b](Model-gemma3-4b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
@@ -91,8 +93,8 @@
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** translategemma:27b
-**Score:** 🟡 8.5/10
+**Model:** qwen3.5:35b
+**Score:** 🟢 9.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -101,10 +103,10 @@
 > 
 
 **Translation (Thai):**
-> เป็นที่ยอมรับกันโดยทั่วไปว่า ชายโสดผู้หนึ่งที่มีฐานะร่ำรวย ย่อมต้องการภรรยา แม้ว่าเราอาจไม่รู้ถึงความรู้สึกหรือความคิดของเขาเมื่อเขาเพิ่งย้ายเข้ามาในละแวกบ้าน ความจริงข้อนี้ฝังรากลึกอยู่ในจิตใจของครอบครัวต่างๆ ในบริเวณนั้น จนพวกเขาคิดว่าเขาเป็นสมบัติที่ถูกต้องตามกฎหมายของลูกสาวคนใดคนหนึ่งในบ้านของพวกเขา
+> เป็นเรื่องจริงที่ไม่มีใครปฏิเสธได้ว่า ชายโสดผู้มั่งคั่งย่อมจำเป็นต้องมีคู่ครอง ไม่ว่าความปรารถนาหรือความคิดของชายผู้นั้นในยามแรกที่ย้ายเข้ามาอยู่ในละแวกนั้นจะเป็นอย่างไรก็ตาม ความจริงข้อนี้กลับฝังรากลึกในใจของครอบครัวโดยรอบจนทำให้เขาถูกมองว่าเป็นทรัพย์สมบัติอันชอบธรรมของลูกสาวคนใดคนหนึ่งของผู้หญิงในละแวกนั้น
 
 **Evaluator Feedback:**
-> The translation accurately captures the meaning and structure of the original text, though 'rightful property' is translated as 'legal property' (ถูกต้องตามกฎหมาย), which slightly shifts the ironic social 'right' to a more literal legal context.
+> The translation is excellent and captures the ironic tone of the original well. The final phrase 'ของผู้หญิงในละแวกนั้น' is slightly redundant given 'ครอบครัวโดยรอบ' earlier, but overall it flows naturally and maintains the literary quality of Austen's prose.
 
 </details>
 
@@ -115,11 +117,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 2 | 1.7% |
-| 🟡 Good (7-8) | 44 | 36.7% |
-| 🟠 Acceptable (5-6) | 67 | 55.8% |
-| 🔴 Poor (3-4) | 4 | 3.3% |
-| ⚫ Failed (1-2) | 3 | 2.5% |
+| 🟢 Excellent (9-10) | 4 | 3.1% |
+| 🟡 Good (7-8) | 48 | 36.9% |
+| 🟠 Acceptable (5-6) | 70 | 53.8% |
+| 🔴 Poor (3-4) | 5 | 3.8% |
+| ⚫ Failed (1-2) | 3 | 2.3% |
 
 ---
 

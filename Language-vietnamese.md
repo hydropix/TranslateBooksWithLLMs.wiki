@@ -13,8 +13,8 @@
 | **Accuracy** | 7.2/10 |
 | **Fluency** | 6.5/10 |
 | **Style** | 6.1/10 |
-| **Total Tests** | 120 |
-| **Best Model** | [translategemma:27b](Model-translategemma-27b) |
+| **Total Tests** | 130 |
+| **Best Model** | [qwen3.5:35b](Model-qwen3-5-35b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 7.8 | 8.2 | 7.8 | 7.2 |
 | [translategemma:27b](Model-translategemma-27b) | 🟡 7.5 | 7.8 | 7.9 | 6.7 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.2 | 7.6 | 6.8 | 7.0 |
 | [gemma3:27b-it-qat](Model-gemma3-27b-it-qat) | 🟡 7.0 | 7.8 | 6.8 | 6.8 |
@@ -45,6 +46,7 @@
 | [qwen3:14b](Model-qwen3-14b) | 🟠 6.0 | 7.0 | 6.0 | 6.0 |
 | [ministral-3](Model-ministral-3) | 🟠 5.8 | 6.8 | 5.8 | 5.4 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🟠 5.4 | 6.2 | 5.4 | 5.0 |
+| [qwen3.5:9b](Model-qwen3-5-9b) | 🟠 5.4 | 6.0 | 6.0 | 4.8 |
 | [llama3.2](Model-llama3-2) | 🔴 4.8 | 5.8 | 4.8 | 4.2 |
 
 ---
@@ -70,10 +72,10 @@
 
 </details>
 
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
+### Walden (Henry David Thoreau, 1854)
 
-**Model:** translategemma:27b
-**Score:** 🟡 8.5/10
+**Model:** qwen3.5:35b
+**Score:** 🟢 9.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -82,17 +84,17 @@
 > 
 
 **Translation (Vietnamese):**
-> “Tôi nhận thấy anh đã từng ở Afghanistan,” ông nói. “Thật kỳ lạ, làm sao ông biết được?” Tôi hỏi, giọng đầy kinh ngạc. “Không cần phải giải thích,” ông đáp, cười khẽ. “Vấn đề bây giờ là về hemoglobin. Chắc hẳn anh thấy tầm quan trọng của phát hiện này của tôi chứ?” “Về mặt hóa học thì có lẽ thú vị,” tôi trả lời, “nhưng về mặt thực tế thì…” “Ồ, đây là một phát hiện y học và pháp y thực tế quan trọng nhất trong nhiều năm qua. Anh không thấy rằng nó mang đến một phương pháp kiểm tra không thể sai s
+> Tôi vào rừng bởi tôi ao ước được sống chủ đích, đối diện trực tiếp với những thực tại cốt yếu của cuộc đời, và xem liệu mình có thể học được bài học nó mang lại hay không, chứ không phải khi đến lúc chết đi mới nhận ra rằng mình chưa từng sống thật sự. Tôi chẳng muốn sống một thứ không phải là sự sống, bởi lẽ sự sống quá đỗi trân quý; cũng chẳng nguyện cam chịu, trừ khi thực sự cần thiết. Tôi muốn sống sâu sắc và hút cạn hết tủy sống của cuộc đời.
 
 **Evaluator Feedback:**
-> The translation is highly accurate and captures the essence of the dialogue well, though 'Không cần phải giải thích' is slightly more formal than the dismissive 'Never mind'. The technical terms are handled correctly, and the flow feels natural for a classic detective novel.
+> The translation is excellent, capturing the philosophical depth and poetic tone of Thoreau's prose with natural, evocative Vietnamese phrasing. The translation of 'suck out all the marrow of life' as 'hút cạn hết tủy sống của cuộc đời' is particularly strong and faithful to the original imagery.
 
 </details>
 
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
+### Moby-Dick (Herman Melville, 1851)
 
-**Model:** gemma3:27b-it-qat
-**Score:** 🟡 8.0/10
+**Model:** qwen3.5:35b
+**Score:** 🟢 9.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -101,10 +103,10 @@
 > 
 
 **Translation (Vietnamese):**
-> Căn phòng tràn ngập hương thơm nồng nàn của hoa hồng, và khi làn gió mùa hè nhẹ thoảng qua giữa những hàng cây trong vườn, hương lilac đậm đặc lan vào qua cánh cửa mở, hoặc hương thơm dịu dàng hơn của bụi hồng dại nở rộ. Từ góc chiếc đi-van bọc túi yên ngựa Ba Tư nơi ông đang nằm, hút thuốc lá không kể xiết như thường lệ, Lord Henry Wotton vừa vặn có thể thoáng thấy ánh vàng óng ả của những bông hoa cây me tây, ngọt ngào như mật ong.
+> Hãy gọi tôi là Ishmael. Cách đây một thời gian—không cần biết chính xác bao lâu—khi trong túi chẳng có đồng nào, và trên bờ cũng chẳng có gì đặc biệt để khiến tôi chú tâm, tôi nghĩ mình sẽ ra biển dạo chơi, xem xét phần thế giới là nước. Đó là cách tôi xua tan cơn phiền muộn và điều hòa sinh khí. Mỗi khi thấy miệng mím chặt, mỗi khi trong lòng u ám như một tháng mười một ẩm ướt, mưa phùn, tôi cho rằng đã đến lúc phải lên tàu đi biển càng sớm càng tốt.
 
 **Evaluator Feedback:**
-> The translation captures the sensory richness and aesthetic qualities of Wilde's prose effectively, with accurate rendering of botanical imagery and atmospheric details. Minor fluency issues arise from slightly awkward phrasing ('vừa vặn có thể thoáng thấy' is somewhat clunky) and the translation of 'honey-sweet and honey-coloured' as separate concepts rather than a unified aesthetic impression, though the overall lyrical tone is well-preserved.
+> The translation is highly accurate and flows naturally in Vietnamese. While it captures the tone well, the archaic, slightly formal literary weight of Melville's original prose is slightly modernized, though this remains an excellent rendition.
 
 </details>
 
@@ -115,10 +117,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 1 | 0.8% |
-| 🟡 Good (7-8) | 61 | 50.8% |
-| 🟠 Acceptable (5-6) | 56 | 46.7% |
-| 🔴 Poor (3-4) | 2 | 1.7% |
+| 🟢 Excellent (9-10) | 3 | 2.3% |
+| 🟡 Good (7-8) | 64 | 49.2% |
+| 🟠 Acceptable (5-6) | 60 | 46.2% |
+| 🔴 Poor (3-4) | 3 | 2.3% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

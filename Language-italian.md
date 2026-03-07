@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.1/10 |
+| **Average Score** | 🟡 7.0/10 |
 | **Accuracy** | 7.5/10 |
-| **Fluency** | 7.2/10 |
+| **Fluency** | 7.1/10 |
 | **Style** | 6.6/10 |
-| **Total Tests** | 120 |
-| **Best Model** | [translategemma:27b](Model-translategemma-27b) |
+| **Total Tests** | 130 |
+| **Best Model** | [qwen3.5:35b](Model-qwen3-5-35b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 8.2 | 8.2 | 8.6 | 7.4 |
 | [translategemma:27b](Model-translategemma-27b) | 🟡 8.1 | 8.3 | 8.5 | 7.3 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 8.0 | 8.4 | 7.8 | 7.8 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 8.0 | 8.0 | 7.6 | 7.8 |
@@ -45,6 +46,7 @@
 | [translategemma:4b](Model-translategemma-4b) | 🟠 6.4 | 6.6 | 7.0 | 5.4 |
 | [translategemma:4b-it-q4_K_M](Model-translategemma-4b-it-q4_k_m) | 🟠 6.2 | 6.4 | 6.8 | 5.2 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🟠 6.0 | 6.4 | 6.0 | 5.8 |
+| [qwen3.5:9b](Model-qwen3-5-9b) | 🟠 5.4 | 6.4 | 5.4 | 5.2 |
 | [llama3.2](Model-llama3-2) | 🔴 4.4 | 5.4 | 4.4 | 4.2 |
 
 ---
@@ -115,10 +117,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 5 | 4.2% |
-| 🟡 Good (7-8) | 83 | 69.2% |
-| 🟠 Acceptable (5-6) | 29 | 24.2% |
-| 🔴 Poor (3-4) | 3 | 2.5% |
+| 🟢 Excellent (9-10) | 7 | 5.4% |
+| 🟡 Good (7-8) | 88 | 67.7% |
+| 🟠 Acceptable (5-6) | 31 | 23.8% |
+| 🔴 Poor (3-4) | 4 | 3.1% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

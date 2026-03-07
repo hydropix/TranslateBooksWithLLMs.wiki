@@ -12,8 +12,8 @@
 | **Average Score** | 🟠 6.9/10 |
 | **Accuracy** | 7.4/10 |
 | **Fluency** | 6.8/10 |
-| **Style** | 6.6/10 |
-| **Total Tests** | 120 |
+| **Style** | 6.5/10 |
+| **Total Tests** | 130 |
 | **Best Model** | [translategemma:27b](Model-translategemma-27b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -26,6 +26,7 @@
 | [translategemma:27b](Model-translategemma-27b) | 🟡 8.1 | 8.2 | 8.5 | 7.6 |
 | [ministral-3:14b](Model-ministral-3-14b) | 🟡 8.0 | 8.4 | 7.8 | 7.8 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 8.0 | 8.0 | 8.0 | 7.6 |
+| [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 8.0 | 8.6 | 7.8 | 7.4 |
 | [ministral-3](Model-ministral-3) | 🟡 7.8 | 8.0 | 7.6 | 7.2 |
 | [google/gemini-2.0-flash-001](Model-google-gemini-2-0-flash-001) | 🟡 7.8 | 8.4 | 7.6 | 7.6 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 7.8 | 8.0 | 7.6 | 7.6 |
@@ -45,11 +46,31 @@
 | [translategemma:4b](Model-translategemma-4b) | 🟠 5.8 | 6.6 | 6.0 | 5.4 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🟠 5.6 | 6.6 | 5.6 | 5.6 |
 | [gemma3:4b](Model-gemma3-4b) | 🟠 5.4 | 6.2 | 5.4 | 4.8 |
+| [qwen3.5:9b](Model-qwen3-5-9b) | 🟠 5.0 | 5.4 | 5.8 | 4.4 |
 | [llama3.2](Model-llama3-2) | 🔴 3.8 | 4.8 | 3.8 | 3.4 |
 
 ---
 
 ## Translation Examples
+
+### Pride and Prejudice (Jane Austen, 1813)
+
+**Model:** qwen3.5:35b
+**Score:** 🟢 10.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 
+
+**Translation (German):**
+> Es ist eine allseits anerkannte Wahrheit, dass ein lediger Mann im Besitz eines beträchtlichen Vermögens sich notwendigerweise auf der Suche nach einer Frau befinden muss. Mögen seine Gefühle und Ansichten bei seinem ersten Eintritt in die Nachbarschaft auch noch so wenig bekannt sein: Diese Wahrheit ist in den Köpfen der umliegenden Familien so fest verankert, dass man ihn als das rechtmäßige Eigentum irgendeiner ihrer Töchter betrachtet.
+
+**Evaluator Feedback:**
+> This is an exemplary translation that perfectly captures Austen's ironic tone and sophisticated syntax while maintaining natural, elegant German prose.
+
+</details>
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
@@ -89,25 +110,6 @@
 
 </details>
 
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
-
-**Model:** translategemma:27b
-**Score:** 🟢 9.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 
-
-**Translation (German):**
-> Das Atelier war erfüllt vom betörenden Duft der Rosen, und wenn der leichte Sommerwind zwischen den Bäumen des Gartens wehte, drang durch die offene Tür der schwere Duft der Fliederbüsche oder das zartere Aroma der rosafarben blühenden Weißdornhecken. Von der Ecke des Divans aus persischen Satteltüchern, auf dem er lag und, wie es seine Gewohnheit war, unzählige Zigaretten rauchte, konnte Lord Henry Wotton gerade noch das Schimmern der honigsüßen und honigfarbenen Blüten eines Goldregenbaums erk
-
-**Evaluator Feedback:**
-> The translation captures the aestheticism and sensory richness of Wilde's prose perfectly, though 'Satteltücher' is a slight deviation from the more specific 'saddle-bags' (Satteltaschen). The choice of 'Goldregenbaum' and 'Weißdornhecken' maintains the botanical precision and lyrical flow of the original.
-
-</details>
-
 
 ---
 
@@ -115,10 +117,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 4 | 3.3% |
-| 🟡 Good (7-8) | 77 | 64.2% |
-| 🟠 Acceptable (5-6) | 33 | 27.5% |
-| 🔴 Poor (3-4) | 5 | 4.2% |
+| 🟢 Excellent (9-10) | 6 | 4.6% |
+| 🟡 Good (7-8) | 81 | 62.3% |
+| 🟠 Acceptable (5-6) | 34 | 26.2% |
+| 🔴 Poor (3-4) | 8 | 6.2% |
 | ⚫ Failed (1-2) | 1 | 0.8% |
 
 ---

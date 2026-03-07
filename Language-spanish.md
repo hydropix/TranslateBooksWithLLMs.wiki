@@ -11,10 +11,10 @@
 |--------|-------|
 | **Average Score** | 🟡 7.4/10 |
 | **Accuracy** | 7.8/10 |
-| **Fluency** | 7.4/10 |
+| **Fluency** | 7.5/10 |
 | **Style** | 7.0/10 |
-| **Total Tests** | 120 |
-| **Best Model** | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) |
+| **Total Tests** | 130 |
+| **Best Model** | [qwen3.5:35b](Model-qwen3-5-35b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 8.6 | 8.8 | 8.8 | 8.2 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 8.4 | 8.6 | 8.2 | 7.8 |
 | [translategemma:27b](Model-translategemma-27b) | 🟡 8.2 | 8.4 | 8.6 | 7.8 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 8.2 | 8.6 | 8.2 | 8.2 |
@@ -44,6 +45,7 @@
 | [qwen3:14b](Model-qwen3-14b) | 🟠 6.8 | 7.2 | 7.0 | 6.4 |
 | [translategemma:4b](Model-translategemma-4b) | 🟠 6.8 | 7.0 | 7.2 | 5.8 |
 | [translategemma:4b-it-q4_K_M](Model-translategemma-4b-it-q4_k_m) | 🟠 6.8 | 6.8 | 7.2 | 5.8 |
+| [qwen3.5:9b](Model-qwen3-5-9b) | 🟠 6.4 | 6.6 | 6.6 | 5.8 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🟠 6.2 | 6.8 | 6.2 | 5.6 |
 | [llama3.2](Model-llama3-2) | 🟠 5.0 | 6.0 | 5.0 | 4.8 |
 
@@ -93,10 +95,10 @@
 
 </details>
 
-### Moby-Dick (Herman Melville, 1851)
+### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** translategemma:27b
-**Score:** 🟢 9.5/10
+**Model:** qwen3.5:9b
+**Score:** 🟢 10.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -105,10 +107,10 @@
 > 
 
 **Translation (Spanish):**
-> Llámame Ismael. Hace algunos años —no importa exactamente cuántos—, con poco o ningún dinero en el bolsillo y sin nada en particular que me interesara en tierra firme, pensé que navegaría un poco y exploraría la parte acuática del mundo. Es una forma que tengo de alejar la melancolía y regular la circulación. Cada vez que me siento sombrío; cada vez que hay un noviembre húmedo y lluvioso en mi alma, considero que es el momento de salir al mar lo antes posible.
+> Es una verdad universalmente reconocida que un hombre soltero en posesión de una buena fortuna debe estar deseando encontrar esposa. Sin embargo, tan poco conocidos como puedan ser los sentimientos o las opiniones de tal individuo al ingresar por primera vez en un vecindario, esta verdad está tan bien arraizada en la mente de las familias circundantes que se le considera como la propiedad legítima de una u otra de sus hijas.
 
 **Evaluator Feedback:**
-> The translation is exceptionally accurate and captures the narrative voice perfectly; the choice of 'melancolía' for 'spleen' is a culturally and historically appropriate equivalent.
+> This is an excellent, highly faithful translation that captures both the precise meaning and the sophisticated, ironic tone of Austen's original prose.
 
 </details>
 
@@ -119,11 +121,11 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 12 | 10.0% |
-| 🟡 Good (7-8) | 88 | 73.3% |
-| 🟠 Acceptable (5-6) | 17 | 14.2% |
-| 🔴 Poor (3-4) | 3 | 2.5% |
-| ⚫ Failed (1-2) | 0 | 0.0% |
+| 🟢 Excellent (9-10) | 16 | 12.3% |
+| 🟡 Good (7-8) | 92 | 70.8% |
+| 🟠 Acceptable (5-6) | 18 | 13.8% |
+| 🔴 Poor (3-4) | 3 | 2.3% |
+| ⚫ Failed (1-2) | 1 | 0.8% |
 
 ---
 

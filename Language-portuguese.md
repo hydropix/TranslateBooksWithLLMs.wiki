@@ -13,7 +13,7 @@
 | **Accuracy** | 7.8/10 |
 | **Fluency** | 7.3/10 |
 | **Style** | 6.9/10 |
-| **Total Tests** | 120 |
+| **Total Tests** | 130 |
 | **Best Model** | [translategemma:27b](Model-translategemma-27b) |
 | **Worst Model** | [llama3.2](Model-llama3-2) |
 
@@ -24,6 +24,7 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [translategemma:27b](Model-translategemma-27b) | 🟡 8.4 | 8.4 | 8.8 | 7.6 |
+| [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 8.4 | 8.6 | 8.6 | 8.0 |
 | [google/gemini-3-flash-preview](Model-google-gemini-3-flash-preview) | 🟡 8.0 | 8.4 | 7.8 | 7.8 |
 | [qwen3:30b-instruct](Model-qwen3-30b-instruct) | 🟡 7.8 | 8.6 | 7.8 | 7.6 |
 | [mistralai/mistral-medium-3.1](Model-mistralai-mistral-medium-3-1) | 🟡 7.8 | 7.8 | 7.8 | 7.4 |
@@ -43,6 +44,7 @@
 | [gemma3:4b](Model-gemma3-4b) | 🟠 6.6 | 7.4 | 6.6 | 6.4 |
 | [translategemma:4b](Model-translategemma-4b) | 🟠 6.6 | 6.8 | 6.8 | 5.8 |
 | [translategemma:4b-it-q4_K_M](Model-translategemma-4b-it-q4_k_m) | 🟠 6.6 | 7.0 | 7.0 | 5.6 |
+| [qwen3.5:9b](Model-qwen3-5-9b) | 🟠 6.6 | 7.4 | 6.8 | 6.6 |
 | [ministral-3](Model-ministral-3) | 🟠 6.4 | 7.4 | 6.4 | 6.2 |
 | [llama3.1:8b](Model-llama3-1-8b) | 🟠 6.4 | 6.8 | 6.4 | 6.0 |
 | [llama3.2](Model-llama3-2) | 🔴 4.8 | 5.8 | 4.8 | 4.6 |
@@ -119,10 +121,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 8 | 6.7% |
-| 🟡 Good (7-8) | 90 | 75.0% |
-| 🟠 Acceptable (5-6) | 19 | 15.8% |
-| 🔴 Poor (3-4) | 3 | 2.5% |
+| 🟢 Excellent (9-10) | 12 | 9.2% |
+| 🟡 Good (7-8) | 93 | 71.5% |
+| 🟠 Acceptable (5-6) | 22 | 16.9% |
+| 🔴 Poor (3-4) | 3 | 2.3% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---
