@@ -1,6 +1,6 @@
 # Translation Quality Benchmark
 
-**Last updated:** 2026-05-09 23:57
+**Last updated:** 2026-05-10 00:01
 
 This wiki contains translation quality benchmarks for various LLM models across 5 languages.
 
@@ -24,7 +24,10 @@ Overall performance across all tested languages:
 
 | Rank | Model | Avg Score | Accuracy | Fluency | Style | Languages | Obs | Verified |
 |------|-------|-----------|----------|---------|-------|-----------|-----|----------|
-| 1 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.7 | 8.5 | 8.7 | 8.0 | 45 | 45 | self-reported |
+| 1 | [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.4 | 8.9 | 8.8 | 8.4 | 45 | 45 | verified |
+| 2 | [gemma4:31b](Model-gemma4-31b) | 🟡 8.2 | 8.7 | 8.9 | 8.3 | 45 | 45 | self-reported |
+| 3 | [mistral-small-latest](Model-mistral-small-latest) | 🟡 8.1 | 8.5 | 8.8 | 8.3 | 45 | 45 | verified |
+| 4 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.7 | 8.5 | 8.7 | 8.0 | 45 | 45 | self-reported |
 
 ---
 
@@ -34,20 +37,20 @@ Best translation quality by target language:
 
 | Rank | Language | Native | Avg Score | Best Model | Tests | Obs | Verified |
 |------|----------|--------|-----------|------------|-------|-----|----------|
-| 1 | [English](Language-english) | English | 🟡 7.9 | gemma3:27b | 4 | 4 | self-reported |
-| 2 | [Spanish](Language-spanish) | Español | 🟡 7.8 | gemma3:27b | 10 | 10 | self-reported |
-| 3 | [French](Language-french) | Français | 🟡 7.7 | gemma3:27b | 10 | 10 | self-reported |
-| 4 | [Vietnamese](Language-vietnamese) | Tiếng Việt | 🟡 7.7 | gemma3:27b | 10 | 10 | self-reported |
-| 5 | [Chinese (Simplified)](Language-chinese-simplified) | 简体中文 | 🟡 7.4 | gemma3:27b | 11 | 11 | self-reported |
+| 1 | [Spanish](Language-spanish) | Español | 🟡 8.2 | gemini-3.1-flash-lite | 40 | 40 | mixed |
+| 2 | [French](Language-french) | Français | 🟡 8.2 | gemini-3.1-flash-lite | 40 | 40 | mixed |
+| 3 | [English](Language-english) | English | 🟡 8.2 | gemini-3.1-flash-lite | 16 | 16 | mixed |
+| 4 | [Vietnamese](Language-vietnamese) | Tiếng Việt | 🟡 8.0 | gemini-3.1-flash-lite | 40 | 40 | mixed |
+| 5 | [Chinese (Simplified)](Language-chinese-simplified) | 简体中文 | 🟡 7.9 | gemini-3.1-flash-lite | 44 | 44 | mixed |
 
 
 ---
 
 ## Quick Stats
 
-- **Total Models Tested:** 1
+- **Total Models Tested:** 4
 - **Total Languages:** 5
-- **Total Translations:** 45
+- **Total Translations:** 180
 - **Evaluator Model:** claude-opus-4-7-rubric-v1
 - **Source Language:** English
 
@@ -61,16 +64,16 @@ Best translation quality by target language:
 
 | Language | Avg Score | Best Model |
 |----------|-----------|------------|
-| [English](Language-english) | 🟡 7.9 | gemma3:27b |
-| [Spanish](Language-spanish) | 🟡 7.8 | gemma3:27b |
-| [French](Language-french) | 🟡 7.7 | gemma3:27b |
+| [Spanish](Language-spanish) | 🟡 8.2 | gemini-3.1-flash-lite |
+| [French](Language-french) | 🟡 8.2 | gemini-3.1-flash-lite |
+| [English](Language-english) | 🟡 8.2 | gemini-3.1-flash-lite |
 
 #### Asian Languages
 
 | Language | Avg Score | Best Model |
 |----------|-----------|------------|
-| [Vietnamese](Language-vietnamese) | 🟡 7.7 | gemma3:27b |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.4 | gemma3:27b |
+| [Vietnamese](Language-vietnamese) | 🟡 8.0 | gemini-3.1-flash-lite |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.9 | gemini-3.1-flash-lite |
 
 
 ---

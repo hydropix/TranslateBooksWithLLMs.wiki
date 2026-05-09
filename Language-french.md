@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.7/10 |
+| **Average Score** | 🟡 8.2/10 |
 | **Accuracy** | 8.7/10 |
-| **Fluency** | 8.7/10 |
-| **Style** | 8.1/10 |
-| **Total Tests** | 10 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Fluency** | 8.8/10 |
+| **Style** | 8.4/10 |
+| **Total Tests** | 40 |
+| **Best Model** | [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
 ---
@@ -23,6 +23,9 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.4 | 8.8 | 8.8 | 8.6 |
+| [mistral-small-latest](Model-mistral-small-latest) | 🟡 8.3 | 8.6 | 8.8 | 8.5 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 8.3 | 8.8 | 8.9 | 8.4 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.7 | 8.7 | 8.7 | 8.1 |
 
 ---
@@ -31,8 +34,8 @@
 
 ### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
-**Model:** gemma3:27b
-**Score:** 🟡 8.5/10
+**Model:** gemini-3.1-flash-lite
+**Score:** 🟡 8.7/10
 
 <details>
 <summary>View Translation</summary>
@@ -41,48 +44,48 @@
 > Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation (French):**
-> Or, avant l’avènement de la théorie de la relativité, on avait toujours tacitement supposé en physique que l’énoncé du temps avait une signification absolue, c’est-à-dire qu’il était indépendant de l’état de mouvement du référentiel. Mais nous venons de voir que cette supposition est incompatible avec la définition la plus naturelle de la simultanéité ; si nous abandonnons cette supposition, le conflit entre la loi de la propagation de la lumière dans le vide et le principe de relativité (dévelo
+> Avant l'avènement de la théorie de la relativité, il avait toujours été tacitement admis en physique que l'indication du temps possédait une signification absolue, c'est-à-dire qu'elle était indépendante de l'état de mouvement du corps de référence. Mais nous venons de voir que cette hypothèse est incompatible avec la définition la plus naturelle de la simultanéité ; si nous écartons cette hypothèse, alors le conflit entre la loi de propagation de la lumière dans le vide et le principe de relati
 
 **Evaluator Feedback:**
-> Excellent technical French; 'paragraphe VII' for 'Section VII' is a minor convention choice but acceptable in French academic writing.
+> Standard French physics register: 'tacitement admis', 'corps de référence', 'dans le vide'. Argument structure preserved with no logical drift.
 
 </details>
 
-### Moby-Dick (Herman Melville, 1851)
+### On the Origin of Species (Charles Darwin, 1859)
 
-**Model:** gemma3:27b
-**Score:** 🟡 8.5/10
+**Model:** gemini-3.1-flash-lite
+**Score:** 🟡 8.7/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation. Whenever I find myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul, I account it high time to get to sea as soon as I can.
+> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
 
 **Translation (French):**
-> Appelez-moi Ismaël. Il y a quelques années – peu importe précisément combien – n’ayant guère d’argent en poche et rien de particulièrement intéressant à me retenir sur terre, je me suis dit que j’irais naviguer un peu et découvrir la partie liquide du monde. C’est une façon que j’ai de chasser la mélancolie et de réguler ma circulation sanguine. Dès que je sens ma bouche s’assombrir, dès que novembre humide et pluvieux s’installe dans mon âme, je considère qu’il est grand temps de prendre la mer
+> Ce Résumé, que je publie maintenant, doit nécessairement être imparfait. Je ne peux ici donner les références et les autorités pour mes diverses affirmations ; et je dois compter sur le fait que le lecteur accordera quelque confiance à mon exactitude. Sans aucun doute, des erreurs se seront glissées, bien que j'espère avoir toujours été prudent en ne me fiant qu'à de bonnes autorités. Je ne peux ici donner que les conclusions générales auxquelles je suis parvenu, avec quelques faits pour illustr
 
 **Evaluator Feedback:**
-> Canonical French 'Appelez-moi Ismaël' opener; faithful rendering of physiognomic and mood imagery, mid-19th-c maritime register preserved.
+> Darwin's hedging fully preserved ('Sans aucun doute', 'j'espère', 'je dois compter'). Period scientific French reads naturally.
 
 </details>
 
-### Self-Reliance (Ralph Waldo Emerson, 1841)
+### Pride and Prejudice (Jane Austen, 1813)
 
-**Model:** gemma3:27b
-**Score:** 🟡 8.0/10
+**Model:** gemini-3.1-flash-lite
+**Score:** 🟡 8.7/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events. Great men have always done so, and confided themselves childlike to the genius of their age, betraying their perception that the absolutely trustworthy was seated at their heart, working through their hands, predominating in all their being.
+> It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
 
 **Translation (French):**
-> Aie confiance en toi : chaque cœur vibre à cette corde de fer. Accepte la place que la divine Providence t’a réservée, la société de tes contemporains, le concours des événements. Les grands hommes ont toujours agi ainsi, se confiant, comme des enfants, au génie de leur époque, trahissant la conviction que le véritable guide était en leur cœur, agissant par leurs mains, dominant toute leur existence.
+> C'est une vérité universellement reconnue qu'un célibataire pourvu d'une belle fortune doit avoir besoin d'une épouse. Si peu que l'on sache des sentiments ou des intentions d'un tel homme à son arrivée dans un voisinage, cette vérité est si bien ancrée dans l'esprit des familles environnantes qu'il est considéré comme la propriété légitime de l'une ou l'autre de leurs filles.
 
 **Evaluator Feedback:**
-> Elegant French; 'le concours des événements' is felicitous. 'Le véritable guide' is a slight gloss for 'the absolutely trustworthy'. (-0.3 accuracy)
+> Matches canonical published French translation of the Pride opening. Austen's irony intact via 'doit avoir besoin' and 'propriété légitime'.
 
 </details>
 
@@ -94,7 +97,7 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 10 | 100.0% |
+| 🟡 Good (7-8) | 40 | 100.0% |
 | 🟠 Acceptable (5-6) | 0 | 0.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
