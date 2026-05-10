@@ -1,6 +1,6 @@
 # Translation Quality Benchmark
 
-**Last updated:** 2026-05-10 12:59
+**Last updated:** 2026-05-10 13:30
 
 This wiki contains translation quality benchmarks for various LLM models across 23 languages.
 
@@ -33,25 +33,27 @@ Overall performance across all tested languages:
 
 ## Language Rankings (Top 15)
 
-Best translation quality by target language:
+Ranked by the **best model's** average overall on each target language.
+(Average across all models is too sensitive to forced dispersion under
+rubric §5 to be a fair comparator.)
 
-| Rank | Language | Native | Avg Score | Best Model | Tests | Obs | Verified |
-|------|----------|--------|-----------|------------|-------|-----|----------|
-| 1 | [Indonesian](Language-indonesian) | Bahasa Indonesia | 🟡 8.2 | gemma4:31b | 20 | 20 | self-reported |
-| 2 | [Danish](Language-danish) | Dansk | 🟡 8.2 | gemma3:27b | 20 | 20 | self-reported |
-| 3 | [Dutch](Language-dutch) | Nederlands | 🟡 8.1 | gemma4:31b | 20 | 20 | self-reported |
-| 4 | [Hindi](Language-hindi) | हिन्दी | 🟡 8.1 | gemma4:31b | 20 | 20 | self-reported |
-| 5 | [Swedish](Language-swedish) | Svenska | 🟡 8.0 | gemma3:27b | 20 | 20 | self-reported |
-| 6 | [Arabic](Language-arabic) | العربية | 🟡 8.0 | gemma4:31b | 20 | 20 | self-reported |
-| 7 | [Italian](Language-italian) | Italiano | 🟡 8.0 | gemma4:31b | 20 | 20 | self-reported |
-| 8 | [Korean](Language-korean) | 한국어 | 🟡 8.0 | gemma4:31b | 20 | 20 | self-reported |
-| 9 | [French](Language-french) | Français | 🟡 7.9 | gemini-3.1-flash-lite | 40 | 40 | mixed |
-| 10 | [Portuguese](Language-portuguese) | Português | 🟡 7.9 | gemma4:31b | 20 | 20 | self-reported |
-| 11 | [Thai](Language-thai) | ไทย | 🟡 7.9 | gemma4:31b | 20 | 20 | self-reported |
-| 12 | [Bengali](Language-bengali) | বাংলা | 🟡 7.9 | gemma4:31b | 20 | 20 | self-reported |
-| 13 | [Polish](Language-polish) | Polski | 🟡 7.9 | gemma4:31b | 20 | 20 | self-reported |
-| 14 | [Tamil](Language-tamil) | தமிழ் | 🟡 7.9 | gemma3:27b | 20 | 20 | self-reported |
-| 15 | [Russian](Language-russian) | Русский | 🟡 7.9 | gemma4:31b | 20 | 20 | self-reported |
+| Rank | Language | Native | Best Score | Best Model | Tests | Obs | Verified |
+|------|----------|--------|------------|------------|-------|-----|----------|
+| 1 | [English](Language-english) | English | 🟡 8.6 | gemini-3.1-flash-lite | 16 | 16 | mixed |
+| 2 | [Thai](Language-thai) | ไทย | 🟡 8.4 | gemma4:31b | 20 | 20 | self-reported |
+| 3 | [Portuguese](Language-portuguese) | Português | 🟡 8.3 | gemma4:31b | 20 | 20 | self-reported |
+| 4 | [Dutch](Language-dutch) | Nederlands | 🟡 8.3 | gemma4:31b | 20 | 20 | self-reported |
+| 5 | [Vietnamese](Language-vietnamese) | Tiếng Việt | 🟡 8.3 | gemini-3.1-flash-lite | 40 | 40 | mixed |
+| 6 | [Korean](Language-korean) | 한국어 | 🟡 8.3 | gemma4:31b | 20 | 20 | self-reported |
+| 7 | [Arabic](Language-arabic) | العربية | 🟡 8.3 | gemma4:31b | 20 | 20 | self-reported |
+| 8 | [Indonesian](Language-indonesian) | Bahasa Indonesia | 🟡 8.3 | gemma4:31b | 20 | 20 | self-reported |
+| 9 | [Bengali](Language-bengali) | বাংলা | 🟡 8.3 | gemma4:31b | 20 | 20 | self-reported |
+| 10 | [Japanese](Language-japanese) | 日本語 | 🟡 8.3 | gemma4:31b | 24 | 24 | self-reported |
+| 11 | [Spanish](Language-spanish) | Español | 🟡 8.3 | gemini-3.1-flash-lite | 40 | 40 | mixed |
+| 12 | [French](Language-french) | Français | 🟡 8.3 | gemini-3.1-flash-lite | 40 | 40 | mixed |
+| 13 | [Danish](Language-danish) | Dansk | 🟡 8.2 | gemma3:27b | 20 | 20 | self-reported |
+| 14 | [Chinese (Simplified)](Language-chinese-simplified) | 简体中文 | 🟡 8.2 | gemini-3.1-flash-lite | 44 | 44 | mixed |
+| 15 | [Russian](Language-russian) | Русский | 🟡 8.2 | gemma4:31b | 20 | 20 | self-reported |
 
 [View all 23 languages...](All-Languages)
 
@@ -71,48 +73,48 @@ Best translation quality by target language:
 
 ### By Language Category
 
-#### Asian Languages
-
-| Language | Avg Score | Best Model |
-|----------|-----------|------------|
-| [Indonesian](Language-indonesian) | 🟡 8.2 | gemma4:31b |
-| [Hindi](Language-hindi) | 🟡 8.1 | gemma4:31b |
-| [Korean](Language-korean) | 🟡 8.0 | gemma4:31b |
-| [Thai](Language-thai) | 🟡 7.9 | gemma4:31b |
-| [Bengali](Language-bengali) | 🟡 7.9 | gemma4:31b |
-| [Tamil](Language-tamil) | 🟡 7.9 | gemma3:27b |
-| [Vietnamese](Language-vietnamese) | 🟡 7.8 | gemini-3.1-flash-lite |
-| [Japanese](Language-japanese) | 🟡 7.8 | gemma4:31b |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.7 | gemini-3.1-flash-lite |
-
 #### European Major Languages
 
-| Language | Avg Score | Best Model |
-|----------|-----------|------------|
+| Language | Best Score | Best Model |
+|----------|------------|------------|
+| [English](Language-english) | 🟡 8.6 | gemini-3.1-flash-lite |
+| [Portuguese](Language-portuguese) | 🟡 8.3 | gemma4:31b |
+| [Dutch](Language-dutch) | 🟡 8.3 | gemma4:31b |
+| [Spanish](Language-spanish) | 🟡 8.3 | gemini-3.1-flash-lite |
+| [French](Language-french) | 🟡 8.3 | gemini-3.1-flash-lite |
 | [Danish](Language-danish) | 🟡 8.2 | gemma3:27b |
-| [Dutch](Language-dutch) | 🟡 8.1 | gemma4:31b |
-| [Swedish](Language-swedish) | 🟡 8.0 | gemma3:27b |
-| [Italian](Language-italian) | 🟡 8.0 | gemma4:31b |
-| [French](Language-french) | 🟡 7.9 | gemini-3.1-flash-lite |
-| [Portuguese](Language-portuguese) | 🟡 7.9 | gemma4:31b |
-| [Polish](Language-polish) | 🟡 7.9 | gemma4:31b |
-| [German](Language-german) | 🟡 7.9 | gemma4:31b |
-| [Spanish](Language-spanish) | 🟡 7.8 | gemini-3.1-flash-lite |
-| [English](Language-english) | 🟡 7.8 | gemini-3.1-flash-lite |
-| [Greek](Language-greek) | 🟠 7.0 | gemma3:27b |
+| [Polish](Language-polish) | 🟡 8.2 | gemma4:31b |
+| [Italian](Language-italian) | 🟡 8.1 | gemma4:31b |
+| [Swedish](Language-swedish) | 🟡 8.1 | gemma3:27b |
+| [German](Language-german) | 🟡 8.0 | gemma4:31b |
+| [Greek](Language-greek) | 🟡 7.7 | gemma3:27b |
+
+#### Asian Languages
+
+| Language | Best Score | Best Model |
+|----------|------------|------------|
+| [Thai](Language-thai) | 🟡 8.4 | gemma4:31b |
+| [Vietnamese](Language-vietnamese) | 🟡 8.3 | gemini-3.1-flash-lite |
+| [Korean](Language-korean) | 🟡 8.3 | gemma4:31b |
+| [Indonesian](Language-indonesian) | 🟡 8.3 | gemma4:31b |
+| [Bengali](Language-bengali) | 🟡 8.3 | gemma4:31b |
+| [Japanese](Language-japanese) | 🟡 8.3 | gemma4:31b |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.2 | gemini-3.1-flash-lite |
+| [Hindi](Language-hindi) | 🟡 8.2 | gemma4:31b |
+| [Tamil](Language-tamil) | 🟡 8.0 | gemma3:27b |
 
 #### Semitic Languages
 
-| Language | Avg Score | Best Model |
-|----------|-----------|------------|
-| [Arabic](Language-arabic) | 🟡 8.0 | gemma4:31b |
+| Language | Best Score | Best Model |
+|----------|------------|------------|
+| [Arabic](Language-arabic) | 🟡 8.3 | gemma4:31b |
 | [Hebrew](Language-hebrew) | 🟡 7.8 | gemma4:31b |
 
 #### Cyrillic Languages
 
-| Language | Avg Score | Best Model |
-|----------|-----------|------------|
-| [Russian](Language-russian) | 🟡 7.9 | gemma4:31b |
+| Language | Best Score | Best Model |
+|----------|------------|------------|
+| [Russian](Language-russian) | 🟡 8.2 | gemma4:31b |
 
 
 ---
