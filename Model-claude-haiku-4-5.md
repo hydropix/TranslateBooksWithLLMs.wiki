@@ -28,7 +28,7 @@
 | 1 | [English](Language-english) | 🟡 8.7 | 8.9 | 9.0 | 8.8 |
 | 2 | [French](Language-french) | 🟡 8.4 | 8.8 | 8.8 | 8.6 |
 | 3 | [Spanish](Language-spanish) | 🟡 8.2 | 8.8 | 8.8 | 8.3 |
-| 4 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.1 | 8.8 | 8.9 | 8.0 |
+| 4 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.0 | 8.8 | 8.9 | 8.0 |
 | 5 | [Vietnamese](Language-vietnamese) | 🟡 7.8 | 8.7 | 8.7 | 7.9 |
 
 
@@ -44,13 +44,13 @@
 | [French](Language-french) | 🟡 8.4 | 8.8 | 8.8 | 8.6 |
 | [Spanish](Language-spanish) | 🟡 8.2 | 8.8 | 8.8 | 8.3 |
 
-**Category Average:** 🟡 8.5
+**Category Average:** 🟡 8.4
 
 ### Asian Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.1 | 8.8 | 8.9 | 8.0 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.0 | 8.8 | 8.9 | 8.0 |
 | [Vietnamese](Language-vietnamese) | 🟡 7.8 | 8.7 | 8.7 | 7.9 |
 
 **Category Average:** 🟡 7.9
@@ -80,19 +80,19 @@
 
 ### Worst Translation
 
-**Vietnamese** - The Picture of Dorian Gray
-**Score:** 🟡 7.0/10
+**Vietnamese** - Pride and Prejudice
+**Score:** 🟠 6.9/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original:**
-> The studio was filled with the rich odour of roses, and when the light summer wind stirred amidst the trees of the garden, there came through the open door the heavy scent of the lilac, or the more delicate perfume of the pink-flowering thorn. From the corner of the divan of Persian saddle-bags on which he was lying, smoking, as was his custom, innumerable cigarettes, Lord Henry Wotton could just catch the gleam of the honey-sweet and honey-coloured blossoms of a laburnum.
+> It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
 
 **Translation:**
-> Xưởng họa được tràn ngập mùi hương nồng nàn của hoa hồng, và khi làn gió hè nhẹ nhàng lay động giữa những cây cối trong vườn, có mùi nặng nề của hoa tử đinh hương hoặc hương thơm tinh tế hơn của cây gai hoa hồng thoảt qua cánh cửa mở. Từ góc chiếc ghế dài với những chiếc yên ngựa Ba Tư mà ông đang nằm trên đó, hút thuốc lá như thói quen của mình, vô số điếu thuốc, Lord Henry Wotton vừa có thể bắt được ánh sáng của những bông hoa màu vàng mật ong và có mùi hương như mật ong của cây laburnum.
+> Đó là một sự thật được công nhân rộng rãi, rằng một người đàn ông độc thân sở hữu một tài sản lớn, chắc chắn phải tìm kiếm một người vợ. Dù những cảm xúc hay quan điểm của người đàn ông như vậy có ít được biết đến khi lần đầu tiên anh ta bước vào một vùng lân cận nào đó, nhưng sự thật này đã được ghi sâu trong tâm trí của các gia đình xung quanh đến mức anh ta được coi là tài sản chính đáng của một trong những cô con gái của họ.
 
-**Feedback:** Notable failures: 'laburnum' left untranslated in Vietnamese target (−1.5 acc untranslated source word); 'yên ngựa Ba Tư' (=saddles) drifts from 'saddle-bags' (−0.5 acc); 'thoảt qua' is typo for 'thoảng qua' (−0.5 fluency). Botanical/material precision lost.
+**Feedback:** Critical typo: 'được công nhân rộng rãi' uses 'công nhân' (=worker) instead of 'công nhận' (=acknowledged) — wrong-word substitution that distorts the famous opener (−1.0 acc, −1.0 fluency). Austen's irony partially flattened (−2.5 style).
 
 </details>
 
@@ -103,8 +103,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 10 | 22.2% |
-| 🟡 Good (7-8) | 35 | 77.8% |
-| 🟠 Acceptable (5-6) | 0 | 0.0% |
+| 🟡 Good (7-8) | 34 | 75.6% |
+| 🟠 Acceptable (5-6) | 1 | 2.2% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

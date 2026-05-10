@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.7/10 |
+| **Average Score** | 🟡 7.5/10 |
 | **Accuracy** | 8.6/10 |
-| **Fluency** | 8.9/10 |
-| **Style** | 8.2/10 |
-| **Total Tests** | 60 |
+| **Fluency** | 8.7/10 |
+| **Style** | 8.1/10 |
+| **Total Tests** | 70 |
 | **Best Model** | [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
@@ -23,12 +23,13 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.2 | 8.7 | 8.9 | 8.4 |
-| [mistral-small-latest](Model-mistral-small-latest) | 🟡 7.9 | 8.3 | 8.8 | 8.2 |
+| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.1 | 8.7 | 8.9 | 8.4 |
+| [mistral-small-latest](Model-mistral-small-latest) | 🟡 7.8 | 8.3 | 8.8 | 8.2 |
 | [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 7.8 | 8.9 | 9.2 | 8.4 |
 | [claude-haiku-4.5](Model-claude-haiku-4-5) | 🟡 7.8 | 8.7 | 8.7 | 7.9 |
-| [gemma4:31b](Model-gemma4-31b) | 🟡 7.4 | 8.6 | 9.0 | 8.2 |
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.0 | 8.6 | 8.9 | 8.1 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 7.2 | 8.6 | 9.0 | 8.2 |
+| [gemma4:e2b](Model-gemma4-e2b) | 🟡 7.2 | 8.2 | 7.7 | 7.2 |
+| [gemma3:27b](Model-gemma3-27b) | 🟠 6.8 | 8.6 | 8.9 | 8.1 |
 
 ---
 
@@ -103,8 +104,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 55 | 91.7% |
-| 🟠 Acceptable (5-6) | 5 | 8.3% |
+| 🟡 Good (7-8) | 55 | 78.6% |
+| 🟠 Acceptable (5-6) | 15 | 21.4% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

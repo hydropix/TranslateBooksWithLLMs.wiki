@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.0/10 |
-| **Accuracy** | 8.7/10 |
-| **Fluency** | 9.1/10 |
-| **Style** | 8.5/10 |
-| **Total Tests** | 24 |
+| **Average Score** | 🟡 7.7/10 |
+| **Accuracy** | 8.3/10 |
+| **Fluency** | 8.8/10 |
+| **Style** | 8.1/10 |
+| **Total Tests** | 28 |
 | **Best Model** | [claude-haiku-4.5](Model-claude-haiku-4-5) |
-| **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Worst Model** | [gemma4:e2b](Model-gemma4-e2b) |
 
 ---
 
@@ -29,6 +29,7 @@
 | [gemma4:31b](Model-gemma4-31b) | 🟡 7.8 | 8.6 | 9.0 | 8.4 |
 | [mistral-small-latest](Model-mistral-small-latest) | 🟡 7.5 | 7.9 | 8.9 | 8.1 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.2 | 8.3 | 9.0 | 8.2 |
+| [gemma4:e2b](Model-gemma4-e2b) | 🟠 6.2 | 6.1 | 7.4 | 6.1 |
 
 ---
 
@@ -98,10 +99,10 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 3 | 12.5% |
-| 🟡 Good (7-8) | 19 | 79.2% |
-| 🟠 Acceptable (5-6) | 2 | 8.3% |
-| 🔴 Poor (3-4) | 0 | 0.0% |
+| 🟢 Excellent (9-10) | 3 | 10.7% |
+| 🟡 Good (7-8) | 22 | 78.6% |
+| 🟠 Acceptable (5-6) | 2 | 7.1% |
+| 🔴 Poor (3-4) | 1 | 3.6% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

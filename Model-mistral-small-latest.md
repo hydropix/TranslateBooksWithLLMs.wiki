@@ -8,13 +8,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.9/10 |
+| **Average Score** | 🟡 7.8/10 |
 | **Accuracy** | 8.5/10 |
 | **Fluency** | 8.8/10 |
 | **Style** | 8.3/10 |
 | **Languages Tested** | 5 |
 | **Total Translations** | 45 |
-| **Best Language** | [French](Language-french) (8.1) |
+| **Best Language** | [French](Language-french) (8.0) |
 | **Worst Language** | [English](Language-english) (7.5) |
 
 ---
@@ -25,10 +25,10 @@
 
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
-| 1 | [French](Language-french) | 🟡 8.1 | 8.6 | 8.8 | 8.5 |
+| 1 | [French](Language-french) | 🟡 8.0 | 8.6 | 8.8 | 8.5 |
 | 2 | [Spanish](Language-spanish) | 🟡 7.9 | 8.8 | 8.8 | 8.3 |
-| 3 | [Vietnamese](Language-vietnamese) | 🟡 7.9 | 8.3 | 8.8 | 8.2 |
-| 4 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.7 | 8.5 | 8.7 | 8.0 |
+| 3 | [Vietnamese](Language-vietnamese) | 🟡 7.8 | 8.3 | 8.8 | 8.2 |
+| 4 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.6 | 8.5 | 8.7 | 8.0 |
 | 5 | [English](Language-english) | 🟡 7.5 | 7.9 | 8.9 | 8.1 |
 
 
@@ -40,7 +40,7 @@
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [French](Language-french) | 🟡 8.1 | 8.6 | 8.8 | 8.5 |
+| [French](Language-french) | 🟡 8.0 | 8.6 | 8.8 | 8.5 |
 | [Spanish](Language-spanish) | 🟡 7.9 | 8.8 | 8.8 | 8.3 |
 | [English](Language-english) | 🟡 7.5 | 7.9 | 8.9 | 8.1 |
 
@@ -50,10 +50,10 @@
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Vietnamese](Language-vietnamese) | 🟡 7.9 | 8.3 | 8.8 | 8.2 |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.7 | 8.5 | 8.7 | 8.0 |
+| [Vietnamese](Language-vietnamese) | 🟡 7.8 | 8.3 | 8.8 | 8.2 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.6 | 8.5 | 8.7 | 8.0 |
 
-**Category Average:** 🟡 7.8
+**Category Average:** 🟡 7.7
 
 
 ---

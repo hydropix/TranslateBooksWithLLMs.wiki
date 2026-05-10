@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.8/10 |
+| **Average Score** | 🟡 7.7/10 |
 | **Accuracy** | 8.9/10 |
 | **Fluency** | 9.1/10 |
 | **Style** | 8.4/10 |
 | **Languages Tested** | 5 |
 | **Total Translations** | 45 |
 | **Best Language** | [English](Language-english) (8.2) |
-| **Worst Language** | [Chinese (Simplified)](Language-chinese-simplified) (7.7) |
+| **Worst Language** | [Chinese (Simplified)](Language-chinese-simplified) (7.6) |
 
 ---
 
@@ -27,9 +27,9 @@
 |------|----------|---------|----------|---------|-------|
 | 1 | [English](Language-english) | 🟡 8.2 | 9.3 | 9.5 | 8.6 |
 | 2 | [Vietnamese](Language-vietnamese) | 🟡 7.8 | 8.9 | 9.2 | 8.4 |
-| 3 | [French](Language-french) | 🟡 7.8 | 9.0 | 8.8 | 8.3 |
-| 4 | [Spanish](Language-spanish) | 🟡 7.8 | 8.9 | 9.1 | 8.2 |
-| 5 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.7 | 8.9 | 9.0 | 8.4 |
+| 3 | [French](Language-french) | 🟡 7.7 | 9.0 | 8.8 | 8.3 |
+| 4 | [Spanish](Language-spanish) | 🟡 7.7 | 8.9 | 9.1 | 8.2 |
+| 5 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.6 | 8.9 | 9.0 | 8.4 |
 
 
 ---
@@ -41,19 +41,19 @@
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
 | [English](Language-english) | 🟡 8.2 | 9.3 | 9.5 | 8.6 |
-| [French](Language-french) | 🟡 7.8 | 9.0 | 8.8 | 8.3 |
-| [Spanish](Language-spanish) | 🟡 7.8 | 8.9 | 9.1 | 8.2 |
+| [French](Language-french) | 🟡 7.7 | 9.0 | 8.8 | 8.3 |
+| [Spanish](Language-spanish) | 🟡 7.7 | 8.9 | 9.1 | 8.2 |
 
-**Category Average:** 🟡 7.9
+**Category Average:** 🟡 7.8
 
 ### Asian Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
 | [Vietnamese](Language-vietnamese) | 🟡 7.8 | 8.9 | 9.2 | 8.4 |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.7 | 8.9 | 9.0 | 8.4 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.6 | 8.9 | 9.0 | 8.4 |
 
-**Category Average:** 🟡 7.8
+**Category Average:** 🟡 7.7
 
 
 ---
@@ -103,8 +103,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 39 | 86.7% |
-| 🟠 Acceptable (5-6) | 6 | 13.3% |
+| 🟡 Good (7-8) | 38 | 84.4% |
+| 🟠 Acceptable (5-6) | 7 | 15.6% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
