@@ -13,8 +13,8 @@
 | **Accuracy** | 8.6/10 |
 | **Fluency** | 8.8/10 |
 | **Style** | 8.1/10 |
-| **Total Tests** | 55 |
-| **Best Model** | [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) |
+| **Total Tests** | 66 |
+| **Best Model** | [claude-haiku-4.5](Model-claude-haiku-4-5) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
 ---
@@ -23,15 +23,35 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.1 | 8.9 | 8.8 | 8.3 |
-| [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 7.8 | 8.9 | 9.0 | 8.4 |
-| [mistral-small-latest](Model-mistral-small-latest) | 🟡 7.8 | 8.5 | 8.7 | 8.0 |
-| [gemma4:31b](Model-gemma4-31b) | 🟡 7.7 | 8.6 | 9.0 | 8.1 |
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.1 | 8.2 | 8.5 | 7.8 |
+| [claude-haiku-4.5](Model-claude-haiku-4-5) | 🟡 8.1 | 8.8 | 8.9 | 8.0 |
+| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.0 | 8.9 | 8.8 | 8.3 |
+| [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 7.7 | 8.9 | 9.0 | 8.4 |
+| [mistral-small-latest](Model-mistral-small-latest) | 🟡 7.7 | 8.5 | 8.7 | 8.0 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 7.6 | 8.6 | 9.0 | 8.1 |
+| [gemma3:27b](Model-gemma3-27b) | 🟠 6.9 | 8.2 | 8.5 | 7.8 |
 
 ---
 
 ## Translation Examples
+
+### こころ (夏目漱石, 1914)
+
+**Model:** claude-haiku-4.5
+**Score:** 🟢 9.0/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> 私はその人を常に先生と呼んでいた。だからここでもただ先生と書くだけで本名は打ち明けない。これは世間を憚る遠慮というよりも、その方が私にとって自然だからである。私はその人の記憶を呼び起すごとに、すぐ「先生」といいたくなる。筆を執っても心持は同じ事である。よそよそしい頭文字などはとても使う気にならない。
+
+**Translation (Chinese (Simplified)):**
+> 我一直都称那个人为先生。因此即使在这里，我也只是写"先生"，并不透露他的真名。这与其说是出于对世人的顾虑，不如说是因为这样对我来说更加自然。每当我回忆起那个人时，就会不由自主地想说"先生"。即便提笔写作，我的心情也是一样的。我实在没有心思去使用那些生疏的首字母缩写。
+
+**Evaluator Feedback:**
+> Elegant Sōseki in Mandarin: '与其说是出于对世人的顾虑，不如说是因为这样对我来说更加自然' captures 世間を憚る遠慮 nuance; '提笔写作，我的心情也是一样的' for 心持は同じ事である natural. Reflective register intact.
+
+</details>
 
 ### こころ (夏目漱石, 1914)
 
@@ -71,25 +91,6 @@
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
-
-**Model:** gemini-3.1-flash-lite
-**Score:** 🟡 8.6/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
-
-**Translation (Chinese (Simplified)):**
-> 凡是有钱的单身汉，总想娶位太太，这已经成了一条举世公认的真理。这样的单身汉，每逢新搬到一个地方，四邻八舍的人家尽管对他的一概心思或看法一无所知，却往往把这条真理奉为圭臬，因此，他一出现，就被视为当地某位女儿理所当然的囊中之物。
-
-**Evaluator Feedback:**
-> Famous opening rendered with Austen's irony intact ('囊中之物' is a vivid match for 'rightful property'). 'First entering a neighbourhood' compressed to '一出现' loses some specificity. −0.3 acc.
-
-</details>
-
 
 ---
 
@@ -97,9 +98,9 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 48 | 87.3% |
-| 🟠 Acceptable (5-6) | 7 | 12.7% |
+| 🟢 Excellent (9-10) | 1 | 1.5% |
+| 🟡 Good (7-8) | 57 | 86.4% |
+| 🟠 Acceptable (5-6) | 8 | 12.1% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

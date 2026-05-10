@@ -26,9 +26,9 @@
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
 | 1 | [French](Language-french) | 🟡 8.1 | 8.6 | 8.8 | 8.5 |
-| 2 | [Vietnamese](Language-vietnamese) | 🟡 8.0 | 8.3 | 8.8 | 8.2 |
-| 3 | [Spanish](Language-spanish) | 🟡 8.0 | 8.8 | 8.8 | 8.3 |
-| 4 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.8 | 8.5 | 8.7 | 8.0 |
+| 2 | [Spanish](Language-spanish) | 🟡 7.9 | 8.8 | 8.8 | 8.3 |
+| 3 | [Vietnamese](Language-vietnamese) | 🟡 7.9 | 8.3 | 8.8 | 8.2 |
+| 4 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.7 | 8.5 | 8.7 | 8.0 |
 | 5 | [English](Language-english) | 🟡 7.5 | 7.9 | 8.9 | 8.1 |
 
 
@@ -41,19 +41,19 @@
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
 | [French](Language-french) | 🟡 8.1 | 8.6 | 8.8 | 8.5 |
-| [Spanish](Language-spanish) | 🟡 8.0 | 8.8 | 8.8 | 8.3 |
+| [Spanish](Language-spanish) | 🟡 7.9 | 8.8 | 8.8 | 8.3 |
 | [English](Language-english) | 🟡 7.5 | 7.9 | 8.9 | 8.1 |
 
-**Category Average:** 🟡 7.9
+**Category Average:** 🟡 7.8
 
 ### Asian Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Vietnamese](Language-vietnamese) | 🟡 8.0 | 8.3 | 8.8 | 8.2 |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.8 | 8.5 | 8.7 | 8.0 |
+| [Vietnamese](Language-vietnamese) | 🟡 7.9 | 8.3 | 8.8 | 8.2 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.7 | 8.5 | 8.7 | 8.0 |
 
-**Category Average:** 🟡 7.9
+**Category Average:** 🟡 7.8
 
 
 ---
@@ -103,8 +103,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 43 | 95.6% |
-| 🟠 Acceptable (5-6) | 2 | 4.4% |
+| 🟡 Good (7-8) | 41 | 91.1% |
+| 🟠 Acceptable (5-6) | 4 | 8.9% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

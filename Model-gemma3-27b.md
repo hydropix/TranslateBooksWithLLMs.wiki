@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.7/10 |
+| **Average Score** | 🟡 7.6/10 |
 | **Accuracy** | 8.1/10 |
 | **Fluency** | 8.3/10 |
 | **Style** | 8.0/10 |
 | **Languages Tested** | 23 |
 | **Total Translations** | 227 |
 | **Best Language** | [Danish](Language-danish) (8.2) |
-| **Worst Language** | [Chinese (Simplified)](Language-chinese-simplified) (7.1) |
+| **Worst Language** | [Chinese (Simplified)](Language-chinese-simplified) (6.9) |
 
 ---
 
@@ -58,12 +58,12 @@
 | 15 | [Bengali](Language-bengali) | 🟡 7.5 | 8.0 | 7.8 | 7.8 |
 | 16 | [Portuguese](Language-portuguese) | 🟡 7.5 | 8.0 | 7.8 | 7.7 |
 | 17 | [Thai](Language-thai) | 🟡 7.4 | 7.7 | 8.3 | 7.9 |
-| 18 | [French](Language-french) | 🟡 7.4 | 8.7 | 8.7 | 8.1 |
-| 19 | [Japanese](Language-japanese) | 🟡 7.3 | 7.5 | 8.0 | 7.7 |
-| 20 | [Vietnamese](Language-vietnamese) | 🟡 7.2 | 8.6 | 8.9 | 8.1 |
-| 21 | [English](Language-english) | 🟡 7.2 | 8.3 | 9.0 | 8.2 |
-| 22 | [Spanish](Language-spanish) | 🟡 7.2 | 8.7 | 8.7 | 8.0 |
-| 23 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.1 | 8.2 | 8.5 | 7.8 |
+| 18 | [Japanese](Language-japanese) | 🟡 7.3 | 7.5 | 8.0 | 7.7 |
+| 19 | [French](Language-french) | 🟡 7.2 | 8.7 | 8.7 | 8.1 |
+| 20 | [English](Language-english) | 🟡 7.2 | 8.3 | 9.0 | 8.2 |
+| 21 | [Spanish](Language-spanish) | 🟡 7.1 | 8.7 | 8.7 | 8.0 |
+| 22 | [Vietnamese](Language-vietnamese) | 🟡 7.0 | 8.6 | 8.9 | 8.1 |
+| 23 | [Chinese (Simplified)](Language-chinese-simplified) | 🟠 6.9 | 8.2 | 8.5 | 7.8 |
 
 </details>
 
@@ -83,9 +83,9 @@
 | [Greek](Language-greek) | 🟡 7.7 | 7.9 | 8.2 | 7.8 |
 | [Polish](Language-polish) | 🟡 7.7 | 7.9 | 8.0 | 7.7 |
 | [Portuguese](Language-portuguese) | 🟡 7.5 | 8.0 | 7.8 | 7.7 |
-| [French](Language-french) | 🟡 7.4 | 8.7 | 8.7 | 8.1 |
+| [French](Language-french) | 🟡 7.2 | 8.7 | 8.7 | 8.1 |
 | [English](Language-english) | 🟡 7.2 | 8.3 | 9.0 | 8.2 |
-| [Spanish](Language-spanish) | 🟡 7.2 | 8.7 | 8.7 | 8.0 |
+| [Spanish](Language-spanish) | 🟡 7.1 | 8.7 | 8.7 | 8.0 |
 
 **Category Average:** 🟡 7.7
 
@@ -100,8 +100,8 @@
 | [Bengali](Language-bengali) | 🟡 7.5 | 8.0 | 7.8 | 7.8 |
 | [Thai](Language-thai) | 🟡 7.4 | 7.7 | 8.3 | 7.9 |
 | [Japanese](Language-japanese) | 🟡 7.3 | 7.5 | 8.0 | 7.7 |
-| [Vietnamese](Language-vietnamese) | 🟡 7.2 | 8.6 | 8.9 | 8.1 |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.1 | 8.2 | 8.5 | 7.8 |
+| [Vietnamese](Language-vietnamese) | 🟡 7.0 | 8.6 | 8.9 | 8.1 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟠 6.9 | 8.2 | 8.5 | 7.8 |
 
 **Category Average:** 🟡 7.6
 
@@ -170,8 +170,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 203 | 89.4% |
-| 🟠 Acceptable (5-6) | 24 | 10.6% |
+| 🟡 Good (7-8) | 201 | 88.5% |
+| 🟠 Acceptable (5-6) | 26 | 11.5% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

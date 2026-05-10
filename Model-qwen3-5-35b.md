@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.9/10 |
+| **Average Score** | 🟡 7.8/10 |
 | **Accuracy** | 8.9/10 |
 | **Fluency** | 9.1/10 |
 | **Style** | 8.4/10 |
 | **Languages Tested** | 5 |
 | **Total Translations** | 45 |
 | **Best Language** | [English](Language-english) (8.2) |
-| **Worst Language** | [Spanish](Language-spanish) (7.8) |
+| **Worst Language** | [Chinese (Simplified)](Language-chinese-simplified) (7.7) |
 
 ---
 
@@ -26,10 +26,10 @@
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
 | 1 | [English](Language-english) | 🟡 8.2 | 9.3 | 9.5 | 8.6 |
-| 2 | [Vietnamese](Language-vietnamese) | 🟡 7.9 | 8.9 | 9.2 | 8.4 |
-| 3 | [French](Language-french) | 🟡 7.9 | 9.0 | 8.8 | 8.3 |
-| 4 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.8 | 8.9 | 9.0 | 8.4 |
-| 5 | [Spanish](Language-spanish) | 🟡 7.8 | 8.9 | 9.1 | 8.2 |
+| 2 | [Vietnamese](Language-vietnamese) | 🟡 7.8 | 8.9 | 9.2 | 8.4 |
+| 3 | [French](Language-french) | 🟡 7.8 | 9.0 | 8.8 | 8.3 |
+| 4 | [Spanish](Language-spanish) | 🟡 7.8 | 8.9 | 9.1 | 8.2 |
+| 5 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.7 | 8.9 | 9.0 | 8.4 |
 
 
 ---
@@ -41,19 +41,19 @@
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
 | [English](Language-english) | 🟡 8.2 | 9.3 | 9.5 | 8.6 |
-| [French](Language-french) | 🟡 7.9 | 9.0 | 8.8 | 8.3 |
+| [French](Language-french) | 🟡 7.8 | 9.0 | 8.8 | 8.3 |
 | [Spanish](Language-spanish) | 🟡 7.8 | 8.9 | 9.1 | 8.2 |
 
-**Category Average:** 🟡 8.0
+**Category Average:** 🟡 7.9
 
 ### Asian Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Vietnamese](Language-vietnamese) | 🟡 7.9 | 8.9 | 9.2 | 8.4 |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.8 | 8.9 | 9.0 | 8.4 |
+| [Vietnamese](Language-vietnamese) | 🟡 7.8 | 8.9 | 9.2 | 8.4 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.7 | 8.9 | 9.0 | 8.4 |
 
-**Category Average:** 🟡 7.9
+**Category Average:** 🟡 7.8
 
 
 ---
@@ -62,8 +62,8 @@
 
 ### Best Translation
 
-**French** - Relativity: The Special and General Theory
-**Score:** 🟡 8.8/10
+**Spanish** - Relativity: The Special and General Theory
+**Score:** 🟡 8.7/10
 
 <details>
 <summary>View Translation</summary>
@@ -72,9 +72,9 @@
 > Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation:**
-> Avant l'avènement de la théorie de la relativité, on avait toujours tacitement admis en physique que l'énoncé du temps avait une signification absolue, c'est-à-dire qu'il était indépendant de l'état de mouvement du corps de référence. Mais nous venons de voir que cette hypothèse est incompatible avec la définition la plus naturelle de la simultanéité ; si nous rejetons cette hypothèse, alors le conflit entre la loi de la propagation de la lumière dans le vide et le principe de relativité (dévelo
+> Antes de la llegada de la teoría de la relatividad, en física se había dado por supuesta tácitamente la afirmación de que el tiempo tenía un significado absoluto, es decir, que era independiente del estado de movimiento del cuerpo de referencia. Pero acabamos de ver que esta suposición es incompatible con la definición más natural de simultaneidad; si descartamos tal suposición, la contradicción entre la ley de propagación de la luz en el vacío y el principio de relatividad (desarrollado en la S
 
-**Feedback:** Excellent French; 'tacitement admis', 'dans le vide', 'simultanéité' all conventionally correct; logical connectors flow naturally. Cleanest output of the run.
+**Feedback:** Clean Spanish technical prose; 'in vacuo' → 'en el vacío' correct; tacitamente, simultaneidad, ley de propagación all idiomatic. Best of qwen3.5's en→es batch.
 
 </details>
 
