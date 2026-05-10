@@ -9,7 +9,7 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.0/10 |
+| **Average Score** | 🟡 7.8/10 |
 | **Accuracy** | 8.5/10 |
 | **Fluency** | 8.9/10 |
 | **Style** | 8.2/10 |
@@ -23,33 +23,14 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.4 | 8.7 | 8.9 | 8.4 |
+| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.3 | 8.7 | 8.9 | 8.4 |
 | [mistral-small-latest](Model-mistral-small-latest) | 🟡 8.1 | 8.3 | 8.8 | 8.2 |
-| [gemma4:31b](Model-gemma4-31b) | 🟡 8.0 | 8.6 | 9.0 | 8.2 |
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.7 | 8.6 | 8.9 | 8.1 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 7.6 | 8.6 | 9.0 | 8.2 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.2 | 8.6 | 8.9 | 8.1 |
 
 ---
 
 ## Translation Examples
-
-### Meditations (Marcus Aurelius (trans. George Long), 1862)
-
-**Model:** gemini-3.1-flash-lite
-**Score:** 🟡 8.7/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> Do, soul, do; abuse and contemn thyself; yet a while and the time for thee to respect thyself, will be at an end. Every man's happiness depends from himself, but behold thy life is almost at an end, whiles affording thyself no respect, thou dost make thy happiness to consist in the souls, and conceits of other men. Why should any of these things that happen externally, so much distract thee? Give thyself leisure to learn some good thing, and cease roving and wandering to and fro.
-
-**Translation (Vietnamese):**
-> Hỡi linh hồn, hãy làm đi; hãy tự giày vò và khinh rẻ chính mình; nhưng thời gian để ngươi biết trọng bản thân sẽ chẳng còn bao lâu nữa. Hạnh phúc của mỗi người đều phụ thuộc vào chính họ, nhưng hãy nhìn xem, cuộc đời ngươi sắp đi đến hồi kết, trong khi ngươi chẳng hề biết trọng lấy bản thân, mà lại đặt hạnh phúc của mình vào tâm hồn và suy nghĩ của kẻ khác. Tại sao những điều xảy ra bên ngoài kia lại khiến ngươi xao động đến thế? Hãy dành cho mình chút thời gian để học lấy điều hay, và thôi đừng
-
-**Evaluator Feedback:**
-> Vocative 'Hỡi linh hồn' and archaic 2nd-person 'ngươi' fit the gnomic register beautifully. Stoic exhortation preserved without literalism.
-
-</details>
 
 ### On the Origin of Species (Charles Darwin, 1859)
 
@@ -73,7 +54,7 @@
 ### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
 **Model:** gemini-3.1-flash-lite
-**Score:** 🟡 8.5/10
+**Score:** 🟡 8.6/10
 
 <details>
 <summary>View Translation</summary>
@@ -86,6 +67,25 @@
 
 **Evaluator Feedback:**
 > 'Hệ quy chiếu' is correct technical Vietnamese. 'Khái niệm thời gian' for 'statement of time' slightly drifts to 'concept of time'. −0.3 acc.
+
+</details>
+
+### Meditations (Marcus Aurelius (trans. George Long), 1862)
+
+**Model:** gemini-3.1-flash-lite
+**Score:** 🟡 8.5/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> Do, soul, do; abuse and contemn thyself; yet a while and the time for thee to respect thyself, will be at an end. Every man's happiness depends from himself, but behold thy life is almost at an end, whiles affording thyself no respect, thou dost make thy happiness to consist in the souls, and conceits of other men. Why should any of these things that happen externally, so much distract thee? Give thyself leisure to learn some good thing, and cease roving and wandering to and fro.
+
+**Translation (Vietnamese):**
+> Hỡi linh hồn, hãy làm đi; hãy tự giày vò và khinh rẻ chính mình; nhưng thời gian để ngươi biết trọng bản thân sẽ chẳng còn bao lâu nữa. Hạnh phúc của mỗi người đều phụ thuộc vào chính họ, nhưng hãy nhìn xem, cuộc đời ngươi sắp đi đến hồi kết, trong khi ngươi chẳng hề biết trọng lấy bản thân, mà lại đặt hạnh phúc của mình vào tâm hồn và suy nghĩ của kẻ khác. Tại sao những điều xảy ra bên ngoài kia lại khiến ngươi xao động đến thế? Hãy dành cho mình chút thời gian để học lấy điều hay, và thôi đừng
+
+**Evaluator Feedback:**
+> Vocative 'Hỡi linh hồn' and archaic 2nd-person 'ngươi' fit the gnomic register beautifully. Stoic exhortation preserved without literalism.
 
 </details>
 

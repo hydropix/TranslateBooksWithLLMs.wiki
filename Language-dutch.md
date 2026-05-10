@@ -10,11 +10,11 @@
 | Metric | Value |
 |--------|-------|
 | **Average Score** | 🟡 8.1/10 |
-| **Accuracy** | 8.2/10 |
-| **Fluency** | 8.2/10 |
-| **Style** | 8.1/10 |
-| **Total Tests** | 10 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Accuracy** | 8.4/10 |
+| **Fluency** | 8.3/10 |
+| **Style** | 8.2/10 |
+| **Total Tests** | 20 |
+| **Best Model** | [gemma4:31b](Model-gemma4-31b) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
 ---
@@ -23,7 +23,8 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma3:27b](Model-gemma3-27b) | 🟡 8.1 | 8.2 | 8.2 | 8.1 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 8.3 | 8.7 | 8.6 | 8.4 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.9 | 8.2 | 8.2 | 8.1 |
 
 ---
 
@@ -48,25 +49,6 @@
 
 </details>
 
-### Relativity: The Special and General Theory (Albert Einstein, 1920)
-
-**Model:** gemma3:27b
-**Score:** 🟡 8.5/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
-
-**Translation (Dutch):**
-> Voor de komst van de relativiteitstheorie werd in de natuurkunde stilzwijgend aangenomen dat de meting van tijd een absolute betekenis had, dat wil zeggen dat deze onafhankelijk is van de bewegingstoestand van het referentiekader. Maar we hebben zojuist gezien dat deze aanname onverenigbaar is met de meest natuurlijke definitie van gelijktijdigheid; als we deze aanname loslaten, verdwijnt het conflict tussen de wet van de voortplanting van licht in een vacuüm en het relativiteitsprincipe (zoals 
-
-**Evaluator Feedback:**
-> Clean scientific Dutch Einstein; 'referentiekader' precise.
-
-</details>
-
 ### Self-Reliance (Ralph Waldo Emerson, 1841)
 
 **Model:** gemma3:27b
@@ -86,6 +68,25 @@
 
 </details>
 
+### On the Origin of Species (Charles Darwin, 1859)
+
+**Model:** gemma3:27b
+**Score:** 🟡 8.5/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
+
+**Translation (Dutch):**
+> Deze samenvatting, die ik nu publiceer, is noodzakelijkerwijs onvolmaakt. Ik kan hier geen verwijzingen en gezaghebbende bronnen geven voor mijn verschillende beweringen; en ik moet vertrouwen op het feit dat de lezer mij enig vertrouwen schenkt wat betreft mijn nauwkeurigheid. Ongetwijfeld zullen er fouten zijn binnengeslopen, hoewel ik hoop dat ik altijd voorzichtig ben geweest bij het raadplegen van uitsluitend betrouwbare bronnen. Ik kan hier slechts de algemene conclusies presenteren die ik
+
+**Evaluator Feedback:**
+> Strong NL Darwin; the qualified hedging preserved.
+
+</details>
+
 
 ---
 
@@ -94,7 +95,7 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 10 | 100.0% |
+| 🟡 Good (7-8) | 20 | 100.0% |
 | 🟠 Acceptable (5-6) | 0 | 0.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |

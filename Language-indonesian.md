@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.3/10 |
-| **Accuracy** | 8.3/10 |
+| **Average Score** | 🟡 8.2/10 |
+| **Accuracy** | 8.4/10 |
 | **Fluency** | 8.5/10 |
 | **Style** | 8.3/10 |
-| **Total Tests** | 10 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Total Tests** | 20 |
+| **Best Model** | [gemma4:31b](Model-gemma4-31b) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
 ---
@@ -23,7 +23,8 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma3:27b](Model-gemma3-27b) | 🟡 8.3 | 8.3 | 8.5 | 8.3 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 8.3 | 8.6 | 8.4 | 8.3 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 8.1 | 8.3 | 8.5 | 8.3 |
 
 ---
 
@@ -48,7 +49,7 @@
 
 </details>
 
-### Self-Reliance (Ralph Waldo Emerson, 1841)
+### Pride and Prejudice (Jane Austen, 1813)
 
 **Model:** gemma3:27b
 **Score:** 🟡 8.5/10
@@ -57,17 +58,17 @@
 <summary>View Translation</summary>
 
 **Original (English):**
-> Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events. Great men have always done so, and confided themselves childlike to the genius of their age, betraying their perception that the absolutely trustworthy was seated at their heart, working through their hands, predominating in all their being.
+> It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
 
 **Translation (Indonesian):**
-> Percayalah pada dirimu sendiri: setiap hati bergetar pada senar besi itu. Terimalah tempat yang telah ditentukan oleh kehendak ilahi untukmu, lingkungan masyarakat seangkatanmu, serta rangkaian peristiwa yang terjadi. Para pria besar selalu melakukannya, dan menyerahkan diri mereka secara lugu kepada semangat zamannya, mengungkapkan keyakinan mereka bahwa sesuatu yang benar-benar dapat dipercaya bersemayam di hati mereka, bekerja melalui tangan mereka, dan mendominasi seluruh keberadaan mereka.
+> Adalah sebuah kebenaran yang diterima secara umum, bahwa seorang pria lajang dengan kekayaan yang cukup, pasti membutuhkan seorang istri. Seberapa pun sedikitnya pengetahuan tentang perasaan atau pandangan pria tersebut ketika pertama kali datang ke suatu lingkungan, kebenaran ini sudah tertanam kuat di benak keluarga-keluarga di sekitarnya, sehingga ia dianggap sebagai milik sah salah seorang putri mereka.
 
 **Evaluator Feedback:**
-> Strong Emerson ID; 'senar besi' preserves iron-string; 'mengungkapkan keyakinan' correct.
+> Strong Austen ID; 'milik sah' preserves the property irony.
 
 </details>
 
-### On the Origin of Species (Charles Darwin, 1859)
+### Walden (Henry David Thoreau, 1854)
 
 **Model:** gemma3:27b
 **Score:** 🟡 8.5/10
@@ -76,13 +77,13 @@
 <summary>View Translation</summary>
 
 **Original (English):**
-> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
+> I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived. I did not wish to live what was not life, living is so dear; nor did I wish to practise resignation, unless it was quite necessary. I wanted to live deep and suck out all the marrow of life.
 
 **Translation (Indonesian):**
-> Abstrak yang saya terbitkan ini tentu saja tidak sempurna. Saya tidak dapat mencantumkan referensi dan sumber untuk setiap pernyataan saya di sini; dan saya harus berharap pembaca mempercayai akurasi saya. Tidak diragukan lagi, kesalahan mungkin saja terjadi, meskipun saya berharap saya selalu berhati-hati dalam hanya mengandalkan sumber-sumber yang terpercaya. Saya hanya dapat menyajikan kesimpulan umum yang telah saya capai di sini, beserta beberapa fakta sebagai ilustrasi, yang, saya harap, d
+> Saya pergi ke hutan karena saya ingin hidup dengan sengaja, menghadapi hanya fakta-fakta penting kehidupan, dan melihat apakah saya bisa belajar apa yang bisa diajarkannya, dan tidak, ketika saya tiba saatnya meninggal, menemukan bahwa saya belum pernah hidup. Saya tidak ingin menjalani kehidupan yang bukan kehidupan, karena hidup itu sangat berharga; juga tidak ingin saya berlatih menerima nasib, kecuali jika benar-benar diperlukan. Saya ingin hidup sepenuhnya dan menghisap semua sari kehidupan
 
 **Evaluator Feedback:**
-> Solid scientific Indonesian Darwin.
+> Strong Walden ID; 'menghisap semua sari' captures 'suck out marrow'.
 
 </details>
 
@@ -94,7 +95,7 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 10 | 100.0% |
+| 🟡 Good (7-8) | 20 | 100.0% |
 | 🟠 Acceptable (5-6) | 0 | 0.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |

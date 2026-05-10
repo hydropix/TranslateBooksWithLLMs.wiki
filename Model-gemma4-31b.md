@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.2/10 |
-| **Accuracy** | 8.7/10 |
-| **Fluency** | 8.9/10 |
+| **Average Score** | 🟡 8.0/10 |
+| **Accuracy** | 8.5/10 |
+| **Fluency** | 8.4/10 |
 | **Style** | 8.3/10 |
-| **Languages Tested** | 5 |
-| **Total Translations** | 45 |
-| **Best Language** | [English](Language-english) (8.4) |
-| **Worst Language** | [Vietnamese](Language-vietnamese) (8.0) |
+| **Languages Tested** | 23 |
+| **Total Translations** | 227 |
+| **Best Language** | [Thai](Language-thai) (8.4) |
+| **Worst Language** | [Greek](Language-greek) (6.2) |
 
 ---
 
@@ -25,35 +25,102 @@
 
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
-| 1 | [English](Language-english) | 🟡 8.4 | 8.6 | 9.0 | 8.4 |
-| 2 | [Spanish](Language-spanish) | 🟡 8.3 | 8.9 | 8.7 | 8.4 |
-| 3 | [French](Language-french) | 🟡 8.3 | 8.8 | 8.9 | 8.4 |
-| 4 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.1 | 8.6 | 9.0 | 8.1 |
-| 5 | [Vietnamese](Language-vietnamese) | 🟡 8.0 | 8.6 | 9.0 | 8.2 |
+| 1 | [Thai](Language-thai) | 🟡 8.4 | 8.6 | 8.6 | 8.4 |
+| 2 | [Portuguese](Language-portuguese) | 🟡 8.3 | 8.8 | 8.5 | 8.4 |
+| 3 | [Dutch](Language-dutch) | 🟡 8.3 | 8.7 | 8.6 | 8.4 |
+| 4 | [Korean](Language-korean) | 🟡 8.3 | 8.6 | 8.7 | 8.3 |
+| 5 | [Arabic](Language-arabic) | 🟡 8.3 | 8.6 | 8.7 | 8.4 |
+| 6 | [Indonesian](Language-indonesian) | 🟡 8.3 | 8.6 | 8.4 | 8.3 |
+| 7 | [Bengali](Language-bengali) | 🟡 8.3 | 8.6 | 8.4 | 8.3 |
+| 8 | [Japanese](Language-japanese) | 🟡 8.3 | 8.8 | 8.5 | 8.4 |
+| 9 | [Danish](Language-danish) | 🟡 8.2 | 8.4 | 8.4 | 8.3 |
+| 10 | [Russian](Language-russian) | 🟡 8.2 | 8.6 | 8.5 | 8.3 |
 
+<details>
+<summary>View all 23 languages</summary>
+
+| Rank | Language | Overall | Accuracy | Fluency | Style |
+|------|----------|---------|----------|---------|-------|
+| 1 | [Thai](Language-thai) | 🟡 8.4 | 8.6 | 8.6 | 8.4 |
+| 2 | [Portuguese](Language-portuguese) | 🟡 8.3 | 8.8 | 8.5 | 8.4 |
+| 3 | [Dutch](Language-dutch) | 🟡 8.3 | 8.7 | 8.6 | 8.4 |
+| 4 | [Korean](Language-korean) | 🟡 8.3 | 8.6 | 8.7 | 8.3 |
+| 5 | [Arabic](Language-arabic) | 🟡 8.3 | 8.6 | 8.7 | 8.4 |
+| 6 | [Indonesian](Language-indonesian) | 🟡 8.3 | 8.6 | 8.4 | 8.3 |
+| 7 | [Bengali](Language-bengali) | 🟡 8.3 | 8.6 | 8.4 | 8.3 |
+| 8 | [Japanese](Language-japanese) | 🟡 8.3 | 8.8 | 8.5 | 8.4 |
+| 9 | [Danish](Language-danish) | 🟡 8.2 | 8.4 | 8.4 | 8.3 |
+| 10 | [Russian](Language-russian) | 🟡 8.2 | 8.6 | 8.5 | 8.3 |
+| 11 | [Polish](Language-polish) | 🟡 8.2 | 8.7 | 8.3 | 8.3 |
+| 12 | [Hindi](Language-hindi) | 🟡 8.2 | 8.6 | 8.4 | 8.2 |
+| 13 | [Italian](Language-italian) | 🟡 8.1 | 8.4 | 8.4 | 8.4 |
+| 14 | [German](Language-german) | 🟡 8.0 | 8.3 | 8.3 | 8.1 |
+| 15 | [Swedish](Language-swedish) | 🟡 8.0 | 8.3 | 8.2 | 8.2 |
+| 16 | [French](Language-french) | 🟡 7.9 | 8.8 | 8.9 | 8.4 |
+| 17 | [English](Language-english) | 🟡 7.9 | 8.6 | 9.0 | 8.4 |
+| 18 | [Hebrew](Language-hebrew) | 🟡 7.8 | 8.2 | 8.1 | 8.2 |
+| 19 | [Tamil](Language-tamil) | 🟡 7.8 | 8.3 | 8.1 | 8.1 |
+| 20 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.8 | 8.6 | 9.0 | 8.1 |
+| 21 | [Spanish](Language-spanish) | 🟡 7.8 | 8.9 | 8.7 | 8.4 |
+| 22 | [Vietnamese](Language-vietnamese) | 🟡 7.6 | 8.6 | 9.0 | 8.2 |
+| 23 | [Greek](Language-greek) | 🟠 6.2 | 7.7 | 6.2 | 7.2 |
+
+</details>
 
 ---
 
 ## Performance by Category
 
-### European Major Languages
-
-| Language | Overall | Accuracy | Fluency | Style |
-|----------|---------|----------|---------|-------|
-| [English](Language-english) | 🟡 8.4 | 8.6 | 9.0 | 8.4 |
-| [Spanish](Language-spanish) | 🟡 8.3 | 8.9 | 8.7 | 8.4 |
-| [French](Language-french) | 🟡 8.3 | 8.8 | 8.9 | 8.4 |
-
-**Category Average:** 🟡 8.3
-
 ### Asian Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.1 | 8.6 | 9.0 | 8.1 |
-| [Vietnamese](Language-vietnamese) | 🟡 8.0 | 8.6 | 9.0 | 8.2 |
+| [Thai](Language-thai) | 🟡 8.4 | 8.6 | 8.6 | 8.4 |
+| [Korean](Language-korean) | 🟡 8.3 | 8.6 | 8.7 | 8.3 |
+| [Indonesian](Language-indonesian) | 🟡 8.3 | 8.6 | 8.4 | 8.3 |
+| [Bengali](Language-bengali) | 🟡 8.3 | 8.6 | 8.4 | 8.3 |
+| [Japanese](Language-japanese) | 🟡 8.3 | 8.8 | 8.5 | 8.4 |
+| [Hindi](Language-hindi) | 🟡 8.2 | 8.6 | 8.4 | 8.2 |
+| [Tamil](Language-tamil) | 🟡 7.8 | 8.3 | 8.1 | 8.1 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.8 | 8.6 | 9.0 | 8.1 |
+| [Vietnamese](Language-vietnamese) | 🟡 7.6 | 8.6 | 9.0 | 8.2 |
 
-**Category Average:** 🟡 8.0
+**Category Average:** 🟡 8.1
+
+### European Major Languages
+
+| Language | Overall | Accuracy | Fluency | Style |
+|----------|---------|----------|---------|-------|
+| [Portuguese](Language-portuguese) | 🟡 8.3 | 8.8 | 8.5 | 8.4 |
+| [Dutch](Language-dutch) | 🟡 8.3 | 8.7 | 8.6 | 8.4 |
+| [Danish](Language-danish) | 🟡 8.2 | 8.4 | 8.4 | 8.3 |
+| [Polish](Language-polish) | 🟡 8.2 | 8.7 | 8.3 | 8.3 |
+| [Italian](Language-italian) | 🟡 8.1 | 8.4 | 8.4 | 8.4 |
+| [German](Language-german) | 🟡 8.0 | 8.3 | 8.3 | 8.1 |
+| [Swedish](Language-swedish) | 🟡 8.0 | 8.3 | 8.2 | 8.2 |
+| [French](Language-french) | 🟡 7.9 | 8.8 | 8.9 | 8.4 |
+| [English](Language-english) | 🟡 7.9 | 8.6 | 9.0 | 8.4 |
+| [Spanish](Language-spanish) | 🟡 7.8 | 8.9 | 8.7 | 8.4 |
+| [Greek](Language-greek) | 🟠 6.2 | 7.7 | 6.2 | 7.2 |
+
+**Category Average:** 🟡 7.9
+
+### Semitic Languages
+
+| Language | Overall | Accuracy | Fluency | Style |
+|----------|---------|----------|---------|-------|
+| [Arabic](Language-arabic) | 🟡 8.3 | 8.6 | 8.7 | 8.4 |
+| [Hebrew](Language-hebrew) | 🟡 7.8 | 8.2 | 8.1 | 8.2 |
+
+**Category Average:** 🟡 8.1
+
+### Cyrillic Languages
+
+| Language | Overall | Accuracy | Fluency | Style |
+|----------|---------|----------|---------|-------|
+| [Russian](Language-russian) | 🟡 8.2 | 8.6 | 8.5 | 8.3 |
+
+**Category Average:** 🟡 8.2
 
 
 ---
@@ -62,8 +129,8 @@
 
 ### Best Translation
 
-**Chinese (Simplified)** - Relativity: The Special and General Theory
-**Score:** 🟡 8.5/10
+**German** - Relativity: The Special and General Theory
+**Score:** 🟡 8.6/10
 
 <details>
 <summary>View Translation</summary>
@@ -72,27 +139,27 @@
 > Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation:**
-> 在相对论出现之前，物理学中一直默认时间具有绝对意义，也就是说，时间独立于参考系的运动状态。但我们刚才已经看到，这一假设与最自然的同步性定义是不兼容的；如果我们摒弃这一假设，那么真空光传播定律与相对性原理（将在第七节中详细阐述）之间的矛盾就随之消失了。
+> Vor dem Aufkommen der Relativitätstheorie war in der Physik stets stillschweigend davon ausgegangen, dass die Zeitangabe eine absolute Bedeutung habe, d. h. dass sie unabhängig vom Bewegungszustand des Bezugskörpers sei. Wir haben jedoch gerade gesehen, dass diese Annahme mit der natürlichsten Definition der Gleichzeitigkeit unvereinbar ist; wenn wir auf diese Annahme verzichten, so verschwindet der Konflikt zwischen dem Gesetz der Lichtausbreitung im Vakuum und dem Relativitätsprinzip (das in A
 
-**Feedback:** Clean technical Chinese for relativity passage; minor tense/aspect drift on 'developed in Section VII' rendered as 将...阐述 (future) instead of past (-0.5 acc), but logical structure intact.
+**Feedback:** Clean Einstein DE with 'im Vakuum' and 'Bezugskörper'; logical connectors well-handled.
 
 </details>
 
 ### Worst Translation
 
-**French** - The Picture of Dorian Gray
-**Score:** 🟡 7.0/10
+**Greek** - The Innocents Abroad
+**Score:** 🔴 4.5/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original:**
-> The studio was filled with the rich odour of roses, and when the light summer wind stirred amidst the trees of the garden, there came through the open door the heavy scent of the lilac, or the more delicate perfume of the pink-flowering thorn. From the corner of the divan of Persian saddle-bags on which he was lying, smoking, as was his custom, innumerable cigarettes, Lord Henry Wotton could just catch the gleam of the honey-sweet and honey-coloured blossoms of a laburnum.
+> It seems to me that whenever I glory to think that for once I have discovered an ancient painting that is beautiful and worthy of all praise, the pleasure it gives me is an infallible proof that it is not a beautiful picture and not in any wise worthy of commendation. This very thing has occurred more times than I can mention, in Venice. In every single instance the guide has crushed out my swelling enthusiasm with the remark: “It is nothing--it is of the Renaissance.”
 
 **Translation:**
-> Le studio était imprégné du parfum riche des roses, et quand la légère brise d'été s'agitait parmi les arbres du jardin, s'engouffrait par la porte ouverte l'odeur lourde du lilas ou le parfum plus délicat de l'églantier. Du coin du divan fait de sacoches persanes sur lequel il était allongé, fumant, selon son habitude, d'innombrables cigarettes, Lord Henry Wotton pouvait tout juste apercevoir l'éclat des fleurs couleur de miel et au parfum sucré d'un laburnum.
+> Μου φαίνεται πως κάθε φορά που χαίρομαι σκεφτόμενος ότι επιτέλους ανακάλυψα έναν αρχαίο πίνακα που είναι όμορφος και άξιος κάθε επαίνου, η απόλαυση που μου προσφέρει αποτελεί αδιάψευστη απόδειξη ότι δεν είναι όμορφος πίνακας και σε καμία περίπτωση δεν αξίζειপ্রশляστή. Αυτό ακριβώς έχει συμβεί περισσότερες φορές από αυτές που μπορώ να αναφέρω, στη Βενετία. Σε κάθε περίπτωση, ο ξεναγός έχει καταστείλει τον πληθώρα του ενθουσιασμού μου με το σχόλιο: «Δεν είναι τίποτα —είναι Αναγέννησης».
 
-**Feedback:** Rubric-example errors recur: 'pink-flowering thorn' → 'églantier' (wild rose, not aubépine) (-0.5 acc); 'laburnum' left untranslated in French target (should be 'cytise') (-1.5 acc, -1.0 fluency); 'sacoches persanes' is correct for saddle-bags.
+**Feedback:** Catastrophic: Bengali 'প্রশ' and Cyrillic 'ляστή' fragments inside Greek text (-2.5 fluency); 'πληθώρα του ενθουσιασμού' wrong word.
 
 </details>
 
@@ -103,9 +170,9 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 45 | 100.0% |
-| 🟠 Acceptable (5-6) | 0 | 0.0% |
-| 🔴 Poor (3-4) | 0 | 0.0% |
+| 🟡 Good (7-8) | 215 | 94.7% |
+| 🟠 Acceptable (5-6) | 11 | 4.8% |
+| 🔴 Poor (3-4) | 1 | 0.4% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---
@@ -114,7 +181,7 @@
 
 | Metric | Value |
 |--------|-------|
-| Average Translation Time | 3910.0ms |
+| Average Translation Time | 3919.0ms |
 | Success Rate | 100.0% |
 
 ---

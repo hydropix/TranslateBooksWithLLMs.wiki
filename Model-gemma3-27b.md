@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.8/10 |
+| **Average Score** | 🟡 7.7/10 |
 | **Accuracy** | 8.1/10 |
 | **Fluency** | 8.3/10 |
 | **Style** | 8.0/10 |
 | **Languages Tested** | 23 |
 | **Total Translations** | 227 |
-| **Best Language** | [Swedish](Language-swedish) (8.3) |
-| **Worst Language** | [Chinese (Simplified)](Language-chinese-simplified) (7.4) |
+| **Best Language** | [Danish](Language-danish) (8.2) |
+| **Worst Language** | [Chinese (Simplified)](Language-chinese-simplified) (7.1) |
 
 ---
 
@@ -25,45 +25,45 @@
 
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
-| 1 | [Swedish](Language-swedish) | 🟡 8.3 | 8.3 | 8.6 | 8.3 |
-| 2 | [Danish](Language-danish) | 🟡 8.3 | 8.2 | 8.4 | 8.2 |
-| 3 | [Indonesian](Language-indonesian) | 🟡 8.3 | 8.3 | 8.5 | 8.3 |
-| 4 | [Hindi](Language-hindi) | 🟡 8.2 | 8.2 | 8.3 | 8.2 |
-| 5 | [Tamil](Language-tamil) | 🟡 8.1 | 8.2 | 8.3 | 8.2 |
-| 6 | [Italian](Language-italian) | 🟡 8.1 | 8.2 | 8.5 | 8.1 |
-| 7 | [Dutch](Language-dutch) | 🟡 8.1 | 8.2 | 8.2 | 8.1 |
-| 8 | [Arabic](Language-arabic) | 🟡 8.0 | 8.1 | 8.3 | 8.1 |
-| 9 | [English](Language-english) | 🟡 7.9 | 8.3 | 9.0 | 8.2 |
-| 10 | [German](Language-german) | 🟡 7.8 | 8.1 | 8.2 | 7.9 |
+| 1 | [Danish](Language-danish) | 🟡 8.2 | 8.2 | 8.4 | 8.2 |
+| 2 | [Indonesian](Language-indonesian) | 🟡 8.1 | 8.3 | 8.5 | 8.3 |
+| 3 | [Swedish](Language-swedish) | 🟡 8.1 | 8.3 | 8.6 | 8.3 |
+| 4 | [Hindi](Language-hindi) | 🟡 8.1 | 8.2 | 8.3 | 8.2 |
+| 5 | [Tamil](Language-tamil) | 🟡 8.0 | 8.2 | 8.3 | 8.2 |
+| 6 | [Dutch](Language-dutch) | 🟡 7.9 | 8.2 | 8.2 | 8.1 |
+| 7 | [Italian](Language-italian) | 🟡 7.9 | 8.2 | 8.5 | 8.1 |
+| 8 | [German](Language-german) | 🟡 7.8 | 8.1 | 8.2 | 7.9 |
+| 9 | [Arabic](Language-arabic) | 🟡 7.8 | 8.1 | 8.3 | 8.1 |
+| 10 | [Greek](Language-greek) | 🟡 7.7 | 7.9 | 8.2 | 7.8 |
 
 <details>
 <summary>View all 23 languages</summary>
 
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
-| 1 | [Swedish](Language-swedish) | 🟡 8.3 | 8.3 | 8.6 | 8.3 |
-| 2 | [Danish](Language-danish) | 🟡 8.3 | 8.2 | 8.4 | 8.2 |
-| 3 | [Indonesian](Language-indonesian) | 🟡 8.3 | 8.3 | 8.5 | 8.3 |
-| 4 | [Hindi](Language-hindi) | 🟡 8.2 | 8.2 | 8.3 | 8.2 |
-| 5 | [Tamil](Language-tamil) | 🟡 8.1 | 8.2 | 8.3 | 8.2 |
-| 6 | [Italian](Language-italian) | 🟡 8.1 | 8.2 | 8.5 | 8.1 |
-| 7 | [Dutch](Language-dutch) | 🟡 8.1 | 8.2 | 8.2 | 8.1 |
-| 8 | [Arabic](Language-arabic) | 🟡 8.0 | 8.1 | 8.3 | 8.1 |
-| 9 | [English](Language-english) | 🟡 7.9 | 8.3 | 9.0 | 8.2 |
-| 10 | [German](Language-german) | 🟡 7.8 | 8.1 | 8.2 | 7.9 |
-| 11 | [Spanish](Language-spanish) | 🟡 7.8 | 8.7 | 8.7 | 8.0 |
-| 12 | [Russian](Language-russian) | 🟡 7.8 | 7.9 | 8.3 | 7.8 |
-| 13 | [French](Language-french) | 🟡 7.7 | 8.7 | 8.7 | 8.1 |
-| 14 | [Vietnamese](Language-vietnamese) | 🟡 7.7 | 8.6 | 8.9 | 8.1 |
-| 15 | [Korean](Language-korean) | 🟡 7.7 | 7.8 | 7.8 | 7.7 |
-| 16 | [Greek](Language-greek) | 🟡 7.7 | 7.9 | 8.2 | 7.8 |
-| 17 | [Hebrew](Language-hebrew) | 🟡 7.7 | 7.8 | 7.8 | 8.0 |
-| 18 | [Polish](Language-polish) | 🟡 7.7 | 7.9 | 8.0 | 7.7 |
-| 19 | [Bengali](Language-bengali) | 🟡 7.7 | 8.0 | 7.8 | 7.8 |
-| 20 | [Thai](Language-thai) | 🟡 7.6 | 7.7 | 8.3 | 7.9 |
-| 21 | [Portuguese](Language-portuguese) | 🟡 7.5 | 8.0 | 7.8 | 7.7 |
-| 22 | [Japanese](Language-japanese) | 🟡 7.5 | 7.5 | 8.0 | 7.7 |
-| 23 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.4 | 8.2 | 8.5 | 7.8 |
+| 1 | [Danish](Language-danish) | 🟡 8.2 | 8.2 | 8.4 | 8.2 |
+| 2 | [Indonesian](Language-indonesian) | 🟡 8.1 | 8.3 | 8.5 | 8.3 |
+| 3 | [Swedish](Language-swedish) | 🟡 8.1 | 8.3 | 8.6 | 8.3 |
+| 4 | [Hindi](Language-hindi) | 🟡 8.1 | 8.2 | 8.3 | 8.2 |
+| 5 | [Tamil](Language-tamil) | 🟡 8.0 | 8.2 | 8.3 | 8.2 |
+| 6 | [Dutch](Language-dutch) | 🟡 7.9 | 8.2 | 8.2 | 8.1 |
+| 7 | [Italian](Language-italian) | 🟡 7.9 | 8.2 | 8.5 | 8.1 |
+| 8 | [German](Language-german) | 🟡 7.8 | 8.1 | 8.2 | 7.9 |
+| 9 | [Arabic](Language-arabic) | 🟡 7.8 | 8.1 | 8.3 | 8.1 |
+| 10 | [Greek](Language-greek) | 🟡 7.7 | 7.9 | 8.2 | 7.8 |
+| 11 | [Hebrew](Language-hebrew) | 🟡 7.7 | 7.8 | 7.8 | 8.0 |
+| 12 | [Korean](Language-korean) | 🟡 7.7 | 7.8 | 7.8 | 7.7 |
+| 13 | [Polish](Language-polish) | 🟡 7.7 | 7.9 | 8.0 | 7.7 |
+| 14 | [Russian](Language-russian) | 🟡 7.6 | 7.9 | 8.3 | 7.8 |
+| 15 | [Bengali](Language-bengali) | 🟡 7.5 | 8.0 | 7.8 | 7.8 |
+| 16 | [Portuguese](Language-portuguese) | 🟡 7.5 | 8.0 | 7.8 | 7.7 |
+| 17 | [French](Language-french) | 🟡 7.4 | 8.7 | 8.7 | 8.1 |
+| 18 | [Thai](Language-thai) | 🟡 7.4 | 7.7 | 8.3 | 7.9 |
+| 19 | [Japanese](Language-japanese) | 🟡 7.3 | 7.5 | 8.0 | 7.7 |
+| 20 | [English](Language-english) | 🟡 7.3 | 8.3 | 9.0 | 8.2 |
+| 21 | [Vietnamese](Language-vietnamese) | 🟡 7.2 | 8.6 | 8.9 | 8.1 |
+| 22 | [Spanish](Language-spanish) | 🟡 7.2 | 8.7 | 8.7 | 8.0 |
+| 23 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.1 | 8.2 | 8.5 | 7.8 |
 
 </details>
 
@@ -75,52 +75,52 @@
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Swedish](Language-swedish) | 🟡 8.3 | 8.3 | 8.6 | 8.3 |
-| [Danish](Language-danish) | 🟡 8.3 | 8.2 | 8.4 | 8.2 |
-| [Italian](Language-italian) | 🟡 8.1 | 8.2 | 8.5 | 8.1 |
-| [Dutch](Language-dutch) | 🟡 8.1 | 8.2 | 8.2 | 8.1 |
-| [English](Language-english) | 🟡 7.9 | 8.3 | 9.0 | 8.2 |
+| [Danish](Language-danish) | 🟡 8.2 | 8.2 | 8.4 | 8.2 |
+| [Swedish](Language-swedish) | 🟡 8.1 | 8.3 | 8.6 | 8.3 |
+| [Dutch](Language-dutch) | 🟡 7.9 | 8.2 | 8.2 | 8.1 |
+| [Italian](Language-italian) | 🟡 7.9 | 8.2 | 8.5 | 8.1 |
 | [German](Language-german) | 🟡 7.8 | 8.1 | 8.2 | 7.9 |
-| [Spanish](Language-spanish) | 🟡 7.8 | 8.7 | 8.7 | 8.0 |
-| [French](Language-french) | 🟡 7.7 | 8.7 | 8.7 | 8.1 |
 | [Greek](Language-greek) | 🟡 7.7 | 7.9 | 8.2 | 7.8 |
 | [Polish](Language-polish) | 🟡 7.7 | 7.9 | 8.0 | 7.7 |
 | [Portuguese](Language-portuguese) | 🟡 7.5 | 8.0 | 7.8 | 7.7 |
+| [French](Language-french) | 🟡 7.4 | 8.7 | 8.7 | 8.1 |
+| [English](Language-english) | 🟡 7.3 | 8.3 | 9.0 | 8.2 |
+| [Spanish](Language-spanish) | 🟡 7.2 | 8.7 | 8.7 | 8.0 |
 
-**Category Average:** 🟡 7.9
+**Category Average:** 🟡 7.7
 
 ### Asian Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Indonesian](Language-indonesian) | 🟡 8.3 | 8.3 | 8.5 | 8.3 |
-| [Hindi](Language-hindi) | 🟡 8.2 | 8.2 | 8.3 | 8.2 |
-| [Tamil](Language-tamil) | 🟡 8.1 | 8.2 | 8.3 | 8.2 |
-| [Vietnamese](Language-vietnamese) | 🟡 7.7 | 8.6 | 8.9 | 8.1 |
+| [Indonesian](Language-indonesian) | 🟡 8.1 | 8.3 | 8.5 | 8.3 |
+| [Hindi](Language-hindi) | 🟡 8.1 | 8.2 | 8.3 | 8.2 |
+| [Tamil](Language-tamil) | 🟡 8.0 | 8.2 | 8.3 | 8.2 |
 | [Korean](Language-korean) | 🟡 7.7 | 7.8 | 7.8 | 7.7 |
-| [Bengali](Language-bengali) | 🟡 7.7 | 8.0 | 7.8 | 7.8 |
-| [Thai](Language-thai) | 🟡 7.6 | 7.7 | 8.3 | 7.9 |
-| [Japanese](Language-japanese) | 🟡 7.5 | 7.5 | 8.0 | 7.7 |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.4 | 8.2 | 8.5 | 7.8 |
+| [Bengali](Language-bengali) | 🟡 7.5 | 8.0 | 7.8 | 7.8 |
+| [Thai](Language-thai) | 🟡 7.4 | 7.7 | 8.3 | 7.9 |
+| [Japanese](Language-japanese) | 🟡 7.3 | 7.5 | 8.0 | 7.7 |
+| [Vietnamese](Language-vietnamese) | 🟡 7.2 | 8.6 | 8.9 | 8.1 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.1 | 8.2 | 8.5 | 7.8 |
 
-**Category Average:** 🟡 7.8
+**Category Average:** 🟡 7.6
 
 ### Semitic Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Arabic](Language-arabic) | 🟡 8.0 | 8.1 | 8.3 | 8.1 |
+| [Arabic](Language-arabic) | 🟡 7.8 | 8.1 | 8.3 | 8.1 |
 | [Hebrew](Language-hebrew) | 🟡 7.7 | 7.8 | 7.8 | 8.0 |
 
-**Category Average:** 🟡 7.8
+**Category Average:** 🟡 7.7
 
 ### Cyrillic Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Russian](Language-russian) | 🟡 7.8 | 7.9 | 8.3 | 7.8 |
+| [Russian](Language-russian) | 🟡 7.6 | 7.9 | 8.3 | 7.8 |
 
-**Category Average:** 🟡 7.8
+**Category Average:** 🟡 7.6
 
 
 ---
@@ -129,19 +129,19 @@
 
 ### Best Translation
 
-**Chinese (Simplified)** - Moby-Dick
+**German** - On the Origin of Species
 **Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original:**
-> Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation. Whenever I find myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul, I account it high time to get to sea as soon as I can.
+> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
 
 **Translation:**
-> 叫我以实玛利吧。那是几年前的事了——确切多久已经无所谓了——我兜里几乎没有钱，岸上也没有什么特别让我感兴趣的事，便想出海四处看看，探寻这水天一色的世界。这是我排遣忧郁、调理气血的方式。每当我发现自己变得愁眉苦脸，每当我的内心如同阴湿多雨的十一月时，我就认为该尽快出海了。
+> Diese Abhandlung, die ich hiermit veröffentliche, ist zwangsläufig unvollkommen. Ich kann hier keine Referenzen und Quellen für meine einzelnen Aussagen angeben und muss darauf vertrauen, dass der Leser mir ein gewisses Maß an Genauigkeit zutraut. Zweifellos werden sich Fehler eingeschlichen haben, obwohl ich hoffe, stets vorsichtig gewesen zu sein und mich nur auf verlässliche Quellen gestützt zu haben. Ich kann hier nur die allgemeinen Schlussfolgerungen darlegen, zu denen ich gelangt bin, zus
 
-**Feedback:** Excellent literary translation: '水天一色' for 'watery part of the world' and '调理气血' for 'regulating circulation' are idiomatic Chinese choices that preserve Melville's tone.
+**Feedback:** Faithful, fluent scientific German; 'Abhandlung' for 'Abstract' is contextually fitting and the hedging is preserved.
 
 </details>
 
@@ -170,8 +170,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 208 | 91.6% |
-| 🟠 Acceptable (5-6) | 19 | 8.4% |
+| 🟡 Good (7-8) | 203 | 89.4% |
+| 🟠 Acceptable (5-6) | 24 | 10.6% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

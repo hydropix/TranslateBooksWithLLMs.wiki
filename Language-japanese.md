@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.5/10 |
-| **Accuracy** | 7.5/10 |
-| **Fluency** | 8.0/10 |
-| **Style** | 7.7/10 |
-| **Total Tests** | 12 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Average Score** | 🟡 7.8/10 |
+| **Accuracy** | 8.1/10 |
+| **Fluency** | 8.3/10 |
+| **Style** | 8.0/10 |
+| **Total Tests** | 24 |
+| **Best Model** | [gemma4:31b](Model-gemma4-31b) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
 ---
@@ -23,7 +23,8 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.5 | 7.5 | 8.0 | 7.7 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 8.3 | 8.8 | 8.5 | 8.4 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.3 | 7.5 | 8.0 | 7.7 |
 
 ---
 
@@ -48,41 +49,41 @@
 
 </details>
 
-### On the Origin of Species (Charles Darwin, 1859)
+### Meditations (Marcus Aurelius (trans. George Long), 1862)
 
-**Model:** gemma3:27b
+**Model:** gemma4:31b
 **Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
+> Do, soul, do; abuse and contemn thyself; yet a while and the time for thee to respect thyself, will be at an end. Every man's happiness depends from himself, but behold thy life is almost at an end, whiles affording thyself no respect, thou dost make thy happiness to consist in the souls, and conceits of other men. Why should any of these things that happen externally, so much distract thee? Give thyself leisure to learn some good thing, and cease roving and wandering to and fro.
 
 **Translation (Japanese):**
-> この概要を今公表するにあたり、不備があることは避けられません。私の諸々の主張に対する参考文献や権威を示すことはここではできませんし、読者が私の正確性にある程度信頼を寄せてくれることを願うしかありません。誤りが紛れ込んでいる可能性は否定できませんが、信頼できる権威のみに基づいて慎重を期したつもりです。ここでは、私が導き出した一般的な結論と、それを説明するためのいくつかの事実のみを提示することができます。しかし、それらがほとんどの場合、十分であると信じています。
+> 行え、魂よ、行え。己を辱め、軽んじるがよい。だが、己を尊重すべき時は、間もなく尽きようとしている。人の幸福はすべて自分自身に懸かっているというのに、見よ、お前の人生はほぼ終わりに近づいている。それなのに己を尊重することなく、他人の魂や、他人が抱く思いに自らの幸福を委ねているではないか。外側で起こる出来事に、なぜこれほどまで心を乱されるのか。何か良きことを学ぶための時間を自分に与え、あちこちを彷徨い歩くのはもうやめなさい。
 
 **Evaluator Feedback:**
-> Faithful Darwin in JA; the qualified hedging preserved.
+> Gnomic Stoic register holds in classical-tinged JA with 己 archaic pronoun apt.
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
+### Self-Reliance (Ralph Waldo Emerson, 1841)
 
-**Model:** gemma3:27b
+**Model:** gemma4:31b
 **Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived. I did not wish to live what was not life, living is so dear; nor did I wish to practise resignation, unless it was quite necessary. I wanted to live deep and suck out all the marrow of life.
+> Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events. Great men have always done so, and confided themselves childlike to the genius of their age, betraying their perception that the absolutely trustworthy was seated at their heart, working through their hands, predominating in all their being.
 
 **Translation (Japanese):**
-> 私は、意図的に生きるために森へ行った。人生の必須事項のみに向き合い、森が何を教えてくれるか学び、死ぬときに、自分が生きなかったということに気づかないようにするためだ。私は、生きていないような生き方を望まなかった。生きることはあまりにも貴重だからだ。また、必要に迫られなければ、諦めを実践することも望まなかった。私は、深く生きて、人生の髄まで吸い尽くしたいと思ったのだ。
+> 己を信じよ。あらゆる心はこの鉄の弦に共鳴するものだ。神聖なる摂理があなたに設けた居場所、同時代の人々との関わり、そして出来事の連なりを受け入れなさい。偉人たちは常にそうしてきた。彼らは子供のような純真さで時代の精神に身を委ねた。それは、絶対的に信頼すべきものが自らの心に宿り、その手を通じて働き、存在のすべてを支配していることを悟っていたからである。
 
 **Evaluator Feedback:**
-> Captures Thoreau's deliberate-life metaphor; the marrow image '髄まで吸い尽くしたい' preserved.
+> Faithful Emerson JA with 鉄の弦 saving the iron-string metaphor.
 
 </details>
 
@@ -94,8 +95,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 9 | 75.0% |
-| 🟠 Acceptable (5-6) | 3 | 25.0% |
+| 🟡 Good (7-8) | 21 | 87.5% |
+| 🟠 Acceptable (5-6) | 3 | 12.5% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

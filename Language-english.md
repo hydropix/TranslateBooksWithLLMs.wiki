@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.2/10 |
+| **Average Score** | 🟡 7.8/10 |
 | **Accuracy** | 8.4/10 |
 | **Fluency** | 9.0/10 |
 | **Style** | 8.3/10 |
 | **Total Tests** | 16 |
 | **Best Model** | [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) |
-| **Worst Model** | [mistral-small-latest](Model-mistral-small-latest) |
+| **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
 ---
 
@@ -24,9 +24,9 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.6 | 8.9 | 9.0 | 8.6 |
-| [gemma4:31b](Model-gemma4-31b) | 🟡 8.4 | 8.6 | 9.0 | 8.4 |
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.9 | 8.3 | 9.0 | 8.2 |
-| [mistral-small-latest](Model-mistral-small-latest) | 🟡 7.8 | 7.9 | 8.9 | 8.1 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 7.9 | 8.6 | 9.0 | 8.4 |
+| [mistral-small-latest](Model-mistral-small-latest) | 🟡 7.5 | 7.9 | 8.9 | 8.1 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.3 | 8.3 | 9.0 | 8.2 |
 
 ---
 
@@ -103,8 +103,8 @@ For Kim Cheom-ji, a rickshaw puller inside the East Gate, this was a lucky day, 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 15 | 93.8% |
-| 🟠 Acceptable (5-6) | 1 | 6.2% |
+| 🟡 Good (7-8) | 14 | 87.5% |
+| 🟠 Acceptable (5-6) | 2 | 12.5% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.1/10 |
-| **Accuracy** | 8.2/10 |
+| **Average Score** | 🟡 8.0/10 |
+| **Accuracy** | 8.3/10 |
 | **Fluency** | 8.5/10 |
-| **Style** | 8.1/10 |
-| **Total Tests** | 10 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Style** | 8.2/10 |
+| **Total Tests** | 20 |
+| **Best Model** | [gemma4:31b](Model-gemma4-31b) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
 ---
@@ -23,30 +23,12 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma3:27b](Model-gemma3-27b) | 🟡 8.1 | 8.2 | 8.5 | 8.1 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 8.1 | 8.4 | 8.4 | 8.4 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.9 | 8.2 | 8.5 | 8.1 |
 
 ---
 
 ## Translation Examples
-
-### Relativity: The Special and General Theory (Albert Einstein, 1920)
-
-**Model:** gemma3:27b
-**Score:** 🟡 8.5/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
-
-**Translation (Italian):**
-> Fino all’avvento della teoria della relatività, in fisica si era sempre dato per scontato, tacitamente, che l’indicazione del tempo avesse un significato assoluto, cioè fosse indipendente dallo stato di moto del sistema di riferimento. Ma abbiamo appena visto che questa supposizione è incompatibile con la definizione più naturale di simultaneità; se abbandoniamo questa supposizione, allora il conflitto tra la legge di propagazione della luce nel vuoto e il principio di relatività (sviluppato nel
-
-**Evaluator Feedback:**
-> Excellent scientific Italian; 'sistema di riferimento' is precise.
-
-</details>
 
 ### On the Origin of Species (Charles Darwin, 1859)
 
@@ -67,22 +49,41 @@
 
 </details>
 
-### Pride and Prejudice (Jane Austen, 1813)
+### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
-**Model:** gemma3:27b
+**Model:** gemma4:31b
 **Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
+> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation (Italian):**
-> È una verità universalmente riconosciuta che uno scapolo in possesso di una buona fortuna debba essere in cerca di moglie. Per quanto sconosciuti possano essere i sentimenti o le intenzioni di un tale uomo quando si stabilisce in un quartiere, questa verità è così radicata nella mente delle famiglie vicine che egli viene considerato la proprietà legittima di una delle loro figlie.
+> Ora, prima dell'avvento della teoria della relatività, in fisica si era sempre tacitamente assunto che il concetto di tempo avesse un significato assoluto, ovvero che fosse indipendente dallo stato di moto del corpo di riferimento. Abbiamo però appena visto che tale ipotesi è incompatibile con la definizione più naturale di simultaneità; se quindi scartiamo questa ipotesi, scompare il conflitto tra la legge di propagazione della luce nel vuoto e il principio di relatività (approfondito nella Sez
 
 **Evaluator Feedback:**
-> Strong Austen IT; 'proprietà legittima di una delle loro figlie' preserves the wry irony.
+> Clean Einstein in IT with 'nel vuoto' and 'corpo di riferimento' conventions.
+
+</details>
+
+### Self-Reliance (Ralph Waldo Emerson, 1841)
+
+**Model:** gemma4:31b
+**Score:** 🟡 8.5/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events. Great men have always done so, and confided themselves childlike to the genius of their age, betraying their perception that the absolutely trustworthy was seated at their heart, working through their hands, predominating in all their being.
+
+**Translation (Italian):**
+> Abbi fiducia in te stesso: ogni cuore vibra a quella corda d'acciaio. Accetta il posto che la divina provvidenza ha riservato per te, la società dei tuoi contemporanei, l'intreccio degli eventi. I grandi uomini hanno sempre fatto così, affidandosi con semplicità infantile al genio della loro epoca, consapevoli che ciò che è assolutamente degno di fiducia risiede nel proprio cuore, agisce attraverso le proprie mani e domina l'intero essere.
+
+**Evaluator Feedback:**
+> Faithful Emerson in IT; 'corda d'acciaio' preserves the iron-string image.
 
 </details>
 
@@ -94,8 +95,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 9 | 90.0% |
-| 🟠 Acceptable (5-6) | 1 | 10.0% |
+| 🟡 Good (7-8) | 18 | 90.0% |
+| 🟠 Acceptable (5-6) | 2 | 10.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

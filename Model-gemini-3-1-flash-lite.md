@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.4/10 |
+| **Average Score** | 🟡 8.3/10 |
 | **Accuracy** | 8.9/10 |
 | **Fluency** | 8.8/10 |
 | **Style** | 8.4/10 |
 | **Languages Tested** | 5 |
 | **Total Translations** | 45 |
 | **Best Language** | [English](Language-english) (8.6) |
-| **Worst Language** | [Chinese (Simplified)](Language-chinese-simplified) (8.3) |
+| **Worst Language** | [Chinese (Simplified)](Language-chinese-simplified) (8.2) |
 
 ---
 
@@ -26,10 +26,10 @@
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
 | 1 | [English](Language-english) | 🟡 8.6 | 8.9 | 9.0 | 8.6 |
-| 2 | [Spanish](Language-spanish) | 🟡 8.4 | 9.0 | 8.8 | 8.4 |
-| 3 | [French](Language-french) | 🟡 8.4 | 8.8 | 8.8 | 8.6 |
-| 4 | [Vietnamese](Language-vietnamese) | 🟡 8.4 | 8.7 | 8.9 | 8.4 |
-| 5 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.3 | 8.9 | 8.8 | 8.3 |
+| 2 | [Vietnamese](Language-vietnamese) | 🟡 8.3 | 8.7 | 8.9 | 8.4 |
+| 3 | [Spanish](Language-spanish) | 🟡 8.3 | 9.0 | 8.8 | 8.4 |
+| 4 | [French](Language-french) | 🟡 8.3 | 8.8 | 8.8 | 8.6 |
+| 5 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.2 | 8.9 | 8.8 | 8.3 |
 
 
 ---
@@ -41,19 +41,19 @@
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
 | [English](Language-english) | 🟡 8.6 | 8.9 | 9.0 | 8.6 |
-| [Spanish](Language-spanish) | 🟡 8.4 | 9.0 | 8.8 | 8.4 |
-| [French](Language-french) | 🟡 8.4 | 8.8 | 8.8 | 8.6 |
+| [Spanish](Language-spanish) | 🟡 8.3 | 9.0 | 8.8 | 8.4 |
+| [French](Language-french) | 🟡 8.3 | 8.8 | 8.8 | 8.6 |
 
-**Category Average:** 🟡 8.5
+**Category Average:** 🟡 8.4
 
 ### Asian Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Vietnamese](Language-vietnamese) | 🟡 8.4 | 8.7 | 8.9 | 8.4 |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.3 | 8.9 | 8.8 | 8.3 |
+| [Vietnamese](Language-vietnamese) | 🟡 8.3 | 8.7 | 8.9 | 8.4 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.2 | 8.9 | 8.8 | 8.3 |
 
-**Category Average:** 🟡 8.3
+**Category Average:** 🟡 8.2
 
 
 ---
@@ -62,7 +62,7 @@
 
 ### Best Translation
 
-**Spanish** - Pride and Prejudice
+**French** - Pride and Prejudice
 **Score:** 🟡 8.7/10
 
 <details>
@@ -72,27 +72,27 @@
 > It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
 
 **Translation:**
-> Es una verdad universalmente reconocida que todo hombre soltero, poseedor de una gran fortuna, debe sentir la necesidad de una esposa. Por muy poco que se conozcan los sentimientos o las opiniones de un hombre así al entrar por primera vez en un vecindario, esta verdad está tan arraigada en las mentes de las familias de los alrededores, que se le considera propiedad legítima de alguna de sus hijas.
+> C'est une vérité universellement reconnue qu'un célibataire pourvu d'une belle fortune doit avoir besoin d'une épouse. Si peu que l'on sache des sentiments ou des intentions d'un tel homme à son arrivée dans un voisinage, cette vérité est si bien ancrée dans l'esprit des familles environnantes qu'il est considéré comme la propriété légitime de l'une ou l'autre de leurs filles.
 
-**Feedback:** Canonical-quality opening: 'verdad universalmente reconocida' matches the standard published Spanish translation. Austen's deadpan irony preserved.
+**Feedback:** Matches canonical published French translation of the Pride opening. Austen's irony intact via 'doit avoir besoin' and 'propriété légitime'.
 
 </details>
 
 ### Worst Translation
 
-**Spanish** - Meditations
-**Score:** 🟡 7.5/10
+**Chinese (Simplified)** - Self-Reliance
+**Score:** 🟡 7.2/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original:**
-> Do, soul, do; abuse and contemn thyself; yet a while and the time for thee to respect thyself, will be at an end. Every man's happiness depends from himself, but behold thy life is almost at an end, whiles affording thyself no respect, thou dost make thy happiness to consist in the souls, and conceits of other men. Why should any of these things that happen externally, so much distract thee? Give thyself leisure to learn some good thing, and cease roving and wandering to and fro.
+> Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events. Great men have always done so, and confided themselves childlike to the genius of their age, betraying their perception that the absolutely trustworthy was seated at their heart, working through their hands, predominating in all their being.
 
 **Translation:**
-> Hazlo, alma mía, hazlo; abusa y desprecia de ti misma; pues pronto llegará el momento en que ya no podrás respetarte. La felicidad de cada hombre depende de sí mismo, pero mira, tu vida está casi acabada y, mientras no te otorgas ningún respeto, haces que tu felicidad dependa de las almas y las opiniones de los demás. ¿Por qué debería distraerte tanto cualquiera de estas cosas que suceden externamente? Date tiempo para aprender algo bueno y deja de vagar y errar de un lado a otro.
+> 相信你自己：每一颗心都随着那根铁弦而震动。接受天意为你安排的位置，接受你同时代人的社会，接受事件的关联。伟人总是这样做，他们像孩子般信赖时代的精神，流露出他们的一种觉知：那绝对值得信赖的力量就驻扎在他们心中，通过他们的双手在运作，主宰着他们的整个生命。
 
-**Feedback:** Grammar error: 'desprecia de ti misma' is incorrect (despreciar is transitive, no 'de'); should be 'despréciate'. Stoic gnomic register slightly flattened. −1.0 fluency, −0.5 style.
+**Feedback:** 'Genius of their age' rendered as '时代的精神' loses the personification central to Emerson's romantic imagery. Gnomic imperative tone flattened. −0.5 acc, −0.5 style.
 
 </details>
 

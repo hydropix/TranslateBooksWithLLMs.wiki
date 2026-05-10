@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.6/10 |
-| **Accuracy** | 7.7/10 |
-| **Fluency** | 8.3/10 |
-| **Style** | 7.9/10 |
-| **Total Tests** | 10 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Average Score** | 🟡 7.9/10 |
+| **Accuracy** | 8.1/10 |
+| **Fluency** | 8.4/10 |
+| **Style** | 8.2/10 |
+| **Total Tests** | 20 |
+| **Best Model** | [gemma4:31b](Model-gemma4-31b) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
 ---
@@ -23,34 +23,16 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.6 | 7.7 | 8.3 | 7.9 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 8.4 | 8.6 | 8.6 | 8.4 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.4 | 7.7 | 8.3 | 7.9 |
 
 ---
 
 ## Translation Examples
 
-### Meditations (Marcus Aurelius (trans. George Long), 1862)
-
-**Model:** gemma3:27b
-**Score:** 🟡 8.5/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> Do, soul, do; abuse and contemn thyself; yet a while and the time for thee to respect thyself, will be at an end. Every man's happiness depends from himself, but behold thy life is almost at an end, whiles affording thyself no respect, thou dost make thy happiness to consist in the souls, and conceits of other men. Why should any of these things that happen externally, so much distract thee? Give thyself leisure to learn some good thing, and cease roving and wandering to and fro.
-
-**Translation (Thai):**
-> จงทำเถิด ดวงวิญญาณเอ๋ย จงดูหมิ่นและเหยียดหยามตนเองต่อไปอีกสักพัก เพราะเวลาที่เจ้าจะเคารพตนเองกำลังจะหมดสิ้น ความสุขของคนแต่ละคนขึ้นอยู่กับตนเอง แต่ดูซิ ชีวิตของเจ้าใกล้จะสิ้นสุดแล้ว ในขณะที่เจ้าไม่เคารพตนเอง กลับไปยึดติดกับความคิดเห็นของผู้อื่น เหตุใดสิ่งต่างๆ ที่เกิดขึ้นภายนอกจึงทำให้เจ้าหงุดหงิดเสียได้ ให้เวลาตนเองเรียนรู้สิ่งดีๆ และเลิกเร่ร่อนไปมาเสียเถิด
-
-**Evaluator Feedback:**
-> Faithful Aurelius TH; 'ดูหมิ่นและเหยียดหยาม' captures 'abuse and contemn'.
-
-</details>
-
 ### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
-**Model:** gemma3:27b
+**Model:** gemma4:31b
 **Score:** 🟡 8.5/10
 
 <details>
@@ -60,16 +42,35 @@
 > Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation (Thai):**
-> ก่อนที่จะมีทฤษฎีสัมพัทธภาพ นักฟิสิกส์ต่างก็ยอมรับโดยปริยายว่าการระบุเวลามีความสำคัญอย่างแน่นอน กล่าวคือ เป็นอิสระจากสภาพการเคลื่อนที่ของกรอบอ้างอิง แต่เราเพิ่งได้เห็นว่าข้อสมมติฐานนี้ไม่สอดคล้องกับนิยามของความพร้อมกันที่ดูเป็นธรรมชาติ หากเราละทิ้งข้อสมมติฐานนี้ ความขัดแย้งระหว่างกฎการแพร่กระจายของแสงในสุญญากาศและหลักการสัมพัทธภาพ (ที่กล่าวไว้ในมาตราที่ VII) ก็จะหายไป
+> ก่อนการอุบัติขึ้นของทฤษฎีสัมพัทธภาพ ในทางฟิสิกส์มักมีการยอมรับกันโดยนัยเสมอมาว่า คำนิยามของเวลาเป็นสิ่งที่มีนัยสมบูรณ์ กล่าวคือ เวลาเป็นอิสระจากสถานะการเคลื่อนที่ของกรอบอ้างอิง แต่เราเพิ่งได้เห็นว่าสมมติฐานนี้ไม่สอดคล้องกับนิยามที่สมเหตุสมผลที่สุดของความพร้อมกัน ซึ่งหากเราละทิ้งสมมติฐานนี้ ความขัดแย้งระหว่างกฎการแพร่กระจายของแสงในสูญญากาศกับหลักการสัมพัทธภาพ (ซึ่งได้ขยายความไว้ในหัวข้อที่ VII) ก็จะหมดไป
 
 **Evaluator Feedback:**
-> Clean scientific TH; 'หลักการสัมพัทธภาพ' standard.
+> Clean Einstein TH with proper 'สูญญากาศ' and 'กรอบอ้างอิง'.
+
+</details>
+
+### Self-Reliance (Ralph Waldo Emerson, 1841)
+
+**Model:** gemma4:31b
+**Score:** 🟡 8.5/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events. Great men have always done so, and confided themselves childlike to the genius of their age, betraying their perception that the absolutely trustworthy was seated at their heart, working through their hands, predominating in all their being.
+
+**Translation (Thai):**
+> จงเชื่อมั่นในตนเอง เพราะหัวใจทุกดวงย่อมสั่นไหวไปตามแรงดึงของสายเหล็กเส้นนั้น จงยอมรับในตำแหน่งที่พระผู้สร้างได้กำหนดไว้ให้คุณ ยอมรับสังคมในยุคสมัยของคุณ และความเชื่อมโยงของเหตุการณ์ต่างๆ เหล่าบุรุษผู้ยิ่งใหญ่ล้วนปฏิบัติเช่นนี้ โดยมอบความไว้วางใจต่อจิตวิญญาณแห่งยุคสมัยอย่างบริสุทธิ์ใจดั่งเด็กน้อย ด้วยพวกเขาตระหนักดีว่า สิ่งที่เชื่อถือได้ที่สุดนั้นสถิตอยู่ที่หัวใจของตน ทำงานผ่านมือของตน และครอบคลุมอยู่ในทุกอณูของการดำรงอยู่
+
+**Evaluator Feedback:**
+> Faithful Emerson TH with 'สายเหล็ก' preserving the iron metaphor.
 
 </details>
 
 ### Moby-Dick (Herman Melville, 1851)
 
-**Model:** gemma3:27b
+**Model:** gemma4:31b
 **Score:** 🟡 8.5/10
 
 <details>
@@ -79,10 +80,10 @@
 > Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation. Whenever I find myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul, I account it high time to get to sea as soon as I can.
 
 **Translation (Thai):**
-> เรียกข้าว่าอิชเมลได้เลย เมื่อหลายปีก่อน—ไม่สำคัญว่าจะกี่ปีที่แล้ว—ตอนที่ข้าแทบไม่มีเงินในกระเป๋า และไม่มีอะไรบนบกที่จะดึงดูดความสนใจ ข้าคิดว่าจะออกเดินทางทางทะเลเพื่อสำรวจโลกแห่งสายน้ำ ข้ามีวิธีคลายความหดหู่และปรับสมดุลร่างกายด้วยการทำเช่นนี้ เมื่อใดที่ข้าเริ่มรู้สึกหงุดหงิดและปากมุ่น เมื่อใดที่จิตใจข้าหม่นหมองเหมือนเดือนพฤศจิกายนที่ฝนพรำ ข้าถือว่าถึงเวลาที่ต้องออกทะเลโดยเร็วที่สุด
+> เรียกฉันว่า อิชมาเอล เมื่อหลายปีก่อน—ไม่ต้องสนใจหรอกว่านานแค่ไหน—ในวันที่เงินในกระเป๋าแทบไม่มี และไม่มีสิ่งใดบนบกที่ดึงดูดใจเป็นพิเศษ ฉันจึงคิดว่าควรจะออกล่องเรือไปทั่วสักหน่อย เพื่อไปดูโลกในส่วนที่เป็นผืนน้ำ สิ่งนี้เป็นวิธีที่ฉันใช้ขับไล่ความหม่นหมองและปรับสมดุลให้ชีวิต เมื่อใดก็ตามที่ฉันรู้สึกว่าใบหน้าเริ่มบึ้งตึง เมื่อใดที่จิตวิญญาณของฉันเหมือนตกอยู่ในเดือนพฤศจิกายนที่ชื้นแฉะและมีฝนพรำ ฉันจะถือว่าถึงเวลาแล้วที่ต้องออกทะเลให้เร็วที่สุดเท่าที่จะทำได้
 
 **Evaluator Feedback:**
-> Strong literary TH Melville with archaic 'ข้า'; 'ปากมุ่น' apt for 'grim about the mouth'.
+> Faithful Moby TH; 'ปรับสมดุลให้ชีวิต' lightly expands 'regulating circulation' (-0.3 acc).
 
 </details>
 
@@ -94,8 +95,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 8 | 80.0% |
-| 🟠 Acceptable (5-6) | 2 | 20.0% |
+| 🟡 Good (7-8) | 18 | 90.0% |
+| 🟠 Acceptable (5-6) | 2 | 10.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

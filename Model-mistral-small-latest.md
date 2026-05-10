@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.1/10 |
+| **Average Score** | 🟡 8.0/10 |
 | **Accuracy** | 8.5/10 |
 | **Fluency** | 8.8/10 |
 | **Style** | 8.3/10 |
 | **Languages Tested** | 5 |
 | **Total Translations** | 45 |
-| **Best Language** | [Spanish](Language-spanish) (8.3) |
-| **Worst Language** | [English](Language-english) (7.8) |
+| **Best Language** | [French](Language-french) (8.2) |
+| **Worst Language** | [English](Language-english) (7.5) |
 
 ---
 
@@ -25,11 +25,11 @@
 
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
-| 1 | [Spanish](Language-spanish) | 🟡 8.3 | 8.8 | 8.8 | 8.3 |
-| 2 | [French](Language-french) | 🟡 8.3 | 8.6 | 8.8 | 8.5 |
-| 3 | [Vietnamese](Language-vietnamese) | 🟡 8.1 | 8.3 | 8.8 | 8.2 |
-| 4 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.0 | 8.5 | 8.7 | 8.0 |
-| 5 | [English](Language-english) | 🟡 7.8 | 7.9 | 8.9 | 8.1 |
+| 1 | [French](Language-french) | 🟡 8.2 | 8.6 | 8.8 | 8.5 |
+| 2 | [Vietnamese](Language-vietnamese) | 🟡 8.1 | 8.3 | 8.8 | 8.2 |
+| 3 | [Spanish](Language-spanish) | 🟡 8.1 | 8.8 | 8.8 | 8.3 |
+| 4 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.9 | 8.5 | 8.7 | 8.0 |
+| 5 | [English](Language-english) | 🟡 7.5 | 7.9 | 8.9 | 8.1 |
 
 
 ---
@@ -40,18 +40,18 @@
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Spanish](Language-spanish) | 🟡 8.3 | 8.8 | 8.8 | 8.3 |
-| [French](Language-french) | 🟡 8.3 | 8.6 | 8.8 | 8.5 |
-| [English](Language-english) | 🟡 7.8 | 7.9 | 8.9 | 8.1 |
+| [French](Language-french) | 🟡 8.2 | 8.6 | 8.8 | 8.5 |
+| [Spanish](Language-spanish) | 🟡 8.1 | 8.8 | 8.8 | 8.3 |
+| [English](Language-english) | 🟡 7.5 | 7.9 | 8.9 | 8.1 |
 
-**Category Average:** 🟡 8.2
+**Category Average:** 🟡 7.9
 
 ### Asian Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
 | [Vietnamese](Language-vietnamese) | 🟡 8.1 | 8.3 | 8.8 | 8.2 |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.0 | 8.5 | 8.7 | 8.0 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.9 | 8.5 | 8.7 | 8.0 |
 
 **Category Average:** 🟡 8.0
 
@@ -62,26 +62,26 @@
 
 ### Best Translation
 
-**Chinese (Simplified)** - The Picture of Dorian Gray
-**Score:** 🟡 8.5/10
+**Chinese (Simplified)** - Moby-Dick
+**Score:** 🟡 8.6/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original:**
-> The studio was filled with the rich odour of roses, and when the light summer wind stirred amidst the trees of the garden, there came through the open door the heavy scent of the lilac, or the more delicate perfume of the pink-flowering thorn. From the corner of the divan of Persian saddle-bags on which he was lying, smoking, as was his custom, innumerable cigarettes, Lord Henry Wotton could just catch the gleam of the honey-sweet and honey-coloured blossoms of a laburnum.
+> Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation. Whenever I find myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul, I account it high time to get to sea as soon as I can.
 
 **Translation:**
-> 工作室里弥漫着浓郁的玫瑰芳香。当夏日微风在花园的树丛中轻轻拂过时，透过敞开的房门，便飘来紫丁香浓烈的气息，或是开着粉红小花的山楂那更为清幽的芬芳。亨利·沃顿勋爵斜倚在一张波斯马鞍袋式的长榻上，如同他惯常的那样，一边吞云吐雾地抽着无数根香烟，一边从那长榻的角落里，恰好瞥见了一丛金黄色的、蜜甜般芬芳的金链花在闪闪发光。
+> 叫我以实玛利吧。多年以前——具体多久，恕我无法细说——囊中羞涩，岸上也无甚可留恋之事，我便想四处航行，领略一下这水天一色的世界。这是我排遣忧郁、调和气血的法子。每当我察觉心情阴郁、面色阴沉之时；每当灵魂深处阴雨连绵、寒气逼人之际，我便认为该当尽快出海远行。
 
-**Feedback:** Botanical and material terms accurate (山楂 hawthorn, 金链花 laburnum, 波斯马鞍袋). 闪闪发光 mildly inflates 'gleam'; otherwise the ornate Wilde register holds up cleanly.
+**Feedback:** Strong rendering: 以实玛利 (standard biblical), 囊中羞涩 (classical idiom for poverty), 忧郁 for 'spleen' all correct. Minor expansion 寒气逼人 added to 'drizzly November' but stays in register.
 
 </details>
 
 ### Worst Translation
 
 **Chinese (Simplified)** - Pride and Prejudice
-**Score:** 🟠 6.0/10
+**Score:** 🟠 6.2/10
 
 <details>
 <summary>View Translation</summary>

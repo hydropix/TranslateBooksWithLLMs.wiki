@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.8/10 |
-| **Accuracy** | 8.1/10 |
+| **Average Score** | 🟡 7.9/10 |
+| **Accuracy** | 8.2/10 |
 | **Fluency** | 8.2/10 |
-| **Style** | 7.9/10 |
-| **Total Tests** | 10 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Style** | 8.0/10 |
+| **Total Tests** | 20 |
+| **Best Model** | [gemma4:31b](Model-gemma4-31b) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma4:31b](Model-gemma4-31b) | 🟡 8.0 | 8.3 | 8.3 | 8.1 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.8 | 8.1 | 8.2 | 7.9 |
 
 ---
@@ -31,8 +32,8 @@
 
 ### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
-**Model:** gemma3:27b
-**Score:** 🟡 8.5/10
+**Model:** gemma4:31b
+**Score:** 🟡 8.6/10
 
 <details>
 <summary>View Translation</summary>
@@ -41,10 +42,10 @@
 > Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation (German):**
-> Bevor die Relativitätstheorie entstand, wurde in der Physik stillschweigend davon ausgegangen, dass die Angabe der Zeit eine absolute Bedeutung habe, d.h. dass sie unabhängig vom Bewegungszustand des Bezugssystems sei. Wir haben jedoch gerade gesehen, dass dieser Annahme die natürlichste Definition von Gleichzeitigkeit widerspricht; wenn wir diese Annahme aufgeben, verschwindet der Konflikt zwischen dem Gesetz der Lichtausbreitung im Vakuum und dem Relativitätsprinzip (das in Abschnitt VII entwi
+> Vor dem Aufkommen der Relativitätstheorie war in der Physik stets stillschweigend davon ausgegangen, dass die Zeitangabe eine absolute Bedeutung habe, d. h. dass sie unabhängig vom Bewegungszustand des Bezugskörpers sei. Wir haben jedoch gerade gesehen, dass diese Annahme mit der natürlichsten Definition der Gleichzeitigkeit unvereinbar ist; wenn wir auf diese Annahme verzichten, so verschwindet der Konflikt zwischen dem Gesetz der Lichtausbreitung im Vakuum und dem Relativitätsprinzip (das in A
 
 **Evaluator Feedback:**
-> Clear, accurate scientific German; 'Bewegungszustand des Bezugssystems' is correct; minor reframing of 'body of reference' as 'Bezugssystem'.
+> Clean Einstein DE with 'im Vakuum' and 'Bezugskörper'; logical connectors well-handled.
 
 </details>
 
@@ -67,22 +68,22 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
+### The Picture of Dorian Gray (Oscar Wilde, 1890)
 
-**Model:** gemma3:27b
+**Model:** gemma4:31b
 **Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived. I did not wish to live what was not life, living is so dear; nor did I wish to practise resignation, unless it was quite necessary. I wanted to live deep and suck out all the marrow of life.
+> The studio was filled with the rich odour of roses, and when the light summer wind stirred amidst the trees of the garden, there came through the open door the heavy scent of the lilac, or the more delicate perfume of the pink-flowering thorn. From the corner of the divan of Persian saddle-bags on which he was lying, smoking, as was his custom, innumerable cigarettes, Lord Henry Wotton could just catch the gleam of the honey-sweet and honey-coloured blossoms of a laburnum.
 
 **Translation (German):**
-> Ich ging in den Wald, weil ich bewusst leben wollte, nur den wesentlichen Tatsachen des Lebens gegenüberstehen und sehen, ob ich nicht lernen könnte, was er mir zu lehren hatte, und nicht, wenn ich sterben sollte, feststellen, dass ich nie wirklich gelebt hatte. Ich wollte nicht ein Leben führen, das kein Leben war, denn das Leben ist so kostbar; und ich wollte auch keine Resignation üben, es sei denn, sie wäre unbedingt notwendig. Ich wollte tief leben und das ganze Mark aus dem Leben saugen.
+> Das Studio war erfüllt vom schweren Duft der Rosen, und wenn der leichte Sommerwind durch die Bäume des Gartens wehte, drang durch die offene Tür das kräftige Aroma des Flieders oder der zartere Duft des rosablühenden Weißdorns herein. Von der Ecke des Divans aus persischen Satteltaschen, auf dem er lag und wie seiner Gewohnheit entsprechend zahllose Zigaretten rauchte, konnte Lord Henry Wotton gerade so den Glanz der honigsüßen und honigfarbenen Blüten eines Goldregens erahnen.
 
 **Evaluator Feedback:**
-> Captures Thoreau's deliberate-life metaphor and contemplative tone; the marrow image preserved.
+> Strong Wilde DE with correct Weißdorn (hawthorn), Goldregen (laburnum) and persische Satteltaschen — botany on point.
 
 </details>
 
@@ -94,7 +95,7 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 10 | 100.0% |
+| 🟡 Good (7-8) | 20 | 100.0% |
 | 🟠 Acceptable (5-6) | 0 | 0.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |

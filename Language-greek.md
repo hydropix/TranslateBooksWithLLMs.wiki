@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.7/10 |
-| **Accuracy** | 7.9/10 |
-| **Fluency** | 8.2/10 |
-| **Style** | 7.8/10 |
-| **Total Tests** | 10 |
+| **Average Score** | 🟠 7.0/10 |
+| **Accuracy** | 7.8/10 |
+| **Fluency** | 7.2/10 |
+| **Style** | 7.5/10 |
+| **Total Tests** | 20 |
 | **Best Model** | [gemma3:27b](Model-gemma3-27b) |
-| **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Worst Model** | [gemma4:31b](Model-gemma4-31b) |
 
 ---
 
@@ -24,6 +24,7 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.7 | 7.9 | 8.2 | 7.8 |
+| [gemma4:31b](Model-gemma4-31b) | 🟠 6.2 | 7.7 | 6.2 | 7.2 |
 
 ---
 
@@ -94,9 +95,9 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 9 | 90.0% |
-| 🟠 Acceptable (5-6) | 1 | 10.0% |
-| 🔴 Poor (3-4) | 0 | 0.0% |
+| 🟡 Good (7-8) | 13 | 65.0% |
+| 🟠 Acceptable (5-6) | 6 | 30.0% |
+| 🔴 Poor (3-4) | 1 | 5.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

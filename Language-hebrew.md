@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.7/10 |
-| **Accuracy** | 7.8/10 |
-| **Fluency** | 7.8/10 |
-| **Style** | 8.0/10 |
-| **Total Tests** | 10 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Average Score** | 🟡 7.8/10 |
+| **Accuracy** | 8.0/10 |
+| **Fluency** | 8.0/10 |
+| **Style** | 8.1/10 |
+| **Total Tests** | 20 |
+| **Best Model** | [gemma4:31b](Model-gemma4-31b) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma4:31b](Model-gemma4-31b) | 🟡 7.8 | 8.2 | 8.1 | 8.2 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.7 | 7.8 | 7.8 | 8.0 |
 
 ---
@@ -67,22 +68,22 @@
 
 </details>
 
-### Relativity: The Special and General Theory (Albert Einstein, 1920)
+### Self-Reliance (Ralph Waldo Emerson, 1841)
 
-**Model:** gemma3:27b
-**Score:** 🟡 8.0/10
+**Model:** gemma4:31b
+**Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
+> Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events. Great men have always done so, and confided themselves childlike to the genius of their age, betraying their perception that the absolutely trustworthy was seated at their heart, working through their hands, predominating in all their being.
 
 **Translation (Hebrew):**
-> ובטרם התפתחה תורת היחסות, תמיד הניחו באופן שבשתק בפיזיקה כי לציון הזמן יש משמעות מוחלטת, כלומר, שהיא בלתי תלויה במצב התנועה של מערכת הייחוס. אך ראינו זה עתה שהנחה זו אינה מתיישבת עם ההגדרה הטבעית ביותר של סימולטניות; אם נוותר על הנחה זו, אז הסתירה בין חוק התפשטות האור בריק ובין עקרון היחסות (שפותח בסעיף VII) תיעלם.
+> בטח בעצמך: כל לב רוטט למיתר ברזל זה. קבל את מקומך כפי שקבעה ההשגחה העליונה, את חברת בני דורך ואת רצף האירועים. אנשים גדולים תמיד נהגו כך, והסמיכו כילדים על הגאונות של תקופתם, מתוך הבנה כי הדבר המהימן מכולם שוכן בליבם, פועל דרך ידיהם ושולט בכל הווייתם.
 
 **Evaluator Feedback:**
-> Coinage 'באופן שבשתק' for 'tacitly' (should be 'בשתיקה'/'באופן מובלע'); otherwise clean. (-0.5 flu)
+> Faithful Emerson HE with 'מיתר ברזל' preserving iron-string.
 
 </details>
 
@@ -94,8 +95,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 9 | 90.0% |
-| 🟠 Acceptable (5-6) | 1 | 10.0% |
+| 🟡 Good (7-8) | 19 | 95.0% |
+| 🟠 Acceptable (5-6) | 1 | 5.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

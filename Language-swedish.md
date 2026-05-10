@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.3/10 |
+| **Average Score** | 🟡 8.0/10 |
 | **Accuracy** | 8.3/10 |
-| **Fluency** | 8.6/10 |
+| **Fluency** | 8.4/10 |
 | **Style** | 8.3/10 |
-| **Total Tests** | 10 |
+| **Total Tests** | 20 |
 | **Best Model** | [gemma3:27b](Model-gemma3-27b) |
-| **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Worst Model** | [gemma4:31b](Model-gemma4-31b) |
 
 ---
 
@@ -23,30 +23,12 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma3:27b](Model-gemma3-27b) | 🟡 8.3 | 8.3 | 8.6 | 8.3 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 8.1 | 8.3 | 8.6 | 8.3 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 8.0 | 8.3 | 8.2 | 8.2 |
 
 ---
 
 ## Translation Examples
-
-### Relativity: The Special and General Theory (Albert Einstein, 1920)
-
-**Model:** gemma3:27b
-**Score:** 🟡 8.5/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
-
-**Translation (Swedish):**
-> Innan relativitetsteorin framkom hade man inom fysiken alltid tyst antagit att tidsangivelsen hade en absolut betydelse, det vill säga att den var oberoende av referenssystemets rörelsetillstånd. Men vi har just sett att detta antagande är oförenligt med den mest naturliga definitionen av samtidighet; om vi avvisar detta antagande, försvinner konflikten mellan ljusets utbredningslag i vakuum och relativitetsprincipen (som utvecklades i avsnitt VII).
-
-**Evaluator Feedback:**
-> Clean SV Einstein; 'referenssystemets rörelsetillstånd' precise.
-
-</details>
 
 ### Self-Reliance (Ralph Waldo Emerson, 1841)
 
@@ -86,6 +68,25 @@
 
 </details>
 
+### Meditations (Marcus Aurelius (trans. George Long), 1862)
+
+**Model:** gemma4:31b
+**Score:** 🟡 8.5/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> Do, soul, do; abuse and contemn thyself; yet a while and the time for thee to respect thyself, will be at an end. Every man's happiness depends from himself, but behold thy life is almost at an end, whiles affording thyself no respect, thou dost make thy happiness to consist in the souls, and conceits of other men. Why should any of these things that happen externally, so much distract thee? Give thyself leisure to learn some good thing, and cease roving and wandering to and fro.
+
+**Translation (Swedish):**
+> Gör det, själ, gör det; förakt och förnedra dig själv; snart är tiden ute för dig att visa dig själv respekt. Varje människas lycka beror på henne själv, men se, ditt liv är nästan till ända, och medan du förvägrar dig själv respekt, låter du din lycka bero på andra människors själar och nycker. Varför låter du dessa yttre ting distrahera dig så mycket? Ge dig själv tid att lära dig något gott, och upphör att flacka och vandra fram och tillbaka.
+
+**Evaluator Feedback:**
+> Stoic SV with 'nycker' apt for 'conceits'; archaic invocation holds.
+
+</details>
+
 
 ---
 
@@ -94,8 +95,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 10 | 100.0% |
-| 🟠 Acceptable (5-6) | 0 | 0.0% |
+| 🟡 Good (7-8) | 19 | 95.0% |
+| 🟠 Acceptable (5-6) | 1 | 5.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

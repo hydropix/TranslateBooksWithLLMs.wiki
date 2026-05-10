@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.1/10 |
+| **Average Score** | 🟡 7.9/10 |
 | **Accuracy** | 8.2/10 |
-| **Fluency** | 8.3/10 |
-| **Style** | 8.2/10 |
-| **Total Tests** | 10 |
+| **Fluency** | 8.2/10 |
+| **Style** | 8.1/10 |
+| **Total Tests** | 20 |
 | **Best Model** | [gemma3:27b](Model-gemma3-27b) |
-| **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Worst Model** | [gemma4:31b](Model-gemma4-31b) |
 
 ---
 
@@ -23,7 +23,8 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma3:27b](Model-gemma3-27b) | 🟡 8.1 | 8.2 | 8.3 | 8.2 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 8.0 | 8.2 | 8.3 | 8.2 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 7.8 | 8.3 | 8.1 | 8.1 |
 
 ---
 
@@ -67,7 +68,7 @@
 
 </details>
 
-### On the Origin of Species (Charles Darwin, 1859)
+### The Innocents Abroad (Mark Twain, 1869)
 
 **Model:** gemma3:27b
 **Score:** 🟡 8.5/10
@@ -76,13 +77,13 @@
 <summary>View Translation</summary>
 
 **Original (English):**
-> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
+> It seems to me that whenever I glory to think that for once I have discovered an ancient painting that is beautiful and worthy of all praise, the pleasure it gives me is an infallible proof that it is not a beautiful picture and not in any wise worthy of commendation. This very thing has occurred more times than I can mention, in Venice. In every single instance the guide has crushed out my swelling enthusiasm with the remark: “It is nothing--it is of the Renaissance.”
 
 **Translation (Tamil):**
-> நான் தற்போது வெளியிடும் இந்தச் சுருக்கம் நிச்சயமாக முழுமையற்றதாகவே இருக்கும். எனது கூற்றுகளுக்கான குறிப்புகள் மற்றும் அதிகாரப்பூர்வ ஆதாரங்களை இங்கே வழங்க இயலாது; மேலும், எனது துல்லியத்தின் மீது வாசகர் ஏதேனும் நம்பிக்கை வைப்பார் என்று நான் நம்புகிறேன். தவறுகள் நுழைந்திருக்கலாம் என்பதில் சந்தேகமில்லை, இருப்பினும் நம்பகமான ஆதாரங்களை மட்டுமே நம்பி நான் எப்போதும் கவனமாக இருந்தேன் என்று நம்புகிறேன். நான் இங்கு சில விளக்கங்களுக்காக சில உண்மைகளுடன், நான் வந்தடைந்த பொதுவான முடிவுகளை மட்டுமே வழங்க முடியும
+> எனக்குத் தோன்றுகிறது, நான் ஒரு பழமையான ஓவியத்தைக் கண்டுபிடித்து, அது அழகானது என்றும், அனைத்துப் புகழ்ச்சிக்கும் உரியது என்றும் நினைக்கும் போதெல்லாம், அது தரும் மகிழ்ச்சியே அது அழகான படம் இல்லை என்பதற்கும், பாராட்டுக்குரியது அல்ல என்பதற்கும் தவறாத சான்றாக இருக்கிறது. இது போன்ற ஒரு விஷயம் வெனிஸில் பலமுறை நிகழ்ந்துள்ளது, எண்ணிலடங்காத அளவுக்கு. ஒவ்வொரு முறையும், வழிகாட்டி என் பெருகிவரும் ஆர்வத்தை, “இது ஒன்றுமில்லை—இது மறுமலர்ச்சிக் காலத்தது” என்ற ஒரே வார்த்தையில் அடக்கிவிடுகிறார்.
 
 **Evaluator Feedback:**
-> Solid Darwin TA; the formal scientific register preserved.
+> Strong Twain TA; 'மறுமலர்ச்சிக் காலத்தது' for Renaissance correct.
 
 </details>
 
@@ -94,8 +95,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 10 | 100.0% |
-| 🟠 Acceptable (5-6) | 0 | 0.0% |
+| 🟡 Good (7-8) | 18 | 90.0% |
+| 🟠 Acceptable (5-6) | 2 | 10.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

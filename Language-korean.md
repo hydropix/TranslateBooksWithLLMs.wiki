@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.7/10 |
-| **Accuracy** | 7.8/10 |
-| **Fluency** | 7.8/10 |
-| **Style** | 7.7/10 |
-| **Total Tests** | 10 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Average Score** | 🟡 8.0/10 |
+| **Accuracy** | 8.2/10 |
+| **Fluency** | 8.2/10 |
+| **Style** | 8.0/10 |
+| **Total Tests** | 20 |
+| **Best Model** | [gemma4:31b](Model-gemma4-31b) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma4:31b](Model-gemma4-31b) | 🟡 8.3 | 8.6 | 8.7 | 8.3 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.7 | 7.8 | 7.8 | 7.7 |
 
 ---
@@ -48,29 +49,29 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
+### Meditations (Marcus Aurelius (trans. George Long), 1862)
 
-**Model:** gemma3:27b
+**Model:** gemma4:31b
 **Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived. I did not wish to live what was not life, living is so dear; nor did I wish to practise resignation, unless it was quite necessary. I wanted to live deep and suck out all the marrow of life.
+> Do, soul, do; abuse and contemn thyself; yet a while and the time for thee to respect thyself, will be at an end. Every man's happiness depends from himself, but behold thy life is almost at an end, whiles affording thyself no respect, thou dost make thy happiness to consist in the souls, and conceits of other men. Why should any of these things that happen externally, so much distract thee? Give thyself leisure to learn some good thing, and cease roving and wandering to and fro.
 
 **Translation (Korean):**
-> 나는 삶을 의도적으로 살고 싶어서 숲으로 갔다. 삶의 본질적인 사실에만 정면으로 맞서고, 그것이 가르쳐 줄 수 있는 것을 배우고자 했으며, 죽음을 맞이했을 때 삶을 살지 않았다는 것을 깨닫지 않기 위해서였다. 생명이 너무 소중한 만큼, 진정한 삶이 아닌 삶을 살고 싶지 않았고, 꼭 필요하지 않다면 체념하는 것도 원치 않았다. 나는 깊이 살고 삶의 골수를 빨아내고 싶었다.
+> 하라, 영혼아, 하라. 자신을 학대하고 경멸하라. 머지않아 스스로를 돌볼 시간조차 끝이 날 것이다. 모든 이의 행복은 자신에게 달려 있거늘, 보라, 네 삶은 거의 다해가는데도 정작 자신은 돌보지 않은 채 타인의 영혼과 생각에 네 행복을 맡기고 있구나. 외적인 일들이 어찌 너를 이토록 혼란스럽게 하는가? 방황하며 여기저기 떠도는 것을 멈추고, 선한 것을 배울 수 있도록 스스로에게 여유를 주어라.
 
 **Evaluator Feedback:**
-> Faithful Thoreau; the marrow image '삶의 골수를 빨아내고' preserved.
+> Gnomic Stoic voice in KO with archaic 하라 imperative; faithful aphoristic register.
 
 </details>
 
 ### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
-**Model:** gemma3:27b
-**Score:** 🟡 8.0/10
+**Model:** gemma4:31b
+**Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
@@ -79,10 +80,10 @@
 > Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation (Korean):**
-> 상대성 이론이 등장하기 전까지 물리학에서는 시간의 표기가 절대적인 의미를 지닌다고, 즉 기준계의 운동 상태와 무관하다고 묵시적으로 가정해 왔습니다. 하지만 방금 우리는 이러한 가정이 동시성의 가장 자연스러운 정의와 양립할 수 없다는 것을 보았습니다. 이 가정을 버린다면 진공 중에서의 광의 전파 법칙과 제7장에서 다룬 상대성 원리 사이의 모순이 해소됩니다.
+> 상대성 이론이 등장하기 전까지 물리학에서는 시간의 개념이 절대적인 의미를 갖는다는 것, 즉 시간이 기준계의 운동 상태와 무관하다는 것이 언제나 암묵적으로 전제되어 왔습니다. 하지만 우리는 이러한 가정이 동시성의 가장 자연스러운 정의와 양립할 수 없음을 방금 확인했습니다. 만약 이 가정을 버린다면, 진공에서의 빛의 전파 법칙과 (제7절에서 다루는) 상대성 원리 사이의 충돌은 사라지게 됩니다.
 
 **Evaluator Feedback:**
-> Solid scientific KR; '광의 전파' uses Sino-Korean while modern usage prefers '빛의 전파'. (-0.3 flu)
+> Clean physics KO with 기준계 (reference frame) and 진공 (vacuum) conventions.
 
 </details>
 
@@ -94,7 +95,7 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 10 | 100.0% |
+| 🟡 Good (7-8) | 20 | 100.0% |
 | 🟠 Acceptable (5-6) | 0 | 0.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |

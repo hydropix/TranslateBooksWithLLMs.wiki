@@ -9,7 +9,7 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.2/10 |
+| **Average Score** | 🟡 7.8/10 |
 | **Accuracy** | 8.8/10 |
 | **Fluency** | 8.8/10 |
 | **Style** | 8.3/10 |
@@ -23,19 +23,38 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.4 | 9.0 | 8.8 | 8.4 |
-| [mistral-small-latest](Model-mistral-small-latest) | 🟡 8.3 | 8.8 | 8.8 | 8.3 |
-| [gemma4:31b](Model-gemma4-31b) | 🟡 8.3 | 8.9 | 8.7 | 8.4 |
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.8 | 8.7 | 8.7 | 8.0 |
+| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.3 | 9.0 | 8.8 | 8.4 |
+| [mistral-small-latest](Model-mistral-small-latest) | 🟡 8.1 | 8.8 | 8.8 | 8.3 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 7.8 | 8.9 | 8.7 | 8.4 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.2 | 8.7 | 8.7 | 8.0 |
 
 ---
 
 ## Translation Examples
 
+### Relativity: The Special and General Theory (Albert Einstein, 1920)
+
+**Model:** gemini-3.1-flash-lite
+**Score:** 🟡 8.6/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
+
+**Translation (Spanish):**
+> Antes de la llegada de la teoría de la relatividad, siempre se había asumido tácitamente en física que la indicación del tiempo tenía un significado absoluto, es decir, que es independiente del estado de movimiento del cuerpo de referencia. Pero acabamos de ver que esta suposición es incompatible con la definición más natural de simultaneidad; si descartamos esta suposición, entonces el conflicto entre la ley de propagación de la luz en el vacío y el principio de relatividad (desarrollado en la 
+
+**Evaluator Feedback:**
+> Standard Spanish physics register (cuerpo de referencia, en el vacío, simultaneidad). All hedges and connectors preserved.
+
+</details>
+
 ### Pride and Prejudice (Jane Austen, 1813)
 
 **Model:** gemini-3.1-flash-lite
-**Score:** 🟡 8.7/10
+**Score:** 🟡 8.6/10
 
 <details>
 <summary>View Translation</summary>
@@ -51,41 +70,22 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
+### The Innocents Abroad (Mark Twain, 1869)
 
 **Model:** gemini-3.1-flash-lite
-**Score:** 🟡 8.7/10
+**Score:** 🟡 8.6/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived. I did not wish to live what was not life, living is so dear; nor did I wish to practise resignation, unless it was quite necessary. I wanted to live deep and suck out all the marrow of life.
+> It seems to me that whenever I glory to think that for once I have discovered an ancient painting that is beautiful and worthy of all praise, the pleasure it gives me is an infallible proof that it is not a beautiful picture and not in any wise worthy of commendation. This very thing has occurred more times than I can mention, in Venice. In every single instance the guide has crushed out my swelling enthusiasm with the remark: “It is nothing--it is of the Renaissance.”
 
 **Translation (Spanish):**
-> Fui a los bosques porque quería vivir deliberadamente, enfrentarme solo a los hechos esenciales de la vida y ver si podía aprender lo que ella tenía que enseñar, para no descubrir, al llegar la hora de mi muerte, que no había vivido. No quería vivir lo que no fuera vida, pues vivir es algo muy preciado; ni tampoco deseaba practicar la resignación, a menos que fuera estrictamente necesario. Quería vivir profundamente y extraer todo el tuétano de la vida.
+> Me parece que siempre que me vanaglorio de pensar que por una vez he descubierto una pintura antigua que es hermosa y digna de toda alabanza, el placer que me produce es una prueba infalible de que no es un cuadro hermoso y que de ninguna manera merece ser elogiado. Esto mismo me ha ocurrido más veces de las que puedo contar, en Venecia. En cada uno de los casos, el guía ha aplastado mi creciente entusiasmo con el comentario: «No es nada; es del Renacimiento».
 
 **Evaluator Feedback:**
-> 'Tuétano de la vida' for 'marrow of life' matches the canonical Spanish Walden translation. Contemplative tone reads beautifully.
-
-</details>
-
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
-
-**Model:** gemini-3.1-flash-lite
-**Score:** 🟡 8.5/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> The studio was filled with the rich odour of roses, and when the light summer wind stirred amidst the trees of the garden, there came through the open door the heavy scent of the lilac, or the more delicate perfume of the pink-flowering thorn. From the corner of the divan of Persian saddle-bags on which he was lying, smoking, as was his custom, innumerable cigarettes, Lord Henry Wotton could just catch the gleam of the honey-sweet and honey-coloured blossoms of a laburnum.
-
-**Translation (Spanish):**
-> El estudio estaba lleno del rico aroma de las rosas, y cuando el ligero viento veraniego se agitaba entre los árboles del jardín, llegaba a través de la puerta abierta el intenso perfume de las lilas o el aroma más delicado de los espinos rosados. Desde el rincón del diván de alforjas persas en el que estaba tumbado, fumando, como era su costumbre, innumerables cigarrillos, Lord Henry Wotton apenas podía vislumbrar el brillo de las flores de laburno, dulces como la miel y del color de la miel.
-
-**Evaluator Feedback:**
-> Botanical/material lexicon excellent: alforjas persas, espinos rosados, laburno all correct. Wilde's ornate prose preserved with minimal loss.
+> Twain's mock-elevated register kept ('me vanaglorio', 'aplastado'). 'Creciente entusiasmo' slightly less visceral than 'swelling'. −0.3 style.
 
 </details>
 
@@ -97,8 +97,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 39 | 97.5% |
-| 🟠 Acceptable (5-6) | 1 | 2.5% |
+| 🟡 Good (7-8) | 38 | 95.0% |
+| 🟠 Acceptable (5-6) | 2 | 5.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

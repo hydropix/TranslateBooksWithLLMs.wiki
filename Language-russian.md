@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.8/10 |
-| **Accuracy** | 7.9/10 |
-| **Fluency** | 8.3/10 |
-| **Style** | 7.8/10 |
-| **Total Tests** | 10 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Average Score** | 🟡 7.9/10 |
+| **Accuracy** | 8.2/10 |
+| **Fluency** | 8.4/10 |
+| **Style** | 8.1/10 |
+| **Total Tests** | 20 |
+| **Best Model** | [gemma4:31b](Model-gemma4-31b) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
 ---
@@ -23,7 +23,8 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.8 | 7.9 | 8.3 | 7.8 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 8.2 | 8.6 | 8.5 | 8.3 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.6 | 7.9 | 8.3 | 7.8 |
 
 ---
 
@@ -48,7 +49,7 @@
 
 </details>
 
-### Moby-Dick (Herman Melville, 1851)
+### Pride and Prejudice (Jane Austen, 1813)
 
 **Model:** gemma3:27b
 **Score:** 🟡 8.5/10
@@ -57,32 +58,32 @@
 <summary>View Translation</summary>
 
 **Original (English):**
-> Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation. Whenever I find myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul, I account it high time to get to sea as soon as I can.
+> It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
 
 **Translation (Russian):**
-> Зовите меня Измаилом. Лет несколько назад — сколько именно, уже и не помню — не имея почти никаких денег в кошельке и не находя на берегу ничего, что могло бы меня увлечь, я подумал попытать счастья в море и посмотреть на водные просторы. Это у меня способ прогнать хандру и привести в порядок кровообращение. Когда я замечаю, что губы мои скривлены в гримасе; когда в моей душе стоит сырой, моросящий ноябрь, я считаю, что пора как можно скорее отправляться в плавание.
+> Всем известно, что холостой мужчина с состоянием непременно должен искать жену. Как бы мало ни были известны его чувства и намерения при появлении в новом окружении, эта истина настолько глубоко укоренилась в сознании местных семей, что его считают законной собственностью одной из их дочерей.
 
 **Evaluator Feedback:**
-> Idiomatic Russian Melville; matches the canonical opening rhythm and tone.
+> Strong Russian Austen; 'законной собственностью' preserves the wry irony.
 
 </details>
 
-### On the Origin of Species (Charles Darwin, 1859)
+### Meditations (Marcus Aurelius (trans. George Long), 1862)
 
-**Model:** gemma3:27b
+**Model:** gemma4:31b
 **Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
+> Do, soul, do; abuse and contemn thyself; yet a while and the time for thee to respect thyself, will be at an end. Every man's happiness depends from himself, but behold thy life is almost at an end, whiles affording thyself no respect, thou dost make thy happiness to consist in the souls, and conceits of other men. Why should any of these things that happen externally, so much distract thee? Give thyself leisure to learn some good thing, and cease roving and wandering to and fro.
 
 **Translation (Russian):**
-> Настоящая Аннотация, которую я сейчас публикую, неизбежно будет содержать недостатки. Я не могу здесь приводить ссылки и источники для всех своих утверждений и должен полагаться на то, что читатель проявит некоторое доверие к моей точности. Безусловно, ошибки могли закрасться, хотя я надеюсь, что всегда проявлял осторожность, опираясь исключительно на авторитетные источники. Здесь я могу представить лишь общие выводы, к которым я пришел, с несколькими фактами для иллюстрации, но, надеюсь, в боль
+> Действуй, душа, действуй; предавайся самобичеванию и презирай себя; ведь пройдет совсем немного времени, и час, когда ты мог бы проявить уважение к себе, подойдет к концу. Счастье каждого человека зависит от него самого, но посмотри: твоя жизнь почти истлела, а ты, не почитая себя, вверяешь свое счастье душам и прихотям других людей. Почему всё это внешнее столь сильно смущает тебя? Дай себе время постичь что-то благое и прекрати свои бесцельные скитания и блуждания.
 
 **Evaluator Feedback:**
-> Clean Russian scientific Darwin; preserves the qualified hedging.
+> Stoic register holds in RU with 'самобичеванию' and 'презирай'; 'истлела' apt.
 
 </details>
 
@@ -94,8 +95,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 8 | 80.0% |
-| 🟠 Acceptable (5-6) | 2 | 20.0% |
+| 🟡 Good (7-8) | 18 | 90.0% |
+| 🟠 Acceptable (5-6) | 2 | 10.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

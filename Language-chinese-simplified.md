@@ -9,7 +9,7 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.9/10 |
+| **Average Score** | 🟡 7.7/10 |
 | **Accuracy** | 8.6/10 |
 | **Fluency** | 8.7/10 |
 | **Style** | 8.1/10 |
@@ -23,10 +23,10 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.3 | 8.9 | 8.8 | 8.3 |
-| [gemma4:31b](Model-gemma4-31b) | 🟡 8.1 | 8.6 | 9.0 | 8.1 |
-| [mistral-small-latest](Model-mistral-small-latest) | 🟡 8.0 | 8.5 | 8.7 | 8.0 |
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.4 | 8.2 | 8.5 | 7.8 |
+| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.2 | 8.9 | 8.8 | 8.3 |
+| [mistral-small-latest](Model-mistral-small-latest) | 🟡 7.9 | 8.5 | 8.7 | 8.0 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 7.8 | 8.6 | 9.0 | 8.1 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.1 | 8.2 | 8.5 | 7.8 |
 
 ---
 
@@ -54,7 +54,7 @@
 ### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
 **Model:** gemini-3.1-flash-lite
-**Score:** 🟡 8.5/10
+**Score:** 🟡 8.6/10
 
 <details>
 <summary>View Translation</summary>
@@ -70,22 +70,22 @@
 
 </details>
 
-### On the Origin of Species (Charles Darwin, 1859)
+### Pride and Prejudice (Jane Austen, 1813)
 
 **Model:** gemini-3.1-flash-lite
-**Score:** 🟡 8.5/10
+**Score:** 🟡 8.6/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
+> It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
 
 **Translation (Chinese (Simplified)):**
-> 我现今发表的这部摘要，必然是不完善的。在此，我无法为我的各项陈述一一列出参考文献和权威依据；我只能恳请读者对我的准确性给予一定的信任。毫无疑问，书中难免会有疏漏之处，但我希望自己始终保持审慎，仅采信可靠的权威资料。在此，我只能给出我所达成的总体结论，并辅以少量事实作为例证，但我希望在大多数情况下，这些已然足够。
+> 凡是有钱的单身汉，总想娶位太太，这已经成了一条举世公认的真理。这样的单身汉，每逢新搬到一个地方，四邻八舍的人家尽管对他的一概心思或看法一无所知，却往往把这条真理奉为圭臬，因此，他一出现，就被视为当地某位女儿理所当然的囊中之物。
 
 **Evaluator Feedback:**
-> All Darwin's epistemic hedging preserved (毫无疑问, 我希望, 恳请). Solid 19th-c. scientific Chinese register.
+> Famous opening rendered with Austen's irony intact ('囊中之物' is a vivid match for 'rightful property'). 'First entering a neighbourhood' compressed to '一出现' loses some specificity. −0.3 acc.
 
 </details>
 
@@ -97,8 +97,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 41 | 93.2% |
-| 🟠 Acceptable (5-6) | 3 | 6.8% |
+| 🟡 Good (7-8) | 39 | 88.6% |
+| 🟠 Acceptable (5-6) | 5 | 11.4% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

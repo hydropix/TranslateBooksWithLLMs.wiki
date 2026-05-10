@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.7/10 |
-| **Accuracy** | 7.9/10 |
-| **Fluency** | 8.0/10 |
-| **Style** | 7.7/10 |
-| **Total Tests** | 10 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Average Score** | 🟡 7.9/10 |
+| **Accuracy** | 8.3/10 |
+| **Fluency** | 8.1/10 |
+| **Style** | 8.0/10 |
+| **Total Tests** | 20 |
+| **Best Model** | [gemma4:31b](Model-gemma4-31b) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
 ---
@@ -23,30 +23,12 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma4:31b](Model-gemma4-31b) | 🟡 8.2 | 8.7 | 8.3 | 8.3 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.7 | 7.9 | 8.0 | 7.7 |
 
 ---
 
 ## Translation Examples
-
-### Relativity: The Special and General Theory (Albert Einstein, 1920)
-
-**Model:** gemma3:27b
-**Score:** 🟡 8.5/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
-
-**Translation (Polish):**
-> Nim jeszcze pojawiła się teoria względności, w fizyce przyjęto w milczący sposób, że wskazanie czasu ma absolutne znaczenie, czyli jest niezależne od stanu ruchu układu odniesienia. Ale właśnie widzieliśmy, że to założenie jest niezgodne z najbardziej naturalną definicją równoczesności; jeśli porzucimy to założenie, wówczas konflikt między prawem rozchodzenia się światła w próżni a zasadą względności (wyłożoną w sekcji VII) znika.
-
-**Evaluator Feedback:**
-> Clean Polish Einstein; 'zasada względności' standard term.
-
-</details>
 
 ### Walden (Henry David Thoreau, 1854)
 
@@ -67,22 +49,41 @@
 
 </details>
 
-### Self-Reliance (Ralph Waldo Emerson, 1841)
+### Meditations (Marcus Aurelius (trans. George Long), 1862)
 
-**Model:** gemma3:27b
-**Score:** 🟡 8.0/10
+**Model:** gemma4:31b
+**Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events. Great men have always done so, and confided themselves childlike to the genius of their age, betraying their perception that the absolutely trustworthy was seated at their heart, working through their hands, predominating in all their being.
+> Do, soul, do; abuse and contemn thyself; yet a while and the time for thee to respect thyself, will be at an end. Every man's happiness depends from himself, but behold thy life is almost at an end, whiles affording thyself no respect, thou dost make thy happiness to consist in the souls, and conceits of other men. Why should any of these things that happen externally, so much distract thee? Give thyself leisure to learn some good thing, and cease roving and wandering to and fro.
 
 **Translation (Polish):**
-> Zaufaj sobie: każde serce drży na dźwięk tej żelaznej struny. Pogódź się z miejscem, które Opatrzność Boska dla ciebie przeznaczyła, z towarzystwem swoich współczesnych, z łącznością wydarzeń. Wielcy ludzie zawsze to robili i bezgranicznie ufali geniuszowi swojej epoki, zdając sobie sprawę, że to, co całkowicie godne zaufania, tkwi w ich sercu, działa przez ich ręce i dominuje w całym ich jestestwie.
+> Działaj, duszo, działaj; nadużywaj siebie i gardź sobą; lecz jeszcze chwila i czas, w którym mogłabyś o siebie zadbać, dobiegnie końca. Szczęście każdego człowieka zależy od niego samego, a przecież spójrz – twoje życie niemalże się kończy, a ty, nie okazując sobie szacunku, upatrujesz swojego szczęścia w duszach i mniemaniach innych ludzi. Dlaczego te wszystkie zewnętrzne zdarzenia tak bardzo cię mącą? Daj sobie czas, by nauczyć się czegoś dobrego, i przestań błądzić i krążyć bez celu.
 
 **Evaluator Feedback:**
-> 'Pogódź się' (resign yourself) is dark for 'Accept'; 'childlike' lost in 'bezgranicznie'. (-0.5 sty)
+> Stoic PL voice with feminine forms aligned to 'dusza'; 'gardź sobą' preserves contemn.
+
+</details>
+
+### Relativity: The Special and General Theory (Albert Einstein, 1920)
+
+**Model:** gemma4:31b
+**Score:** 🟡 8.5/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
+
+**Translation (Polish):**
+> Przed pojawieniem się teorii względności w fizyce zawsze milcząco przyjmowano, że pojęcie czasu ma znaczenie absolutne, tzn. że jest on niezależny od stanu ruchu układu odniesienia. Widzieliśmy jednak przed chwilą, że założenie to jest nie do pogodzenia z najbardziej naturalną definicją jednoczesności; jeśli z niego zrezygnujemy, znika konflikt między prawem propagacji światła w próżni a zasadą względności (omówioną w rozdziale VII).
+
+**Evaluator Feedback:**
+> Clean Einstein PL with 'w próżni' and 'układu odniesienia'.
 
 </details>
 
@@ -94,7 +95,7 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 10 | 100.0% |
+| 🟡 Good (7-8) | 20 | 100.0% |
 | 🟠 Acceptable (5-6) | 0 | 0.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |

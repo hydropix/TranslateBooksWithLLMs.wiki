@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.2/10 |
-| **Accuracy** | 8.2/10 |
-| **Fluency** | 8.3/10 |
+| **Average Score** | 🟡 8.1/10 |
+| **Accuracy** | 8.4/10 |
+| **Fluency** | 8.4/10 |
 | **Style** | 8.2/10 |
-| **Total Tests** | 10 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Total Tests** | 20 |
+| **Best Model** | [gemma4:31b](Model-gemma4-31b) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
 ---
@@ -23,7 +23,8 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma3:27b](Model-gemma3-27b) | 🟡 8.2 | 8.2 | 8.3 | 8.2 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 8.2 | 8.6 | 8.4 | 8.2 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 8.1 | 8.2 | 8.3 | 8.2 |
 
 ---
 
@@ -67,7 +68,7 @@
 
 </details>
 
-### On the Origin of Species (Charles Darwin, 1859)
+### Pride and Prejudice (Jane Austen, 1813)
 
 **Model:** gemma3:27b
 **Score:** 🟡 8.5/10
@@ -76,13 +77,13 @@
 <summary>View Translation</summary>
 
 **Original (English):**
-> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
+> It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
 
 **Translation (Hindi):**
-> यह सार, जिसे मैं अब प्रकाशित कर रहा हूँ, अनिवार्य रूप से अपूर्ण होगा। मैं यहाँ अपने कथनों के लिए संदर्भ और अधिकार नहीं दे सकता; और मुझे पाठक के मुझ पर कुछ विश्वास रखने पर निर्भर रहना होगा। निस्संदेह कुछ त्रुटियाँ अवश्य हो गई होंगी, हालाँकि मुझे उम्मीद है कि मैंने हमेशा केवल विश्वसनीय स्रोतों पर भरोसा करने में सावधानी बरती है। मैं यहाँ केवल उन सामान्य निष्कर्षों को दे सकता हूँ जिन पर मैं पहुँचा हूँ, साथ ही कुछ दृष्टांतों के लिए तथ्य प्रस्तुत कर रहा हूँ, लेकिन मुझे उम्मीद है कि ये अधिकांश मामलों म
+> यह एक सर्वमान्य सत्य है कि एक अविवाहित व्यक्ति जिसके पास अच्छी संपत्ति है, उसे अवश्य ही पत्नी की आवश्यकता होती है। भले ही ऐसे व्यक्ति की भावनाएँ या विचार किसी इलाके में पहली बार आने पर कितने ही अज्ञात क्यों न हों, यह सत्य आसपास के परिवारों के मन में इतना दृढ़ता से स्थापित है कि उसे उनकी किसी न किसी बेटी की संपत्ति के रूप में माना जाता है।
 
 **Evaluator Feedback:**
-> Solid formal HI Darwin; the scientific hedging preserved.
+> Strong HI Austen; 'किसी न किसी बेटी की संपत्ति' preserves the property irony.
 
 </details>
 
@@ -94,7 +95,7 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 10 | 100.0% |
+| 🟡 Good (7-8) | 20 | 100.0% |
 | 🟠 Acceptable (5-6) | 0 | 0.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |

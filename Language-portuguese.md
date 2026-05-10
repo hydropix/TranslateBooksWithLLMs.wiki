@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.5/10 |
-| **Accuracy** | 8.0/10 |
-| **Fluency** | 7.8/10 |
-| **Style** | 7.7/10 |
-| **Total Tests** | 10 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Average Score** | 🟡 7.9/10 |
+| **Accuracy** | 8.4/10 |
+| **Fluency** | 8.2/10 |
+| **Style** | 8.1/10 |
+| **Total Tests** | 20 |
+| **Best Model** | [gemma4:31b](Model-gemma4-31b) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
 ---
@@ -23,6 +23,7 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
+| [gemma4:31b](Model-gemma4-31b) | 🟡 8.3 | 8.8 | 8.5 | 8.4 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.5 | 8.0 | 7.8 | 7.7 |
 
 ---
@@ -48,29 +49,29 @@
 
 </details>
 
-### Walden (Henry David Thoreau, 1854)
+### Meditations (Marcus Aurelius (trans. George Long), 1862)
 
-**Model:** gemma3:27b
+**Model:** gemma4:31b
 **Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived. I did not wish to live what was not life, living is so dear; nor did I wish to practise resignation, unless it was quite necessary. I wanted to live deep and suck out all the marrow of life.
+> Do, soul, do; abuse and contemn thyself; yet a while and the time for thee to respect thyself, will be at an end. Every man's happiness depends from himself, but behold thy life is almost at an end, whiles affording thyself no respect, thou dost make thy happiness to consist in the souls, and conceits of other men. Why should any of these things that happen externally, so much distract thee? Give thyself leisure to learn some good thing, and cease roving and wandering to and fro.
 
 **Translation (Portuguese):**
-> Fui para o bosque porque desejava viver deliberadamente, enfrentar apenas os fatos essenciais da vida e ver se podia aprender o que ele tinha a ensinar, e não, quando chegasse a morrer, descobrir que não havia vivido. Não queria viver uma vida que não fosse vida, pois viver é tão precioso; nem queria praticar a resignação, a menos que fosse absolutamente necessário. Queria viver intensamente e extrair toda a medula da vida.
+> Faz, ó alma, faz; abusa de ti mesma e despreza-te; pois falta pouco para que o tempo de te respeitares chegue ao fim. A felicidade de cada homem depende de si mesmo, mas olha: a tua vida está quase no fim e, não tendo consideração por ti, fazes a tua felicidade depender das almas e dos caprichos de outrem. Por que razão todas essas coisas externas te distraem tanto? Dá a ti mesma o tempo necessário para aprender algo de bom, e deixa de vagar e perambular sem rumo.
 
 **Evaluator Feedback:**
-> Faithful Walden in PT; 'extrair toda a medula' captures the marrow image.
+> Stoic register preserved in EU-Portuguese with archaisms ('outrem', 'te respeitares').
 
 </details>
 
 ### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
-**Model:** gemma3:27b
-**Score:** 🟡 8.0/10
+**Model:** gemma4:31b
+**Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
@@ -79,10 +80,10 @@
 > Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation (Portuguese):**
-> Antes do advento da teoria da relatividade, sempre se tacitamente assumiu na física que a declaração do tempo tinha um significado absoluto, ou seja, que era independente do estado de movimento do referencial. Mas vimos que essa suposição é incompatível com a definição mais natural de simultaneidade; se descartarmos essa suposição, o conflito entre a lei da propagação da luz no vácuo e o princípio da relatividade (desenvolvido na Secção VII) desaparece.
+> Agora, antes do advento da teoria da relatividade, sempre se assumira tacitamente na física que a definição de tempo possuía um significado absoluto, isto é, que seria independente do estado de movimento do corpo de referência. No entanto, acabamos de ver que essa suposição é incompatível com a definição mais natural de simultaneidade; se descartarmos tal premissa, o conflito entre a lei de propagação da luz no vácuo e o princípio da relatividade (desenvolvido na Seção VII) desaparece.
 
 **Evaluator Feedback:**
-> Awkward adverb placement 'sempre se tacitamente assumiu' (should be 'assumiu-se tacitamente'); otherwise clear scientific PT. (-0.5 flu)
+> Clean physics PT with 'no vácuo' and 'corpo de referência' conventions correct.
 
 </details>
 
@@ -94,8 +95,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 8 | 80.0% |
-| 🟠 Acceptable (5-6) | 2 | 20.0% |
+| 🟡 Good (7-8) | 18 | 90.0% |
+| 🟠 Acceptable (5-6) | 2 | 10.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
