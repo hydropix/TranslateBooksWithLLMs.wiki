@@ -8,13 +8,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.7/10 |
-| **Accuracy** | 8.5/10 |
-| **Fluency** | 8.7/10 |
+| **Average Score** | 🟡 7.8/10 |
+| **Accuracy** | 8.1/10 |
+| **Fluency** | 8.3/10 |
 | **Style** | 8.0/10 |
-| **Languages Tested** | 5 |
-| **Total Translations** | 45 |
-| **Best Language** | [English](Language-english) (7.9) |
+| **Languages Tested** | 23 |
+| **Total Translations** | 227 |
+| **Best Language** | [Swedish](Language-swedish) (8.3) |
 | **Worst Language** | [Chinese (Simplified)](Language-chinese-simplified) (7.4) |
 
 ---
@@ -25,12 +25,47 @@
 
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
-| 1 | [English](Language-english) | 🟡 7.9 | 8.3 | 9.0 | 8.2 |
-| 2 | [Spanish](Language-spanish) | 🟡 7.8 | 8.7 | 8.7 | 8.0 |
-| 3 | [French](Language-french) | 🟡 7.7 | 8.7 | 8.7 | 8.1 |
-| 4 | [Vietnamese](Language-vietnamese) | 🟡 7.7 | 8.6 | 8.9 | 8.1 |
-| 5 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.4 | 8.2 | 8.5 | 7.8 |
+| 1 | [Swedish](Language-swedish) | 🟡 8.3 | 8.3 | 8.6 | 8.3 |
+| 2 | [Danish](Language-danish) | 🟡 8.3 | 8.2 | 8.4 | 8.2 |
+| 3 | [Indonesian](Language-indonesian) | 🟡 8.3 | 8.3 | 8.5 | 8.3 |
+| 4 | [Hindi](Language-hindi) | 🟡 8.2 | 8.2 | 8.3 | 8.2 |
+| 5 | [Tamil](Language-tamil) | 🟡 8.1 | 8.2 | 8.3 | 8.2 |
+| 6 | [Italian](Language-italian) | 🟡 8.1 | 8.2 | 8.5 | 8.1 |
+| 7 | [Dutch](Language-dutch) | 🟡 8.1 | 8.2 | 8.2 | 8.1 |
+| 8 | [Arabic](Language-arabic) | 🟡 8.0 | 8.1 | 8.3 | 8.1 |
+| 9 | [English](Language-english) | 🟡 7.9 | 8.3 | 9.0 | 8.2 |
+| 10 | [German](Language-german) | 🟡 7.8 | 8.1 | 8.2 | 7.9 |
 
+<details>
+<summary>View all 23 languages</summary>
+
+| Rank | Language | Overall | Accuracy | Fluency | Style |
+|------|----------|---------|----------|---------|-------|
+| 1 | [Swedish](Language-swedish) | 🟡 8.3 | 8.3 | 8.6 | 8.3 |
+| 2 | [Danish](Language-danish) | 🟡 8.3 | 8.2 | 8.4 | 8.2 |
+| 3 | [Indonesian](Language-indonesian) | 🟡 8.3 | 8.3 | 8.5 | 8.3 |
+| 4 | [Hindi](Language-hindi) | 🟡 8.2 | 8.2 | 8.3 | 8.2 |
+| 5 | [Tamil](Language-tamil) | 🟡 8.1 | 8.2 | 8.3 | 8.2 |
+| 6 | [Italian](Language-italian) | 🟡 8.1 | 8.2 | 8.5 | 8.1 |
+| 7 | [Dutch](Language-dutch) | 🟡 8.1 | 8.2 | 8.2 | 8.1 |
+| 8 | [Arabic](Language-arabic) | 🟡 8.0 | 8.1 | 8.3 | 8.1 |
+| 9 | [English](Language-english) | 🟡 7.9 | 8.3 | 9.0 | 8.2 |
+| 10 | [German](Language-german) | 🟡 7.8 | 8.1 | 8.2 | 7.9 |
+| 11 | [Spanish](Language-spanish) | 🟡 7.8 | 8.7 | 8.7 | 8.0 |
+| 12 | [Russian](Language-russian) | 🟡 7.8 | 7.9 | 8.3 | 7.8 |
+| 13 | [French](Language-french) | 🟡 7.7 | 8.7 | 8.7 | 8.1 |
+| 14 | [Vietnamese](Language-vietnamese) | 🟡 7.7 | 8.6 | 8.9 | 8.1 |
+| 15 | [Korean](Language-korean) | 🟡 7.7 | 7.8 | 7.8 | 7.7 |
+| 16 | [Greek](Language-greek) | 🟡 7.7 | 7.9 | 8.2 | 7.8 |
+| 17 | [Hebrew](Language-hebrew) | 🟡 7.7 | 7.8 | 7.8 | 8.0 |
+| 18 | [Polish](Language-polish) | 🟡 7.7 | 7.9 | 8.0 | 7.7 |
+| 19 | [Bengali](Language-bengali) | 🟡 7.7 | 8.0 | 7.8 | 7.8 |
+| 20 | [Thai](Language-thai) | 🟡 7.6 | 7.7 | 8.3 | 7.9 |
+| 21 | [Portuguese](Language-portuguese) | 🟡 7.5 | 8.0 | 7.8 | 7.7 |
+| 22 | [Japanese](Language-japanese) | 🟡 7.5 | 7.5 | 8.0 | 7.7 |
+| 23 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.4 | 8.2 | 8.5 | 7.8 |
+
+</details>
 
 ---
 
@@ -40,20 +75,52 @@
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
+| [Swedish](Language-swedish) | 🟡 8.3 | 8.3 | 8.6 | 8.3 |
+| [Danish](Language-danish) | 🟡 8.3 | 8.2 | 8.4 | 8.2 |
+| [Italian](Language-italian) | 🟡 8.1 | 8.2 | 8.5 | 8.1 |
+| [Dutch](Language-dutch) | 🟡 8.1 | 8.2 | 8.2 | 8.1 |
 | [English](Language-english) | 🟡 7.9 | 8.3 | 9.0 | 8.2 |
+| [German](Language-german) | 🟡 7.8 | 8.1 | 8.2 | 7.9 |
 | [Spanish](Language-spanish) | 🟡 7.8 | 8.7 | 8.7 | 8.0 |
 | [French](Language-french) | 🟡 7.7 | 8.7 | 8.7 | 8.1 |
+| [Greek](Language-greek) | 🟡 7.7 | 7.9 | 8.2 | 7.8 |
+| [Polish](Language-polish) | 🟡 7.7 | 7.9 | 8.0 | 7.7 |
+| [Portuguese](Language-portuguese) | 🟡 7.5 | 8.0 | 7.8 | 7.7 |
 
-**Category Average:** 🟡 7.8
+**Category Average:** 🟡 7.9
 
 ### Asian Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
+| [Indonesian](Language-indonesian) | 🟡 8.3 | 8.3 | 8.5 | 8.3 |
+| [Hindi](Language-hindi) | 🟡 8.2 | 8.2 | 8.3 | 8.2 |
+| [Tamil](Language-tamil) | 🟡 8.1 | 8.2 | 8.3 | 8.2 |
 | [Vietnamese](Language-vietnamese) | 🟡 7.7 | 8.6 | 8.9 | 8.1 |
+| [Korean](Language-korean) | 🟡 7.7 | 7.8 | 7.8 | 7.7 |
+| [Bengali](Language-bengali) | 🟡 7.7 | 8.0 | 7.8 | 7.8 |
+| [Thai](Language-thai) | 🟡 7.6 | 7.7 | 8.3 | 7.9 |
+| [Japanese](Language-japanese) | 🟡 7.5 | 7.5 | 8.0 | 7.7 |
 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.4 | 8.2 | 8.5 | 7.8 |
 
-**Category Average:** 🟡 7.6
+**Category Average:** 🟡 7.8
+
+### Semitic Languages
+
+| Language | Overall | Accuracy | Fluency | Style |
+|----------|---------|----------|---------|-------|
+| [Arabic](Language-arabic) | 🟡 8.0 | 8.1 | 8.3 | 8.1 |
+| [Hebrew](Language-hebrew) | 🟡 7.7 | 7.8 | 7.8 | 8.0 |
+
+**Category Average:** 🟡 7.8
+
+### Cyrillic Languages
+
+| Language | Overall | Accuracy | Fluency | Style |
+|----------|---------|----------|---------|-------|
+| [Russian](Language-russian) | 🟡 7.8 | 7.9 | 8.3 | 7.8 |
+
+**Category Average:** 🟡 7.8
 
 
 ---
@@ -80,8 +147,8 @@
 
 ### Worst Translation
 
-**Chinese (Simplified)** - Pride and Prejudice
-**Score:** 🟠 6.0/10
+**Thai** - Pride and Prejudice
+**Score:** 🟠 5.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -90,9 +157,9 @@
 > It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
 
 **Translation:**
-> 凡是有钱的单身汉，总想找位太太。尽管我们对一个单身汉初入新邻居时的内心感受或想法所知甚少，但这个道理却深深地烙印在周围人家的心中，他们认为这位单身汉就该属于他们女儿中的一位。
+> เป็นที่ยอมรับโดยทั่วไปว่า ชายหนุ่มโสดผู้มีฐานะร่ำรวย ย่อมเป็นที่ต้องการของภรรยา แต่ถึงแม้จะยังไม่ทราบความรู้สึกหรือความคิดเห็นของชายผู้นั้น เมื่อเขาเพิ่งย้ายเข้ามาในละแวกบ้าน ความจริงข้อนี้ก็ฝังรากลึกอยู่ในความคิดของครอบครัวโดยรอบ ว่าเขาควรจะเป็นของบุตรสาวคนใดคนหนึ่งของพวกเขา
 
-**Feedback:** Loses Austen's signature ironic 'truth universally acknowledged' framing — reads as plain narrative. 'Must be in want of' flattened to '总想找'. (-1.0 acc, -1.5 style)
+**Feedback:** Contresens: 'เป็นที่ต้องการของภรรยา' = 'wanted by a wife' (passive); source is 'must be in want of a wife' (HE wants one). (-2.0 acc)
 
 </details>
 
@@ -103,8 +170,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 41 | 91.1% |
-| 🟠 Acceptable (5-6) | 4 | 8.9% |
+| 🟡 Good (7-8) | 208 | 91.6% |
+| 🟠 Acceptable (5-6) | 19 | 8.4% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
@@ -114,7 +181,7 @@
 
 | Metric | Value |
 |--------|-------|
-| Average Translation Time | 3487.0ms |
+| Average Translation Time | 3386.0ms |
 | Success Rate | 100.0% |
 
 ---
