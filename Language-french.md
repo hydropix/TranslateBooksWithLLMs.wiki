@@ -10,10 +10,10 @@
 | Metric | Value |
 |--------|-------|
 | **Average Score** | 🟡 7.9/10 |
-| **Accuracy** | 8.7/10 |
+| **Accuracy** | 8.8/10 |
 | **Fluency** | 8.8/10 |
 | **Style** | 8.4/10 |
-| **Total Tests** | 40 |
+| **Total Tests** | 50 |
 | **Best Model** | [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
@@ -23,14 +23,34 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.3 | 8.8 | 8.8 | 8.6 |
-| [mistral-small-latest](Model-mistral-small-latest) | 🟡 8.2 | 8.6 | 8.8 | 8.5 |
-| [gemma4:31b](Model-gemma4-31b) | 🟡 7.9 | 8.8 | 8.9 | 8.4 |
+| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.2 | 8.8 | 8.8 | 8.6 |
+| [mistral-small-latest](Model-mistral-small-latest) | 🟡 8.1 | 8.6 | 8.8 | 8.5 |
+| [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 7.9 | 9.0 | 8.8 | 8.3 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 7.8 | 8.8 | 8.9 | 8.4 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.4 | 8.7 | 8.7 | 8.1 |
 
 ---
 
 ## Translation Examples
+
+### Relativity: The Special and General Theory (Albert Einstein, 1920)
+
+**Model:** qwen3.5:35b
+**Score:** 🟡 8.8/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
+
+**Translation (French):**
+> Avant l'avènement de la théorie de la relativité, on avait toujours tacitement admis en physique que l'énoncé du temps avait une signification absolue, c'est-à-dire qu'il était indépendant de l'état de mouvement du corps de référence. Mais nous venons de voir que cette hypothèse est incompatible avec la définition la plus naturelle de la simultanéité ; si nous rejetons cette hypothèse, alors le conflit entre la loi de la propagation de la lumière dans le vide et le principe de relativité (dévelo
+
+**Evaluator Feedback:**
+> Excellent French; 'tacitement admis', 'dans le vide', 'simultanéité' all conventionally correct; logical connectors flow naturally. Cleanest output of the run.
+
+</details>
 
 ### Pride and Prejudice (Jane Austen, 1813)
 
@@ -70,25 +90,6 @@
 
 </details>
 
-### Relativity: The Special and General Theory (Albert Einstein, 1920)
-
-**Model:** gemini-3.1-flash-lite
-**Score:** 🟡 8.6/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
-
-**Translation (French):**
-> Avant l'avènement de la théorie de la relativité, il avait toujours été tacitement admis en physique que l'indication du temps possédait une signification absolue, c'est-à-dire qu'elle était indépendante de l'état de mouvement du corps de référence. Mais nous venons de voir que cette hypothèse est incompatible avec la définition la plus naturelle de la simultanéité ; si nous écartons cette hypothèse, alors le conflit entre la loi de propagation de la lumière dans le vide et le principe de relati
-
-**Evaluator Feedback:**
-> Standard French physics register: 'tacitement admis', 'corps de référence', 'dans le vide'. Argument structure preserved with no logical drift.
-
-</details>
-
 
 ---
 
@@ -97,8 +98,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 38 | 95.0% |
-| 🟠 Acceptable (5-6) | 2 | 5.0% |
+| 🟡 Good (7-8) | 47 | 94.0% |
+| 🟠 Acceptable (5-6) | 3 | 6.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

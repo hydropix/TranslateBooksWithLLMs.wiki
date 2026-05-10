@@ -1,0 +1,122 @@
+# qwen3.5:35b
+
+**Ollama Model ID:** `qwen3.5:35b`
+
+---
+
+## Summary
+
+| Metric | Value |
+|--------|-------|
+| **Average Score** | 🟡 7.9/10 |
+| **Accuracy** | 8.9/10 |
+| **Fluency** | 9.1/10 |
+| **Style** | 8.4/10 |
+| **Languages Tested** | 5 |
+| **Total Translations** | 45 |
+| **Best Language** | [English](Language-english) (8.2) |
+| **Worst Language** | [Spanish](Language-spanish) (7.8) |
+
+---
+
+## Language Performance
+
+### Top Languages
+
+| Rank | Language | Overall | Accuracy | Fluency | Style |
+|------|----------|---------|----------|---------|-------|
+| 1 | [English](Language-english) | 🟡 8.2 | 9.3 | 9.5 | 8.6 |
+| 2 | [Vietnamese](Language-vietnamese) | 🟡 7.9 | 8.9 | 9.2 | 8.4 |
+| 3 | [French](Language-french) | 🟡 7.9 | 9.0 | 8.8 | 8.3 |
+| 4 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.8 | 8.9 | 9.0 | 8.4 |
+| 5 | [Spanish](Language-spanish) | 🟡 7.8 | 8.9 | 9.1 | 8.2 |
+
+
+---
+
+## Performance by Category
+
+### European Major Languages
+
+| Language | Overall | Accuracy | Fluency | Style |
+|----------|---------|----------|---------|-------|
+| [English](Language-english) | 🟡 8.2 | 9.3 | 9.5 | 8.6 |
+| [French](Language-french) | 🟡 7.9 | 9.0 | 8.8 | 8.3 |
+| [Spanish](Language-spanish) | 🟡 7.8 | 8.9 | 9.1 | 8.2 |
+
+**Category Average:** 🟡 8.0
+
+### Asian Languages
+
+| Language | Overall | Accuracy | Fluency | Style |
+|----------|---------|----------|---------|-------|
+| [Vietnamese](Language-vietnamese) | 🟡 7.9 | 8.9 | 9.2 | 8.4 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.8 | 8.9 | 9.0 | 8.4 |
+
+**Category Average:** 🟡 7.9
+
+
+---
+
+## Translation Examples
+
+### Best Translation
+
+**French** - Relativity: The Special and General Theory
+**Score:** 🟡 8.8/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original:**
+> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
+
+**Translation:**
+> Avant l'avènement de la théorie de la relativité, on avait toujours tacitement admis en physique que l'énoncé du temps avait une signification absolue, c'est-à-dire qu'il était indépendant de l'état de mouvement du corps de référence. Mais nous venons de voir que cette hypothèse est incompatible avec la définition la plus naturelle de la simultanéité ; si nous rejetons cette hypothèse, alors le conflit entre la loi de la propagation de la lumière dans le vide et le principe de relativité (dévelo
+
+**Feedback:** Excellent French; 'tacitement admis', 'dans le vide', 'simultanéité' all conventionally correct; logical connectors flow naturally. Cleanest output of the run.
+
+</details>
+
+### Worst Translation
+
+**Vietnamese** - Moby-Dick
+**Score:** 🟠 5.5/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original:**
+> Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation. Whenever I find myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul, I account it high time to get to sea as soon as I can.
+
+**Translation:**
+> Hãy gọi tôi là Ishmael. Cách đây vài năm—không cần phải nói chính xác là bao lâu—khi ví tiền không có mấy tiền, và trên bờ không có gì đặc biệt khiến tôi quan tâm, tôi nghĩ mình sẽ chèo lái một chuyến hải hành ngắn để thăm dò phần đại dương của thế giới. Đó là cách riêng của tôi để xua đuổi sự u uất và điều hòa lưu thông máu.每当 tôi thấy miệng mình trở nên căng thẳng; whenever trong tâm hồn tôi là một tháng Chín ẩm ướt, mưa phùn, tôi coi đó là thời điểm cao quý để ra biển càng sớm càng tốt.
+
+**Feedback:** Hard fail: stray Chinese 每当 and English 'whenever' left in Vietnamese output (-1.5 acc, -1.0 flu, mixed scripts); 'November' → 'tháng Chín' (September!) is a 2-month hallucination (-2.0 acc); 'grim about the mouth' → 'căng thẳng' (tense) (-0.3 acc). Translation breaks down halfway through.
+
+</details>
+
+---
+
+## Score Distribution
+
+| Score Range | Count | Percentage |
+|-------------|-------|------------|
+| 🟢 Excellent (9-10) | 0 | 0.0% |
+| 🟡 Good (7-8) | 39 | 86.7% |
+| 🟠 Acceptable (5-6) | 6 | 13.3% |
+| 🔴 Poor (3-4) | 0 | 0.0% |
+| ⚫ Failed (1-2) | 0 | 0.0% |
+
+---
+
+## Performance Metrics
+
+| Metric | Value |
+|--------|-------|
+| Average Translation Time | 4006.0ms |
+| Success Rate | 100.0% |
+
+---
+
+[← Back to Home](Home) | [All Models](All-Models)

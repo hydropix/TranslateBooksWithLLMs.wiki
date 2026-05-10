@@ -8,13 +8,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.0/10 |
+| **Average Score** | 🟡 7.9/10 |
 | **Accuracy** | 8.5/10 |
 | **Fluency** | 8.8/10 |
 | **Style** | 8.3/10 |
 | **Languages Tested** | 5 |
 | **Total Translations** | 45 |
-| **Best Language** | [French](Language-french) (8.2) |
+| **Best Language** | [French](Language-french) (8.1) |
 | **Worst Language** | [English](Language-english) (7.5) |
 
 ---
@@ -25,10 +25,10 @@
 
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
-| 1 | [French](Language-french) | 🟡 8.2 | 8.6 | 8.8 | 8.5 |
-| 2 | [Vietnamese](Language-vietnamese) | 🟡 8.1 | 8.3 | 8.8 | 8.2 |
-| 3 | [Spanish](Language-spanish) | 🟡 8.1 | 8.8 | 8.8 | 8.3 |
-| 4 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.9 | 8.5 | 8.7 | 8.0 |
+| 1 | [French](Language-french) | 🟡 8.1 | 8.6 | 8.8 | 8.5 |
+| 2 | [Vietnamese](Language-vietnamese) | 🟡 8.0 | 8.3 | 8.8 | 8.2 |
+| 3 | [Spanish](Language-spanish) | 🟡 8.0 | 8.8 | 8.8 | 8.3 |
+| 4 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.8 | 8.5 | 8.7 | 8.0 |
 | 5 | [English](Language-english) | 🟡 7.5 | 7.9 | 8.9 | 8.1 |
 
 
@@ -40,8 +40,8 @@
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [French](Language-french) | 🟡 8.2 | 8.6 | 8.8 | 8.5 |
-| [Spanish](Language-spanish) | 🟡 8.1 | 8.8 | 8.8 | 8.3 |
+| [French](Language-french) | 🟡 8.1 | 8.6 | 8.8 | 8.5 |
+| [Spanish](Language-spanish) | 🟡 8.0 | 8.8 | 8.8 | 8.3 |
 | [English](Language-english) | 🟡 7.5 | 7.9 | 8.9 | 8.1 |
 
 **Category Average:** 🟡 7.9
@@ -50,10 +50,10 @@
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Vietnamese](Language-vietnamese) | 🟡 8.1 | 8.3 | 8.8 | 8.2 |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.9 | 8.5 | 8.7 | 8.0 |
+| [Vietnamese](Language-vietnamese) | 🟡 8.0 | 8.3 | 8.8 | 8.2 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.8 | 8.5 | 8.7 | 8.0 |
 
-**Category Average:** 🟡 8.0
+**Category Average:** 🟡 7.9
 
 
 ---

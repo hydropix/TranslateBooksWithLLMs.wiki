@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.3/10 |
+| **Average Score** | 🟡 8.2/10 |
 | **Accuracy** | 8.9/10 |
 | **Fluency** | 8.8/10 |
 | **Style** | 8.4/10 |
 | **Languages Tested** | 5 |
 | **Total Translations** | 45 |
 | **Best Language** | [English](Language-english) (8.6) |
-| **Worst Language** | [Chinese (Simplified)](Language-chinese-simplified) (8.2) |
+| **Worst Language** | [Chinese (Simplified)](Language-chinese-simplified) (8.1) |
 
 ---
 
@@ -26,10 +26,10 @@
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
 | 1 | [English](Language-english) | 🟡 8.6 | 8.9 | 9.0 | 8.6 |
-| 2 | [Vietnamese](Language-vietnamese) | 🟡 8.3 | 8.7 | 8.9 | 8.4 |
-| 3 | [Spanish](Language-spanish) | 🟡 8.3 | 9.0 | 8.8 | 8.4 |
-| 4 | [French](Language-french) | 🟡 8.3 | 8.8 | 8.8 | 8.6 |
-| 5 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.2 | 8.9 | 8.8 | 8.3 |
+| 2 | [Vietnamese](Language-vietnamese) | 🟡 8.2 | 8.7 | 8.9 | 8.4 |
+| 3 | [French](Language-french) | 🟡 8.2 | 8.8 | 8.8 | 8.6 |
+| 4 | [Spanish](Language-spanish) | 🟡 8.2 | 9.0 | 8.8 | 8.4 |
+| 5 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.1 | 8.9 | 8.8 | 8.3 |
 
 
 ---
@@ -41,17 +41,17 @@
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
 | [English](Language-english) | 🟡 8.6 | 8.9 | 9.0 | 8.6 |
-| [Spanish](Language-spanish) | 🟡 8.3 | 9.0 | 8.8 | 8.4 |
-| [French](Language-french) | 🟡 8.3 | 8.8 | 8.8 | 8.6 |
+| [French](Language-french) | 🟡 8.2 | 8.8 | 8.8 | 8.6 |
+| [Spanish](Language-spanish) | 🟡 8.2 | 9.0 | 8.8 | 8.4 |
 
-**Category Average:** 🟡 8.4
+**Category Average:** 🟡 8.3
 
 ### Asian Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Vietnamese](Language-vietnamese) | 🟡 8.3 | 8.7 | 8.9 | 8.4 |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.2 | 8.9 | 8.8 | 8.3 |
+| [Vietnamese](Language-vietnamese) | 🟡 8.2 | 8.7 | 8.9 | 8.4 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 8.1 | 8.9 | 8.8 | 8.3 |
 
 **Category Average:** 🟡 8.2
 

@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.8/10 |
-| **Accuracy** | 8.4/10 |
-| **Fluency** | 9.0/10 |
-| **Style** | 8.3/10 |
-| **Total Tests** | 16 |
+| **Average Score** | 🟡 7.9/10 |
+| **Accuracy** | 8.6/10 |
+| **Fluency** | 9.1/10 |
+| **Style** | 8.4/10 |
+| **Total Tests** | 20 |
 | **Best Model** | [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
@@ -24,9 +24,10 @@
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
 | [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.6 | 8.9 | 9.0 | 8.6 |
-| [gemma4:31b](Model-gemma4-31b) | 🟡 7.9 | 8.6 | 9.0 | 8.4 |
+| [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 8.2 | 9.3 | 9.5 | 8.6 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 7.8 | 8.6 | 9.0 | 8.4 |
 | [mistral-small-latest](Model-mistral-small-latest) | 🟡 7.5 | 7.9 | 8.9 | 8.1 |
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.3 | 8.3 | 9.0 | 8.2 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.2 | 8.3 | 9.0 | 8.2 |
 
 ---
 
@@ -70,28 +71,22 @@
 
 </details>
 
-### 운수 좋은 날 (현진건, 1924)
+### 文学改良刍议 (Wénxué gǎiliáng chúyì / A Modest Proposal for Literary Reform) (胡适 (Hu Shi), 1917)
 
-**Model:** gemini-3.1-flash-lite
-**Score:** 🟡 8.5/10
+**Model:** qwen3.5:35b
+**Score:** 🟡 8.7/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> 새침하게 흐린 품이 눈이 올 듯하더니 눈은 아니 오고 얼다가 만 비가 추적추적 내리었다.
-
-이날이야말로 동소문 안에서 인력거꾼 노릇을 하는 김 첨지에게는 오래간만에도 닥친 운수 좋은 날이었다. 문안에(거기도 문밖은 아니지만) 들어간답시는 앞집 마나님을 전찻길까지 모셔다 드린 것을 비롯으로 행여나 손님이 있을까 하고 정류장에서 어정어정하며 내리는 사람 하나하나에게 거의 비는 듯한 눈결을 보내고 있다가 마침내 교원인 듯한 양복장이를 동광학교(東光學校)까지 태워다 주기로 되었다.
-
-첫번에 삼십 전, 둘째 번에 오십 전 - 아침 댓바람에 그리 흔치 않은 일이었다. 그야말로 재수가 옴붙어서 근 열흘 동안 돈 구경도 못한 김 첨지는 십 전짜리 백통화 서 푼, 또는 다섯 푼이 찰깍하고 손바닥에 떨어질 제 거의 눈물을 흘릴 만큼 기뻤었다.
+> 今之谈文学改良者众矣，记者末学不文，何足以言此。然年来颇于此事再四研思，辅以友朋辩论，其结果所得，颇不无讨论之价值。因综括所怀见解，列为八事，分别言之，以与当世之留意文学改良者一研究之。吾以为今日而言文学改良，须从八事入手。八事者何？一曰，须言之有物。二曰，不摹仿古人。三曰，须讲求文法。四曰，不作无病之呻吟。五曰，务去滥调套语。六曰，不用典。七曰，不讲对仗。八曰，不避俗字俗语。
 
 **Translation (English):**
-> The sky looked sullen and overcast, as if it might snow, but instead of snow, a cold, freezing rain drizzled down.
-
-For Kim Cheom-ji, a rickshaw puller inside the East Gate, this was a lucky day, the likes of which he hadn't seen in a long time. It started when he took the lady from the house across the street to the tram station—not that it was outside the gate—and then, hoping for another fare, he lingered at the stop, casting almost pleading glances at every passenger getting off. Finally, he
+> In these days, there are many discussing the reform of literature. As a mere scholar without literary distinction, how dare I speak on this matter? Yet, over the past years, I have earnestly pondered this issue, complemented by debates with friends, and the results have certainly possessed value for discussion. Therefore, I have summarized my insights into eight points, addressing each separately, to offer them for the study of those in the present age who pay attention to the reform of literatu
 
 **Evaluator Feedback:**
-> Period vocabulary preserved (jeon, Donggwang School, Kim Cheom-ji). '동소문' rendered 'East Gate' loses specificity (it's Hyehwamun); mimetic onomatopoeia (찰깍) condensed to 'clattered'. −0.3 acc.
+> Eight-point enumeration ('First, ... Second, ...') keeps Hu Shi's 一曰…二曰 rhythm; 'meaningless whining' for 无病之呻吟 is decent but loses the affected-illness idiom (-0.3 style); self-deprecating 末学不文 → 'mere scholar without literary distinction' captured.
 
 </details>
 
@@ -103,8 +98,8 @@ For Kim Cheom-ji, a rickshaw puller inside the East Gate, this was a lucky day, 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 14 | 87.5% |
-| 🟠 Acceptable (5-6) | 2 | 12.5% |
+| 🟡 Good (7-8) | 18 | 90.0% |
+| 🟠 Acceptable (5-6) | 2 | 10.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

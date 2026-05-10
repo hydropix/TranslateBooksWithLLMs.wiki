@@ -57,11 +57,11 @@
 | 14 | [Russian](Language-russian) | 🟡 7.6 | 7.9 | 8.3 | 7.8 |
 | 15 | [Bengali](Language-bengali) | 🟡 7.5 | 8.0 | 7.8 | 7.8 |
 | 16 | [Portuguese](Language-portuguese) | 🟡 7.5 | 8.0 | 7.8 | 7.7 |
-| 17 | [French](Language-french) | 🟡 7.4 | 8.7 | 8.7 | 8.1 |
-| 18 | [Thai](Language-thai) | 🟡 7.4 | 7.7 | 8.3 | 7.9 |
+| 17 | [Thai](Language-thai) | 🟡 7.4 | 7.7 | 8.3 | 7.9 |
+| 18 | [French](Language-french) | 🟡 7.4 | 8.7 | 8.7 | 8.1 |
 | 19 | [Japanese](Language-japanese) | 🟡 7.3 | 7.5 | 8.0 | 7.7 |
-| 20 | [English](Language-english) | 🟡 7.3 | 8.3 | 9.0 | 8.2 |
-| 21 | [Vietnamese](Language-vietnamese) | 🟡 7.2 | 8.6 | 8.9 | 8.1 |
+| 20 | [Vietnamese](Language-vietnamese) | 🟡 7.2 | 8.6 | 8.9 | 8.1 |
+| 21 | [English](Language-english) | 🟡 7.2 | 8.3 | 9.0 | 8.2 |
 | 22 | [Spanish](Language-spanish) | 🟡 7.2 | 8.7 | 8.7 | 8.0 |
 | 23 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.1 | 8.2 | 8.5 | 7.8 |
 
@@ -84,7 +84,7 @@
 | [Polish](Language-polish) | 🟡 7.7 | 7.9 | 8.0 | 7.7 |
 | [Portuguese](Language-portuguese) | 🟡 7.5 | 8.0 | 7.8 | 7.7 |
 | [French](Language-french) | 🟡 7.4 | 8.7 | 8.7 | 8.1 |
-| [English](Language-english) | 🟡 7.3 | 8.3 | 9.0 | 8.2 |
+| [English](Language-english) | 🟡 7.2 | 8.3 | 9.0 | 8.2 |
 | [Spanish](Language-spanish) | 🟡 7.2 | 8.7 | 8.7 | 8.0 |
 
 **Category Average:** 🟡 7.7

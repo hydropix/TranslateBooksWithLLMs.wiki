@@ -10,10 +10,10 @@
 | Metric | Value |
 |--------|-------|
 | **Average Score** | 🟡 7.8/10 |
-| **Accuracy** | 8.5/10 |
+| **Accuracy** | 8.6/10 |
 | **Fluency** | 8.9/10 |
-| **Style** | 8.2/10 |
-| **Total Tests** | 40 |
+| **Style** | 8.3/10 |
+| **Total Tests** | 50 |
 | **Best Model** | [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) |
 | **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
 
@@ -23,8 +23,9 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.3 | 8.7 | 8.9 | 8.4 |
-| [mistral-small-latest](Model-mistral-small-latest) | 🟡 8.1 | 8.3 | 8.8 | 8.2 |
+| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.2 | 8.7 | 8.9 | 8.4 |
+| [mistral-small-latest](Model-mistral-small-latest) | 🟡 8.0 | 8.3 | 8.8 | 8.2 |
+| [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 7.9 | 8.9 | 9.2 | 8.4 |
 | [gemma4:31b](Model-gemma4-31b) | 🟡 7.6 | 8.6 | 9.0 | 8.2 |
 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.2 | 8.6 | 8.9 | 8.1 |
 
@@ -53,8 +54,8 @@
 
 ### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
-**Model:** gemini-3.1-flash-lite
-**Score:** 🟡 8.6/10
+**Model:** qwen3.5:35b
+**Score:** 🟡 8.7/10
 
 <details>
 <summary>View Translation</summary>
@@ -63,29 +64,33 @@
 > Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation (Vietnamese):**
-> Trước khi thuyết tương đối ra đời, trong vật lý học người ta vẫn luôn mặc nhiên thừa nhận rằng khái niệm thời gian có ý nghĩa tuyệt đối, nghĩa là nó độc lập với trạng thái chuyển động của hệ quy chiếu. Nhưng chúng ta vừa thấy rằng giả định này không tương thích với định nghĩa tự nhiên nhất về tính đồng thời; nếu loại bỏ giả định này, thì mâu thuẫn giữa định luật truyền ánh sáng trong chân không và nguyên lý tương đối (được trình bày trong Mục VII) sẽ biến mất.
+> Trước khi lý thuyết tương đối ra đời, vật lý luôn ngầm định cho rằng phát biểu về thời gian mang ý nghĩa tuyệt đối, tức là nó không phụ thuộc vào trạng thái chuyển động của vật làm hệ quy chiếu. Tuy nhiên, chúng ta vừa thấy rằng giả định này không tương thích với định nghĩa tự nhiên nhất về tính đồng thời; nếu ta loại bỏ giả định này, thì sự xung đột giữa định luật truyền ánh sáng trong chân không và nguyên lý tương đối (được phát triển ở Mục VII) sẽ biến mất.
 
 **Evaluator Feedback:**
-> 'Hệ quy chiếu' is correct technical Vietnamese. 'Khái niệm thời gian' for 'statement of time' slightly drifts to 'concept of time'. −0.3 acc.
+> Clean Vietnamese scientific prose; 'trong chân không', 'tính đồng thời', 'hệ quy chiếu' all correct technical terms; logical connectors natural.
 
 </details>
 
-### Meditations (Marcus Aurelius (trans. George Long), 1862)
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
-**Model:** gemini-3.1-flash-lite
-**Score:** 🟡 8.5/10
+**Model:** qwen3.5:35b
+**Score:** 🟡 8.7/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> Do, soul, do; abuse and contemn thyself; yet a while and the time for thee to respect thyself, will be at an end. Every man's happiness depends from himself, but behold thy life is almost at an end, whiles affording thyself no respect, thou dost make thy happiness to consist in the souls, and conceits of other men. Why should any of these things that happen externally, so much distract thee? Give thyself leisure to learn some good thing, and cease roving and wandering to and fro.
+> "You have been in Afghanistan, I perceive." "How on earth did you know that?" I asked in astonishment. "Never mind," said he, chuckling to himself. "The question now is about haemoglobin. No doubt you see the significance of this discovery of mine?" "It is interesting, chemically, no doubt," I answered, "but practically—" "Why, man, it is the most practical medico-legal discovery for years. Don't you see that it gives us an infallible test for blood stains?"
 
 **Translation (Vietnamese):**
-> Hỡi linh hồn, hãy làm đi; hãy tự giày vò và khinh rẻ chính mình; nhưng thời gian để ngươi biết trọng bản thân sẽ chẳng còn bao lâu nữa. Hạnh phúc của mỗi người đều phụ thuộc vào chính họ, nhưng hãy nhìn xem, cuộc đời ngươi sắp đi đến hồi kết, trong khi ngươi chẳng hề biết trọng lấy bản thân, mà lại đặt hạnh phúc của mình vào tâm hồn và suy nghĩ của kẻ khác. Tại sao những điều xảy ra bên ngoài kia lại khiến ngươi xao động đến thế? Hãy dành cho mình chút thời gian để học lấy điều hay, và thôi đừng
+> "Ông đã từng ở Afghanistan, tôi thấy vậy."
+"Nhưng làm sao ông biết được điều đó?" tôi hỏi với vẻ kinh ngạc.
+"Cứ kệ đi," ông ta vừa cười cười, "vấn đề hiện giờ là về huyết sắc tố. Chắc ông cũng thấy được ý nghĩa của khám phá của tôi chứ?"
+"Thì có vẻ thú vị về mặt hóa học, không sai," tôi đáp, "nhưng về mặt thực tế—"
+"Thưa ông, đây chính là khám phá y pháp thực tiễn nhất trong nhiều năm qua. Ông không thấy rằng nó cung cấp cho chúng ta một phương pháp xét nghiệm không thể sai lầm về vết máu sao?"
 
 **Evaluator Feedback:**
-> Vocative 'Hỡi linh hồn' and archaic 2nd-person 'ngươi' fit the gnomic register beautifully. Stoic exhortation preserved without literalism.
+> Best dialogue rendering of run; 'huyết sắc tố' (haemoglobin), 'y pháp' (forensic medicine = correct, unlike zh and es which got specialised term wrong) ✓; vừa cười cười captures 'chuckling to himself'.
 
 </details>
 
@@ -97,8 +102,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 39 | 97.5% |
-| 🟠 Acceptable (5-6) | 1 | 2.5% |
+| 🟡 Good (7-8) | 47 | 94.0% |
+| 🟠 Acceptable (5-6) | 3 | 6.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

@@ -56,12 +56,12 @@
 | 13 | [Italian](Language-italian) | 🟡 8.1 | 8.4 | 8.4 | 8.4 |
 | 14 | [German](Language-german) | 🟡 8.0 | 8.3 | 8.3 | 8.1 |
 | 15 | [Swedish](Language-swedish) | 🟡 8.0 | 8.3 | 8.2 | 8.2 |
-| 16 | [French](Language-french) | 🟡 7.9 | 8.8 | 8.9 | 8.4 |
-| 17 | [English](Language-english) | 🟡 7.9 | 8.6 | 9.0 | 8.4 |
-| 18 | [Hebrew](Language-hebrew) | 🟡 7.8 | 8.2 | 8.1 | 8.2 |
+| 16 | [French](Language-french) | 🟡 7.8 | 8.8 | 8.9 | 8.4 |
+| 17 | [Hebrew](Language-hebrew) | 🟡 7.8 | 8.2 | 8.1 | 8.2 |
+| 18 | [English](Language-english) | 🟡 7.8 | 8.6 | 9.0 | 8.4 |
 | 19 | [Tamil](Language-tamil) | 🟡 7.8 | 8.3 | 8.1 | 8.1 |
-| 20 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.8 | 8.6 | 9.0 | 8.1 |
-| 21 | [Spanish](Language-spanish) | 🟡 7.8 | 8.9 | 8.7 | 8.4 |
+| 20 | [Spanish](Language-spanish) | 🟡 7.7 | 8.9 | 8.7 | 8.4 |
+| 21 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.7 | 8.6 | 9.0 | 8.1 |
 | 22 | [Vietnamese](Language-vietnamese) | 🟡 7.6 | 8.6 | 9.0 | 8.2 |
 | 23 | [Greek](Language-greek) | 🟠 6.2 | 7.7 | 6.2 | 7.2 |
 
@@ -82,7 +82,7 @@
 | [Japanese](Language-japanese) | 🟡 8.3 | 8.8 | 8.5 | 8.4 |
 | [Hindi](Language-hindi) | 🟡 8.2 | 8.6 | 8.4 | 8.2 |
 | [Tamil](Language-tamil) | 🟡 7.8 | 8.3 | 8.1 | 8.1 |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.8 | 8.6 | 9.0 | 8.1 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.7 | 8.6 | 9.0 | 8.1 |
 | [Vietnamese](Language-vietnamese) | 🟡 7.6 | 8.6 | 9.0 | 8.2 |
 
 **Category Average:** 🟡 8.1
@@ -98,9 +98,9 @@
 | [Italian](Language-italian) | 🟡 8.1 | 8.4 | 8.4 | 8.4 |
 | [German](Language-german) | 🟡 8.0 | 8.3 | 8.3 | 8.1 |
 | [Swedish](Language-swedish) | 🟡 8.0 | 8.3 | 8.2 | 8.2 |
-| [French](Language-french) | 🟡 7.9 | 8.8 | 8.9 | 8.4 |
-| [English](Language-english) | 🟡 7.9 | 8.6 | 9.0 | 8.4 |
-| [Spanish](Language-spanish) | 🟡 7.8 | 8.9 | 8.7 | 8.4 |
+| [French](Language-french) | 🟡 7.8 | 8.8 | 8.9 | 8.4 |
+| [English](Language-english) | 🟡 7.8 | 8.6 | 9.0 | 8.4 |
+| [Spanish](Language-spanish) | 🟡 7.7 | 8.9 | 8.7 | 8.4 |
 | [Greek](Language-greek) | 🟠 6.2 | 7.7 | 6.2 | 7.2 |
 
 **Category Average:** 🟡 7.9
@@ -170,8 +170,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 215 | 94.7% |
-| 🟠 Acceptable (5-6) | 11 | 4.8% |
+| 🟡 Good (7-8) | 213 | 93.8% |
+| 🟠 Acceptable (5-6) | 13 | 5.7% |
 | 🔴 Poor (3-4) | 1 | 0.4% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
