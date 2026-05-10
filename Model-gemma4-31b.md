@@ -8,7 +8,7 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 8.0/10 |
+| **Average Score** | 🟡 7.9/10 |
 | **Accuracy** | 8.5/10 |
 | **Fluency** | 8.4/10 |
 | **Style** | 8.3/10 |
@@ -57,11 +57,11 @@
 | 14 | [German](Language-german) | 🟡 8.0 | 8.3 | 8.3 | 8.1 |
 | 15 | [Swedish](Language-swedish) | 🟡 8.0 | 8.3 | 8.2 | 8.2 |
 | 16 | [Hebrew](Language-hebrew) | 🟡 7.8 | 8.2 | 8.1 | 8.2 |
-| 17 | [English](Language-english) | 🟡 7.8 | 8.6 | 9.0 | 8.4 |
-| 18 | [Tamil](Language-tamil) | 🟡 7.8 | 8.3 | 8.1 | 8.1 |
-| 19 | [French](Language-french) | 🟡 7.7 | 8.8 | 8.9 | 8.4 |
+| 17 | [Tamil](Language-tamil) | 🟡 7.8 | 8.3 | 8.1 | 8.1 |
+| 18 | [French](Language-french) | 🟡 7.7 | 8.8 | 8.9 | 8.4 |
+| 19 | [English](Language-english) | 🟡 7.6 | 8.6 | 9.0 | 8.4 |
 | 20 | [Spanish](Language-spanish) | 🟡 7.5 | 8.9 | 8.7 | 8.4 |
-| 21 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.5 | 8.6 | 9.0 | 8.1 |
+| 21 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.4 | 8.6 | 9.0 | 8.1 |
 | 22 | [Vietnamese](Language-vietnamese) | 🟡 7.2 | 8.6 | 9.0 | 8.2 |
 | 23 | [Greek](Language-greek) | 🟠 6.2 | 7.7 | 6.2 | 7.2 |
 
@@ -82,7 +82,7 @@
 | [Japanese](Language-japanese) | 🟡 8.3 | 8.8 | 8.5 | 8.4 |
 | [Hindi](Language-hindi) | 🟡 8.2 | 8.6 | 8.4 | 8.2 |
 | [Tamil](Language-tamil) | 🟡 7.8 | 8.3 | 8.1 | 8.1 |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.5 | 8.6 | 9.0 | 8.1 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.4 | 8.6 | 9.0 | 8.1 |
 | [Vietnamese](Language-vietnamese) | 🟡 7.2 | 8.6 | 9.0 | 8.2 |
 
 **Category Average:** 🟡 8.0
@@ -98,8 +98,8 @@
 | [Italian](Language-italian) | 🟡 8.1 | 8.4 | 8.4 | 8.4 |
 | [German](Language-german) | 🟡 8.0 | 8.3 | 8.3 | 8.1 |
 | [Swedish](Language-swedish) | 🟡 8.0 | 8.3 | 8.2 | 8.2 |
-| [English](Language-english) | 🟡 7.8 | 8.6 | 9.0 | 8.4 |
 | [French](Language-french) | 🟡 7.7 | 8.8 | 8.9 | 8.4 |
+| [English](Language-english) | 🟡 7.6 | 8.6 | 9.0 | 8.4 |
 | [Spanish](Language-spanish) | 🟡 7.5 | 8.9 | 8.7 | 8.4 |
 | [Greek](Language-greek) | 🟠 6.2 | 7.7 | 6.2 | 7.2 |
 

@@ -59,9 +59,9 @@
 | 16 | [Portuguese](Language-portuguese) | 🟡 7.5 | 8.0 | 7.8 | 7.7 |
 | 17 | [Thai](Language-thai) | 🟡 7.4 | 7.7 | 8.3 | 7.9 |
 | 18 | [Japanese](Language-japanese) | 🟡 7.3 | 7.5 | 8.0 | 7.7 |
-| 19 | [English](Language-english) | 🟡 7.2 | 8.3 | 9.0 | 8.2 |
-| 20 | [French](Language-french) | 🟡 7.1 | 8.7 | 8.7 | 8.1 |
-| 21 | [Spanish](Language-spanish) | 🟠 6.9 | 8.7 | 8.7 | 8.0 |
+| 19 | [French](Language-french) | 🟡 7.1 | 8.7 | 8.7 | 8.1 |
+| 20 | [Spanish](Language-spanish) | 🟠 6.9 | 8.7 | 8.7 | 8.0 |
+| 21 | [English](Language-english) | 🟠 6.9 | 8.3 | 9.0 | 8.2 |
 | 22 | [Vietnamese](Language-vietnamese) | 🟠 6.8 | 8.6 | 8.9 | 8.1 |
 | 23 | [Chinese (Simplified)](Language-chinese-simplified) | 🟠 6.8 | 8.2 | 8.5 | 7.8 |
 
@@ -83,9 +83,9 @@
 | [Greek](Language-greek) | 🟡 7.7 | 7.9 | 8.2 | 7.8 |
 | [Polish](Language-polish) | 🟡 7.7 | 7.9 | 8.0 | 7.7 |
 | [Portuguese](Language-portuguese) | 🟡 7.5 | 8.0 | 7.8 | 7.7 |
-| [English](Language-english) | 🟡 7.2 | 8.3 | 9.0 | 8.2 |
 | [French](Language-french) | 🟡 7.1 | 8.7 | 8.7 | 8.1 |
 | [Spanish](Language-spanish) | 🟠 6.9 | 8.7 | 8.7 | 8.0 |
+| [English](Language-english) | 🟠 6.9 | 8.3 | 9.0 | 8.2 |
 
 **Category Average:** 🟡 7.6
 
@@ -170,8 +170,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 190 | 83.7% |
-| 🟠 Acceptable (5-6) | 37 | 16.3% |
+| 🟡 Good (7-8) | 189 | 83.3% |
+| 🟠 Acceptable (5-6) | 38 | 16.7% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

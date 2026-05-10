@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.2/10 |
-| **Accuracy** | 8.1/10 |
-| **Fluency** | 7.7/10 |
-| **Style** | 7.3/10 |
-| **Languages Tested** | 13 |
-| **Total Translations** | 125 |
-| **Best Language** | [Japanese](Language-japanese) (7.6) |
-| **Worst Language** | [English](Language-english) (6.2) |
+| **Average Score** | 🟠 6.9/10 |
+| **Accuracy** | 7.6/10 |
+| **Fluency** | 7.2/10 |
+| **Style** | 7.0/10 |
+| **Languages Tested** | 23 |
+| **Total Translations** | 227 |
+| **Best Language** | [Japanese](Language-japanese) (7.5) |
+| **Worst Language** | [Greek](Language-greek) (5.3) |
 
 ---
 
@@ -25,35 +25,45 @@
 
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
-| 1 | [Japanese](Language-japanese) | 🟡 7.6 | 8.4 | 8.1 | 7.8 |
+| 1 | [Japanese](Language-japanese) | 🟡 7.5 | 8.2 | 8.0 | 7.8 |
 | 2 | [Arabic](Language-arabic) | 🟡 7.5 | 8.3 | 7.9 | 7.5 |
 | 3 | [Korean](Language-korean) | 🟡 7.5 | 8.4 | 7.9 | 7.5 |
-| 4 | [Vietnamese](Language-vietnamese) | 🟡 7.2 | 8.2 | 7.7 | 7.2 |
-| 5 | [Spanish](Language-spanish) | 🟡 7.2 | 8.3 | 7.7 | 7.3 |
-| 6 | [Portuguese](Language-portuguese) | 🟡 7.2 | 8.1 | 7.5 | 7.2 |
-| 7 | [Russian](Language-russian) | 🟡 7.2 | 8.1 | 7.7 | 7.4 |
-| 8 | [German](Language-german) | 🟡 7.1 | 8.1 | 7.7 | 7.2 |
-| 9 | [Hindi](Language-hindi) | 🟡 7.1 | 8.0 | 7.7 | 7.3 |
-| 10 | [French](Language-french) | 🟡 7.1 | 8.2 | 7.7 | 7.2 |
+| 4 | [Indonesian](Language-indonesian) | 🟡 7.4 | 7.7 | 7.5 | 7.3 |
+| 5 | [Thai](Language-thai) | 🟡 7.3 | 7.8 | 7.5 | 7.4 |
+| 6 | [Vietnamese](Language-vietnamese) | 🟡 7.2 | 8.2 | 7.7 | 7.2 |
+| 7 | [Spanish](Language-spanish) | 🟡 7.2 | 8.3 | 7.7 | 7.3 |
+| 8 | [Portuguese](Language-portuguese) | 🟡 7.2 | 8.1 | 7.5 | 7.2 |
+| 9 | [Russian](Language-russian) | 🟡 7.2 | 8.1 | 7.7 | 7.4 |
+| 10 | [German](Language-german) | 🟡 7.1 | 8.1 | 7.7 | 7.2 |
 
 <details>
-<summary>View all 13 languages</summary>
+<summary>View all 23 languages</summary>
 
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
-| 1 | [Japanese](Language-japanese) | 🟡 7.6 | 8.4 | 8.1 | 7.8 |
+| 1 | [Japanese](Language-japanese) | 🟡 7.5 | 8.2 | 8.0 | 7.8 |
 | 2 | [Arabic](Language-arabic) | 🟡 7.5 | 8.3 | 7.9 | 7.5 |
 | 3 | [Korean](Language-korean) | 🟡 7.5 | 8.4 | 7.9 | 7.5 |
-| 4 | [Vietnamese](Language-vietnamese) | 🟡 7.2 | 8.2 | 7.7 | 7.2 |
-| 5 | [Spanish](Language-spanish) | 🟡 7.2 | 8.3 | 7.7 | 7.3 |
-| 6 | [Portuguese](Language-portuguese) | 🟡 7.2 | 8.1 | 7.5 | 7.2 |
-| 7 | [Russian](Language-russian) | 🟡 7.2 | 8.1 | 7.7 | 7.4 |
-| 8 | [German](Language-german) | 🟡 7.1 | 8.1 | 7.7 | 7.2 |
-| 9 | [Hindi](Language-hindi) | 🟡 7.1 | 8.0 | 7.7 | 7.3 |
-| 10 | [French](Language-french) | 🟡 7.1 | 8.2 | 7.7 | 7.2 |
-| 11 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.1 | 8.2 | 7.8 | 7.2 |
-| 12 | [Italian](Language-italian) | 🟠 7.0 | 8.0 | 7.5 | 7.2 |
-| 13 | [English](Language-english) | 🟠 6.2 | 6.1 | 7.4 | 6.1 |
+| 4 | [Indonesian](Language-indonesian) | 🟡 7.4 | 7.7 | 7.5 | 7.3 |
+| 5 | [Thai](Language-thai) | 🟡 7.3 | 7.8 | 7.5 | 7.4 |
+| 6 | [Vietnamese](Language-vietnamese) | 🟡 7.2 | 8.2 | 7.7 | 7.2 |
+| 7 | [Spanish](Language-spanish) | 🟡 7.2 | 8.3 | 7.7 | 7.3 |
+| 8 | [Portuguese](Language-portuguese) | 🟡 7.2 | 8.1 | 7.5 | 7.2 |
+| 9 | [Russian](Language-russian) | 🟡 7.2 | 8.1 | 7.7 | 7.4 |
+| 10 | [German](Language-german) | 🟡 7.1 | 8.1 | 7.7 | 7.2 |
+| 11 | [Hindi](Language-hindi) | 🟡 7.1 | 8.0 | 7.7 | 7.3 |
+| 12 | [French](Language-french) | 🟡 7.1 | 8.2 | 7.7 | 7.2 |
+| 13 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.1 | 8.2 | 7.8 | 7.2 |
+| 14 | [Italian](Language-italian) | 🟠 7.0 | 8.0 | 7.5 | 7.2 |
+| 15 | [Bengali](Language-bengali) | 🟠 6.9 | 7.2 | 6.9 | 6.9 |
+| 16 | [Dutch](Language-dutch) | 🟠 6.7 | 7.1 | 7.0 | 6.9 |
+| 17 | [Swedish](Language-swedish) | 🟠 6.6 | 7.1 | 6.7 | 6.7 |
+| 18 | [Danish](Language-danish) | 🟠 6.6 | 6.9 | 6.7 | 6.8 |
+| 19 | [Tamil](Language-tamil) | 🟠 6.6 | 6.8 | 6.7 | 6.7 |
+| 20 | [Polish](Language-polish) | 🟠 6.3 | 6.5 | 6.2 | 6.2 |
+| 21 | [English](Language-english) | 🟠 6.2 | 6.1 | 7.4 | 6.1 |
+| 22 | [Hebrew](Language-hebrew) | 🟠 5.7 | 6.0 | 5.7 | 6.0 |
+| 23 | [Greek](Language-greek) | 🟠 5.3 | 5.7 | 5.1 | 5.5 |
 
 </details>
 
@@ -65,21 +75,26 @@
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Japanese](Language-japanese) | 🟡 7.6 | 8.4 | 8.1 | 7.8 |
+| [Japanese](Language-japanese) | 🟡 7.5 | 8.2 | 8.0 | 7.8 |
 | [Korean](Language-korean) | 🟡 7.5 | 8.4 | 7.9 | 7.5 |
+| [Indonesian](Language-indonesian) | 🟡 7.4 | 7.7 | 7.5 | 7.3 |
+| [Thai](Language-thai) | 🟡 7.3 | 7.8 | 7.5 | 7.4 |
 | [Vietnamese](Language-vietnamese) | 🟡 7.2 | 8.2 | 7.7 | 7.2 |
 | [Hindi](Language-hindi) | 🟡 7.1 | 8.0 | 7.7 | 7.3 |
 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.1 | 8.2 | 7.8 | 7.2 |
+| [Bengali](Language-bengali) | 🟠 6.9 | 7.2 | 6.9 | 6.9 |
+| [Tamil](Language-tamil) | 🟠 6.6 | 6.8 | 6.7 | 6.7 |
 
-**Category Average:** 🟡 7.3
+**Category Average:** 🟡 7.2
 
 ### Semitic Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
 | [Arabic](Language-arabic) | 🟡 7.5 | 8.3 | 7.9 | 7.5 |
+| [Hebrew](Language-hebrew) | 🟠 5.7 | 6.0 | 5.7 | 6.0 |
 
-**Category Average:** 🟡 7.5
+**Category Average:** 🟠 6.6
 
 ### European Major Languages
 
@@ -90,9 +105,14 @@
 | [German](Language-german) | 🟡 7.1 | 8.1 | 7.7 | 7.2 |
 | [French](Language-french) | 🟡 7.1 | 8.2 | 7.7 | 7.2 |
 | [Italian](Language-italian) | 🟠 7.0 | 8.0 | 7.5 | 7.2 |
+| [Dutch](Language-dutch) | 🟠 6.7 | 7.1 | 7.0 | 6.9 |
+| [Swedish](Language-swedish) | 🟠 6.6 | 7.1 | 6.7 | 6.7 |
+| [Danish](Language-danish) | 🟠 6.6 | 6.9 | 6.7 | 6.8 |
+| [Polish](Language-polish) | 🟠 6.3 | 6.5 | 6.2 | 6.2 |
 | [English](Language-english) | 🟠 6.2 | 6.1 | 7.4 | 6.1 |
+| [Greek](Language-greek) | 🟠 5.3 | 5.7 | 5.1 | 5.5 |
 
-**Category Average:** 🟠 7.0
+**Category Average:** 🟠 6.7
 
 ### Cyrillic Languages
 
@@ -156,9 +176,9 @@ This day was a stroke of good luck for Kim Cheomji, who was doing the job of a r
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 86 | 68.8% |
-| 🟠 Acceptable (5-6) | 38 | 30.4% |
-| 🔴 Poor (3-4) | 1 | 0.8% |
+| 🟡 Good (7-8) | 135 | 59.5% |
+| 🟠 Acceptable (5-6) | 82 | 36.1% |
+| 🔴 Poor (3-4) | 10 | 4.4% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---
@@ -167,7 +187,7 @@ This day was a stroke of good luck for Kim Cheomji, who was doing the job of a r
 
 | Metric | Value |
 |--------|-------|
-| Average Translation Time | 899.0ms |
+| Average Translation Time | 930.0ms |
 | Success Rate | 100.0% |
 
 ---

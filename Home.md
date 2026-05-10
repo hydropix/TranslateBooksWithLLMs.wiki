@@ -1,6 +1,6 @@
 # Translation Quality Benchmark
 
-**Last updated:** 2026-05-10 17:11
+**Last updated:** 2026-05-10 18:06
 
 This wiki contains translation quality benchmarks for various LLM models across 23 languages.
 
@@ -26,11 +26,11 @@ Overall performance across all tested languages:
 |------|-------|-----------|----------|---------|-------|-----------|-----|----------|
 | 1 | [claude-haiku-4.5](Model-claude-haiku-4-5) | 🟡 8.2 | 8.8 | 8.8 | 8.3 | 45 | 45 | verified |
 | 2 | [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.1 | 8.9 | 8.8 | 8.4 | 45 | 45 | verified |
-| 3 | [gemma4:31b](Model-gemma4-31b) | 🟡 8.0 | 8.5 | 8.4 | 8.3 | 227 | 227 | self-reported |
+| 3 | [gemma4:31b](Model-gemma4-31b) | 🟡 7.9 | 8.5 | 8.4 | 8.3 | 227 | 227 | self-reported |
 | 4 | [mistral-small-latest](Model-mistral-small-latest) | 🟡 7.8 | 8.5 | 8.8 | 8.3 | 45 | 45 | verified |
-| 5 | [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 7.7 | 8.9 | 9.1 | 8.4 | 45 | 45 | self-reported |
+| 5 | [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 7.7 | 8.9 | 9.0 | 8.3 | 45 | 50 | self-reported |
 | 6 | [gemma3:27b](Model-gemma3-27b) | 🟡 7.6 | 8.1 | 8.3 | 8.0 | 227 | 227 | self-reported |
-| 7 | [gemma4:e2b](Model-gemma4-e2b) | 🟡 7.2 | 8.1 | 7.7 | 7.3 | 125 | 125 | self-reported |
+| 7 | [gemma4:e2b](Model-gemma4-e2b) | 🟠 6.9 | 7.6 | 7.2 | 7.0 | 227 | 227 | self-reported |
 
 ---
 
@@ -42,20 +42,20 @@ rubric §5 to be a fair comparator.)
 
 | Rank | Language | Native | Best Score | Best Model | Tests | Obs | Verified |
 |------|----------|--------|------------|------------|-------|-----|----------|
-| 1 | [English](Language-english) | English | 🟡 8.7 | claude-haiku-4.5 | 28 | 28 | mixed |
+| 1 | [English](Language-english) | English | 🟡 8.7 | claude-haiku-4.5 | 28 | 32 | mixed |
 | 2 | [French](Language-french) | Français | 🟡 8.4 | claude-haiku-4.5 | 70 | 70 | mixed |
-| 3 | [Thai](Language-thai) | ไทย | 🟡 8.4 | gemma4:31b | 20 | 20 | self-reported |
+| 3 | [Thai](Language-thai) | ไทย | 🟡 8.4 | gemma4:31b | 30 | 30 | self-reported |
 | 4 | [Portuguese](Language-portuguese) | Português | 🟡 8.3 | gemma4:31b | 30 | 30 | self-reported |
-| 5 | [Dutch](Language-dutch) | Nederlands | 🟡 8.3 | gemma4:31b | 20 | 20 | self-reported |
+| 5 | [Dutch](Language-dutch) | Nederlands | 🟡 8.3 | gemma4:31b | 30 | 30 | self-reported |
 | 6 | [Korean](Language-korean) | 한국어 | 🟡 8.3 | gemma4:31b | 30 | 30 | self-reported |
 | 7 | [Arabic](Language-arabic) | العربية | 🟡 8.3 | gemma4:31b | 30 | 30 | self-reported |
-| 8 | [Indonesian](Language-indonesian) | Bahasa Indonesia | 🟡 8.3 | gemma4:31b | 20 | 20 | self-reported |
-| 9 | [Bengali](Language-bengali) | বাংলা | 🟡 8.3 | gemma4:31b | 20 | 20 | self-reported |
-| 10 | [Japanese](Language-japanese) | 日本語 | 🟡 8.3 | gemma4:31b | 34 | 34 | self-reported |
-| 11 | [Danish](Language-danish) | Dansk | 🟡 8.2 | gemma3:27b | 20 | 20 | self-reported |
-| 12 | [Spanish](Language-spanish) | Español | 🟡 8.2 | claude-haiku-4.5 | 70 | 70 | mixed |
+| 8 | [Indonesian](Language-indonesian) | Bahasa Indonesia | 🟡 8.3 | gemma4:31b | 30 | 30 | self-reported |
+| 9 | [Bengali](Language-bengali) | বাংলা | 🟡 8.3 | gemma4:31b | 30 | 30 | self-reported |
+| 10 | [Japanese](Language-japanese) | 日本語 | 🟡 8.3 | gemma4:31b | 36 | 36 | self-reported |
+| 11 | [Spanish](Language-spanish) | Español | 🟡 8.2 | claude-haiku-4.5 | 70 | 70 | mixed |
+| 12 | [Danish](Language-danish) | Dansk | 🟡 8.2 | gemma3:27b | 30 | 30 | self-reported |
 | 13 | [Russian](Language-russian) | Русский | 🟡 8.2 | gemma4:31b | 30 | 30 | self-reported |
-| 14 | [Polish](Language-polish) | Polski | 🟡 8.2 | gemma4:31b | 20 | 20 | self-reported |
+| 14 | [Polish](Language-polish) | Polski | 🟡 8.2 | gemma4:31b | 30 | 30 | self-reported |
 | 15 | [Hindi](Language-hindi) | हिन्दी | 🟡 8.2 | gemma4:31b | 30 | 30 | self-reported |
 
 [View all 23 languages...](All-Languages)
@@ -66,7 +66,7 @@ rubric §5 to be a fair comparator.)
 
 - **Total Models Tested:** 7
 - **Total Languages:** 23
-- **Total Translations:** 759
+- **Total Translations:** 861
 - **Evaluator Model:** claude-opus-4-7-rubric-v1-reranked
 - **Source Language:** English
 
@@ -84,8 +84,8 @@ rubric §5 to be a fair comparator.)
 | [French](Language-french) | 🟡 8.4 | claude-haiku-4.5 |
 | [Portuguese](Language-portuguese) | 🟡 8.3 | gemma4:31b |
 | [Dutch](Language-dutch) | 🟡 8.3 | gemma4:31b |
-| [Danish](Language-danish) | 🟡 8.2 | gemma3:27b |
 | [Spanish](Language-spanish) | 🟡 8.2 | claude-haiku-4.5 |
+| [Danish](Language-danish) | 🟡 8.2 | gemma3:27b |
 | [Polish](Language-polish) | 🟡 8.2 | gemma4:31b |
 | [Italian](Language-italian) | 🟡 8.1 | gemma4:31b |
 | [Swedish](Language-swedish) | 🟡 8.1 | gemma3:27b |
