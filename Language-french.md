@@ -10,11 +10,11 @@
 | Metric | Value |
 |--------|-------|
 | **Average Score** | 🟡 7.7/10 |
-| **Accuracy** | 8.7/10 |
-| **Fluency** | 8.6/10 |
-| **Style** | 8.2/10 |
+| **Accuracy** | 8.1/10 |
+| **Fluency** | 8.2/10 |
+| **Style** | 7.4/10 |
 | **Total Tests** | 70 |
-| **Best Model** | [claude-haiku-4.5](Model-claude-haiku-4-5) |
+| **Best Model** | [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) |
 | **Worst Model** | [gemma4:e2b](Model-gemma4-e2b) |
 
 ---
@@ -23,13 +23,13 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [claude-haiku-4.5](Model-claude-haiku-4-5) | 🟡 8.4 | 8.8 | 8.8 | 8.6 |
-| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.1 | 8.8 | 8.8 | 8.6 |
-| [mistral-small-latest](Model-mistral-small-latest) | 🟡 8.0 | 8.6 | 8.8 | 8.5 |
-| [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 7.7 | 9.0 | 8.8 | 8.3 |
-| [gemma4:31b](Model-gemma4-31b) | 🟡 7.7 | 8.8 | 8.9 | 8.4 |
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.1 | 8.7 | 8.7 | 8.1 |
-| [gemma4:e2b](Model-gemma4-e2b) | 🟡 7.1 | 8.2 | 7.7 | 7.2 |
+| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.3 | 8.7 | 8.8 | 8.0 |
+| [mistral-small-latest](Model-mistral-small-latest) | 🟡 8.1 | 8.4 | 8.6 | 7.9 |
+| [claude-haiku-4.5](Model-claude-haiku-4-5) | 🟡 8.0 | 8.4 | 8.6 | 7.8 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 8.0 | 8.2 | 8.7 | 7.7 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.6 | 7.8 | 8.1 | 7.2 |
+| [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 7.4 | 7.8 | 7.6 | 7.2 |
+| [gemma4:e2b](Model-gemma4-e2b) | 🟠 6.6 | 7.1 | 6.8 | 6.2 |
 
 ---
 
@@ -38,7 +38,7 @@
 ### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
 **Model:** claude-haiku-4.5
-**Score:** 🟢 9.0/10
+**Score:** 🟡 8.7/10
 
 <details>
 <summary>View Translation</summary>
@@ -50,14 +50,14 @@
 > Avant l'avènement de la théorie de la relativité, on avait toujours admis tacitement en physique que l'énoncé du temps possédait une signification absolue, c'est-à-dire qu'il était indépendant de l'état de mouvement du corps de référence. Or, nous venons de voir que cette hypothèse est incompatible avec la définition la plus naturelle de la simultanéité ; si nous abandonnons cette hypothèse, alors le conflit entre la loi de la propagation de la lumière dans le vide et le principe de relativité (
 
 **Evaluator Feedback:**
-> 'dans le vide' standard French physics; 'admis tacitement' excellent for 'tacitly assumed'; argumentative connectors crisp. Approaches cap (−1.5 style).
+> Accurate, fluent rendering preserving logical structure. 'Énoncé du temps' is literal but defensible for 'statement of time'. Minor: 'à la section' vs 'dans la section' acceptable.
 
 </details>
 
 ### On the Origin of Species (Charles Darwin, 1859)
 
 **Model:** claude-haiku-4.5
-**Score:** 🟢 9.0/10
+**Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
@@ -69,26 +69,26 @@
 > Cet Abrégé, que je publie maintenant, doit nécessairement être imparfait. Je ne peux pas ici fournir de références et d'autorités pour mes diverses affirmations ; je dois compter sur la confiance que le lecteur voudra bien accorder à mon exactitude. Sans doute des erreurs se seront glissées, bien que j'espère avoir toujours été prudent en ne me fiant qu'à de bonnes autorités. Je ne peux ici présenter que les conclusions générales auxquelles je suis parvenu, accompagnées de quelques faits à titre
 
 **Evaluator Feedback:**
-> Excellent 19th-c. French scientific register: 'compter sur la confiance que le lecteur voudra bien accorder à mon exactitude' is period-perfect. Hedging and authorial voice intact.
+> Accurate and fluent rendering preserving Victorian scientific register. 'Abrégé' works well. Minor: 'autorités' is calque-ish but acceptable in 19th-c. French scientific prose.
 
 </details>
 
-### A Study in Scarlet (Arthur Conan Doyle, 1887)
+### Pride and Prejudice (Jane Austen, 1813)
 
 **Model:** claude-haiku-4.5
-**Score:** 🟢 9.0/10
+**Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> "You have been in Afghanistan, I perceive." "How on earth did you know that?" I asked in astonishment. "Never mind," said he, chuckling to himself. "The question now is about haemoglobin. No doubt you see the significance of this discovery of mine?" "It is interesting, chemically, no doubt," I answered, "but practically—" "Why, man, it is the most practical medico-legal discovery for years. Don't you see that it gives us an infallible test for blood stains?"
+> It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
 
 **Translation (French):**
-> « Vous avez séjourné en Afghanistan, me semble-t-il. » « Comment diable avez-vous pu le savoir ? » m'exclamai-je, stupéfait. « N'y pensez plus, » dit-il en riant sous cape. « La question maintenant porte sur l'hémoglobine. Vous voyez sans doute l'importance de cette découverte que j'ai faite ? » « C'est intéressant, d'un point de vue chimique, sans doute, » répondis-je, « mais pratiquement... » « Mais enfin, c'est la découverte médico-légale la plus pratique depuis des années. Ne voyez-vous pas 
+> C'est une vérité universellement reconnue qu'un homme célibataire en possession d'une belle fortune doit être en quête d'une épouse. Si peu que l'on connaisse les sentiments ou les intentions d'un tel homme à son arrivée dans un nouveau voisinage, cette vérité est tellement bien établie dans l'esprit des familles environnantes qu'il est considéré comme la propriété légitime de l'une ou l'autre de leurs filles.
 
 **Evaluator Feedback:**
-> Best of run: 'en riant sous cape' is a pitch-perfect French idiom for 'chuckling to himself'; 'Mais enfin, c'est la découverte médico-légale...' captures Holmes's enthusiasm naturally. Period dialogue feels native.
+> Faithful, fluent rendering close to standard French translations. 'belle fortune' slightly less ironic than 'good fortune'; 'nouveau voisinage' adds 'nouveau'. Register and irony preserved.
 
 </details>
 
@@ -99,9 +99,9 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 4 | 5.7% |
-| 🟡 Good (7-8) | 56 | 80.0% |
-| 🟠 Acceptable (5-6) | 10 | 14.3% |
+| 🟢 Excellent (9-10) | 0 | 0.0% |
+| 🟡 Good (7-8) | 57 | 81.4% |
+| 🟠 Acceptable (5-6) | 13 | 18.6% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

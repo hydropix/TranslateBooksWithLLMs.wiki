@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.5/10 |
-| **Accuracy** | 7.8/10 |
-| **Fluency** | 7.7/10 |
-| **Style** | 7.7/10 |
-| **Total Tests** | 30 |
+| **Average Score** | 🟠 6.9/10 |
+| **Accuracy** | 7.3/10 |
+| **Fluency** | 7.3/10 |
+| **Style** | 6.6/10 |
+| **Total Tests** | 40 |
 | **Best Model** | [gemma3:27b](Model-gemma3-27b) |
 | **Worst Model** | [gemma4:e2b](Model-gemma4-e2b) |
 
@@ -23,68 +23,69 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma3:27b](Model-gemma3-27b) | 🟡 8.0 | 8.2 | 8.3 | 8.2 |
-| [gemma4:31b](Model-gemma4-31b) | 🟡 7.8 | 8.3 | 8.1 | 8.1 |
-| [gemma4:e2b](Model-gemma4-e2b) | 🟠 6.6 | 6.8 | 6.7 | 6.7 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.5 | 7.8 | 8.2 | 7.1 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 7.1 | 7.6 | 7.5 | 6.9 |
+| [claude-haiku-4.5](Model-claude-haiku-4-5) | 🟠 6.9 | 7.5 | 7.2 | 6.6 |
+| [gemma4:e2b](Model-gemma4-e2b) | 🟠 6.0 | 6.3 | 6.3 | 5.9 |
 
 ---
 
 ## Translation Examples
 
-### Self-Reliance (Ralph Waldo Emerson, 1841)
+### On the Origin of Species (Charles Darwin, 1859)
 
-**Model:** gemma3:27b
-**Score:** 🟡 8.5/10
+**Model:** claude-haiku-4.5
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events. Great men have always done so, and confided themselves childlike to the genius of their age, betraying their perception that the absolutely trustworthy was seated at their heart, working through their hands, predominating in all their being.
+> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
 
 **Translation (Tamil):**
-> உன்னை நீ நம்பு: ஒவ்வொரு இதயமும் அந்த இரும்பு நாண் ஒலியுடன் அதிர்வுறும். தெய்வீக ஏற்பாடு உனக்காகக் கண்டறிந்த இடத்தையும், உன்னுடைய சமகாலிகளின் சமூகத்தையும், நிகழ்வுகளின் தொடர்பையும் ஏற்றுக்கொள். சிறந்த மனிதர்கள் எப்போதும் இவ்வாறு செய்திருக்கிறார்கள், தங்கள் காலத்தின் மேதைமைக்கு குழந்தைத்தனமாகத் தங்களை அர்ப்பணித்து, முற்றிலும் நம்பகமானவை அவர்களின் இதயத்தில் அமர்ந்திருப்பதை வெளிப்படுத்தினர், அது அவர்களின் கைகள் வழியாக செயல்பட்டு, அவர்களின் முழு இருப்பிலும் மேலோங்கி இருந்தது.
+> இப்போது நான் வெளியிடும் இந்த சுருக்கமானது, அவசியமாக முழுமையற்றதாக இருக்கும். என் பல கூற்றுகளுக்கான குறிப்புகளையும் ஆதாரங்களையும் நான் இங்கு தர முடியாது; எனவே வாசகர் என் துல்லியத்தில் சில நம்பிக்கை வைத்திருக்க வேண்டும் என்று நம்புகிறேன். சந்தேகமின்றி சில பிழைகள் ஏற்பட்டிருக்கும், ஆனால் நான் எப்போதும் நல்ல ஆதாரங்களை மட்டுமே நம்பிக்கொள்வதில் எச்சரிக்கையாக இருந்திருக்கிறேன் என்று நம்புகிறேன். நான் இங்கு வந்திருக்கும் பொதுவான முடிவுகளையும், சில உதாரண உண்மைகளையும் மட்டுமே தர முடியும், ஆனால் பெரும்பாலா
 
 **Evaluator Feedback:**
-> Strong Emerson TA; 'இரும்பு நாண்' preserves iron-string; 'வெளிப்படுத்தினர்' correct interpretation.
+> Accurate rendering of meaning. Slight drift: 'trust to the reader reposing' softened to 'I hope the reader will'. 'arrived at' rendered as 'come to' (vandhirukkum) is slightly colloquial. Victorian formality partly flattened but readable.
 
 </details>
 
-### Moby-Dick (Herman Melville, 1851)
+### On the Origin of Species (Charles Darwin, 1859)
 
 **Model:** gemma3:27b
-**Score:** 🟡 8.5/10
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation. Whenever I find myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul, I account it high time to get to sea as soon as I can.
+> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
 
 **Translation (Tamil):**
-> என்னை இஷ்மாயில் என்று அழையுங்கள். சில வருடங்களுக்கு முன்பு—எத்தனை வருடங்கள் என்று சரியாகச் சொல்லத் தேவையில்லை—என் பையில் கொஞ்சம் கூட பணம் இல்லாமல், கரை வாழ்வில் எனக்கு எந்த ஆர்வமும் இல்லாதபோது, நான் கொஞ்சம் கடலில் பயணம் செய்து உலகத்தின் நீர்நிலைகளை பார்க்க விரும்பினேன். இது என் சோகத்தைப் போக்கி, இரத்த ஓட்டத்தை சீராக்கும் ஒரு வழி. நான் முகத்தில் இறுக்கம் காணும் போதெல்லாம்; என் ஆன்மாவில் ஈரப்பதமான, தூறல் பொழியும் நவம்பர் மாதம் போல இருக்கும் போதெல்லாம், விரைவில் கடலுக்குப் போக வேண்டிய நேரம் இது என்
+> நான் தற்போது வெளியிடும் இந்தச் சுருக்கம் நிச்சயமாக முழுமையற்றதாகவே இருக்கும். எனது கூற்றுகளுக்கான குறிப்புகள் மற்றும் அதிகாரப்பூர்வ ஆதாரங்களை இங்கே வழங்க இயலாது; மேலும், எனது துல்லியத்தின் மீது வாசகர் ஏதேனும் நம்பிக்கை வைப்பார் என்று நான் நம்புகிறேன். தவறுகள் நுழைந்திருக்கலாம் என்பதில் சந்தேகமில்லை, இருப்பினும் நம்பகமான ஆதாரங்களை மட்டுமே நம்பி நான் எப்போதும் கவனமாக இருந்தேன் என்று நம்புகிறேன். நான் இங்கு சில விளக்கங்களுக்காக சில உண்மைகளுடன், நான் வந்தடைந்த பொதுவான முடிவுகளை மட்டுமே வழங்க முடியும
 
 **Evaluator Feedback:**
-> Solid TA Melville; 'நீர்நிலைகளை' for 'watery part' works.
+> Accurate rendering of meaning. Natural Tamil flow. 'trust reader reposing confidence' slightly flattened. Victorian cautious tone somewhat modernized but acceptable.
 
 </details>
 
-### The Innocents Abroad (Mark Twain, 1869)
+### A Study in Scarlet (Arthur Conan Doyle, 1887)
 
 **Model:** gemma3:27b
-**Score:** 🟡 8.5/10
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> It seems to me that whenever I glory to think that for once I have discovered an ancient painting that is beautiful and worthy of all praise, the pleasure it gives me is an infallible proof that it is not a beautiful picture and not in any wise worthy of commendation. This very thing has occurred more times than I can mention, in Venice. In every single instance the guide has crushed out my swelling enthusiasm with the remark: “It is nothing--it is of the Renaissance.”
+> "You have been in Afghanistan, I perceive." "How on earth did you know that?" I asked in astonishment. "Never mind," said he, chuckling to himself. "The question now is about haemoglobin. No doubt you see the significance of this discovery of mine?" "It is interesting, chemically, no doubt," I answered, "but practically—" "Why, man, it is the most practical medico-legal discovery for years. Don't you see that it gives us an infallible test for blood stains?"
 
 **Translation (Tamil):**
-> எனக்குத் தோன்றுகிறது, நான் ஒரு பழமையான ஓவியத்தைக் கண்டுபிடித்து, அது அழகானது என்றும், அனைத்துப் புகழ்ச்சிக்கும் உரியது என்றும் நினைக்கும் போதெல்லாம், அது தரும் மகிழ்ச்சியே அது அழகான படம் இல்லை என்பதற்கும், பாராட்டுக்குரியது அல்ல என்பதற்கும் தவறாத சான்றாக இருக்கிறது. இது போன்ற ஒரு விஷயம் வெனிஸில் பலமுறை நிகழ்ந்துள்ளது, எண்ணிலடங்காத அளவுக்கு. ஒவ்வொரு முறையும், வழிகாட்டி என் பெருகிவரும் ஆர்வத்தை, “இது ஒன்றுமில்லை—இது மறுமலர்ச்சிக் காலத்தது” என்ற ஒரே வார்த்தையில் அடக்கிவிடுகிறார்.
+> “நீங்கள் ஆப்கானிஸ்தானுக்குச் சென்றிருக்கிறீர்கள் என்று எனக்குத் தோன்றுகிறது.” “அப்படியை எப்படித் தெரிந்து கொண்டீர்கள்?” என்று நான் ஆச்சரியத்துடன் கேட்டேன். “பரவாயில்லை,” என்று அவர் சிரித்துக்கொண்டே கூறினார். “இப்போது கேள்வி ஹேமோகுளோபின் பற்றித்தான். இந்த என் கண்டுபிடிப்பின் முக்கியத்துவத்தை நீங்கள் நிச்சயமாகப் புரிந்து கொண்டிருப்பீர்கள், இல்லையா?” “இது வேதியியல் ரீதியாக சுவாரஸ்யமானதுதான், ஆனால் நடைமுறையில்—” “ஏய், மனிதரே, இது பல வருடங்களில் கண்டறியப்பட்ட மிக முக்கியமான மருத்துவ-சட்டரீதியான கண்டு
 
 **Evaluator Feedback:**
-> Strong Twain TA; 'மறுமலர்ச்சிக் காலத்தது' for Renaissance correct.
+> Accurate rendering overall. 'I perceive' softened to 'it seems to me'. 'Why, man' rendered as casual interjection works but slightly modern. 'For years' phrasing slightly shifted. Natural Tamil flow.
 
 </details>
 
@@ -96,9 +97,9 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 23 | 76.7% |
-| 🟠 Acceptable (5-6) | 6 | 20.0% |
-| 🔴 Poor (3-4) | 1 | 3.3% |
+| 🟡 Good (7-8) | 27 | 67.5% |
+| 🟠 Acceptable (5-6) | 13 | 32.5% |
+| 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

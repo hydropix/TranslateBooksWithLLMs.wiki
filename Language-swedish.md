@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.6/10 |
-| **Accuracy** | 7.9/10 |
-| **Fluency** | 7.8/10 |
-| **Style** | 7.8/10 |
-| **Total Tests** | 30 |
+| **Average Score** | 🟡 7.2/10 |
+| **Accuracy** | 7.6/10 |
+| **Fluency** | 7.5/10 |
+| **Style** | 6.9/10 |
+| **Total Tests** | 40 |
 | **Best Model** | [gemma3:27b](Model-gemma3-27b) |
 | **Worst Model** | [gemma4:e2b](Model-gemma4-e2b) |
 
@@ -23,15 +23,35 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma3:27b](Model-gemma3-27b) | 🟡 8.1 | 8.3 | 8.6 | 8.3 |
-| [gemma4:31b](Model-gemma4-31b) | 🟡 8.0 | 8.3 | 8.2 | 8.2 |
-| [gemma4:e2b](Model-gemma4-e2b) | 🟠 6.6 | 7.1 | 6.7 | 6.7 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.9 | 8.2 | 8.6 | 7.6 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 7.5 | 7.9 | 8.2 | 7.3 |
+| [claude-haiku-4.5](Model-claude-haiku-4-5) | 🟡 7.2 | 7.8 | 7.3 | 6.8 |
+| [gemma4:e2b](Model-gemma4-e2b) | 🟠 6.0 | 6.5 | 6.0 | 5.8 |
 
 ---
 
 ## Translation Examples
 
-### Self-Reliance (Ralph Waldo Emerson, 1841)
+### Relativity: The Special and General Theory (Albert Einstein, 1920)
+
+**Model:** claude-haiku-4.5
+**Score:** 🟡 8.5/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
+
+**Translation (Swedish):**
+> Före relativitetsteorin hade man inom fysiken alltid underförstått antagit att tidsuppgifter hade en absolut betydelse, det vill säga att de är oberoende av referenskroppens rörelsetillstånd. Men vi har just sett att detta antagande är oförenligt med den mest naturliga definitionen av samtidighet; om vi överger detta antagande försvinner konflikten mellan ljusets utbredningslag i vakuum och relativitetsprincipen (utvecklad i avsnitt VII).
+
+**Evaluator Feedback:**
+> Accurate and fluent Swedish rendering; preserves logical structure and technical terms. Minor: 'Now before' opener slightly flattened, tense shift ('hade'/'är') mirrors source.
+
+</details>
+
+### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
 **Model:** gemma3:27b
 **Score:** 🟡 8.5/10
@@ -40,36 +60,17 @@
 <summary>View Translation</summary>
 
 **Original (English):**
-> Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events. Great men have always done so, and confided themselves childlike to the genius of their age, betraying their perception that the absolutely trustworthy was seated at their heart, working through their hands, predominating in all their being.
+> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation (Swedish):**
-> Lita på dig själv: varje hjärta slår i samklang med den strängen av järn. Acceptera den plats som den gudomliga omsorgen har reserverat för dig, dina samtidas sällskap och händelsernas sammanhang. Stora män har alltid gjort så och anförtrott sig som barn till sin tids anda, och avslöjat sin insikt om att det absolut pålitliga satt i deras hjärta, verkade genom deras händer och dominerade deras hela väsen.
+> Innan relativitetsteorin framkom hade man inom fysiken alltid tyst antagit att tidsangivelsen hade en absolut betydelse, det vill säga att den var oberoende av referenssystemets rörelsetillstånd. Men vi har just sett att detta antagande är oförenligt med den mest naturliga definitionen av samtidighet; om vi avvisar detta antagande, försvinner konflikten mellan ljusets utbredningslag i vakuum och relativitetsprincipen (som utvecklades i avsnitt VII).
 
 **Evaluator Feedback:**
-> Strong Emerson SV; 'strängen av järn' preserves iron string; 'avslöjat sin insikt' correct interpretation.
+> Accurate, fluent Swedish rendering. 'Body of reference' rendered as 'referenssystem' (reference system) is slight drift but standard. Natural register appropriate to popular science.
 
 </details>
 
-### On the Origin of Species (Charles Darwin, 1859)
-
-**Model:** gemma3:27b
-**Score:** 🟡 8.5/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
-
-**Translation (Swedish):**
-> Denna sammanfattning, som jag nu publicerar, måste nödvändigtvis vara ofullständig. Jag kan inte här ange referenser och källor för mina olika påståenden, och jag måste förlita mig på att läsaren har viss tillit till min noggrannhet. Utan tvekan har det smugit sig in fel, även om jag hoppas att jag alltid har varit försiktig med att enbart förlita mig på trovärdiga källor. Jag kan här endast redogöra för de allmänna slutsatser jag kommit fram till, med några fakta som illustration, men som jag h
-
-**Evaluator Feedback:**
-> Solid Darwin SV; the formal 19th-century scientific register preserved.
-
-</details>
-
-### Meditations (Marcus Aurelius (trans. George Long), 1862)
+### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
 **Model:** gemma4:31b
 **Score:** 🟡 8.5/10
@@ -78,13 +79,13 @@
 <summary>View Translation</summary>
 
 **Original (English):**
-> Do, soul, do; abuse and contemn thyself; yet a while and the time for thee to respect thyself, will be at an end. Every man's happiness depends from himself, but behold thy life is almost at an end, whiles affording thyself no respect, thou dost make thy happiness to consist in the souls, and conceits of other men. Why should any of these things that happen externally, so much distract thee? Give thyself leisure to learn some good thing, and cease roving and wandering to and fro.
+> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation (Swedish):**
-> Gör det, själ, gör det; förakt och förnedra dig själv; snart är tiden ute för dig att visa dig själv respekt. Varje människas lycka beror på henne själv, men se, ditt liv är nästan till ända, och medan du förvägrar dig själv respekt, låter du din lycka bero på andra människors själar och nycker. Varför låter du dessa yttre ting distrahera dig så mycket? Ge dig själv tid att lära dig något gott, och upphör att flacka och vandra fram och tillbaka.
+> Innan relativitetsteorins tillkomst hade man inom fysiken alltid tyst förutsatt att tidsangivelsen hade en absolut betydelse, det vill säga att den är oberoende av referenssystemets rörelsetillstånd. Men vi har just sett att detta antagande är oförenligt med den mest naturliga definitionen av samtidighet; om vi överger detta antagande, försvinner konflikten mellan lagen för ljusets utbredning i vakuum och relativitetsprincipen (som utvecklades i avsnitt VII).
 
 **Evaluator Feedback:**
-> Stoic SV with 'nycker' apt for 'conceits'; archaic invocation holds.
+> Accurate and fluent Swedish rendering. 'Body of reference' rendered as 'referenssystem' (reference system) is a slight drift but standard in physics Swedish. Natural register.
 
 </details>
 
@@ -96,8 +97,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 23 | 76.7% |
-| 🟠 Acceptable (5-6) | 7 | 23.3% |
+| 🟡 Good (7-8) | 28 | 70.0% |
+| 🟠 Acceptable (5-6) | 12 | 30.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

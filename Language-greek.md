@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟠 6.4/10 |
-| **Accuracy** | 7.1/10 |
-| **Fluency** | 6.5/10 |
-| **Style** | 6.9/10 |
-| **Total Tests** | 30 |
+| **Average Score** | 🟠 6.0/10 |
+| **Accuracy** | 6.5/10 |
+| **Fluency** | 6.0/10 |
+| **Style** | 5.9/10 |
+| **Total Tests** | 40 |
 | **Best Model** | [gemma3:27b](Model-gemma3-27b) |
 | **Worst Model** | [gemma4:e2b](Model-gemma4-e2b) |
 
@@ -23,56 +23,57 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.7 | 7.9 | 8.2 | 7.8 |
-| [gemma4:31b](Model-gemma4-31b) | 🟠 6.2 | 7.7 | 6.2 | 7.2 |
-| [gemma4:e2b](Model-gemma4-e2b) | 🟠 5.3 | 5.7 | 5.1 | 5.5 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.5 | 7.7 | 8.0 | 7.2 |
+| [claude-haiku-4.5](Model-claude-haiku-4-5) | 🟡 7.3 | 7.8 | 7.7 | 6.9 |
+| [gemma4:31b](Model-gemma4-31b) | 🟠 5.3 | 6.4 | 4.8 | 6.0 |
+| [gemma4:e2b](Model-gemma4-e2b) | 🔴 3.8 | 4.2 | 3.5 | 3.6 |
 
 ---
 
 ## Translation Examples
 
-### Relativity: The Special and General Theory (Albert Einstein, 1920)
+### On the Origin of Species (Charles Darwin, 1859)
 
-**Model:** gemma3:27b
-**Score:** 🟡 8.5/10
+**Model:** claude-haiku-4.5
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
+> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
 
 **Translation (Greek):**
-> Πριν από την εμφάνιση της θεωρίας της σχετικότητας, στη φυσική γινόταν πάντοτε σιωπηρά η υπόθεση ότι η μέτρηση του χρόνου έχει απόλυτη σημασία, δηλαδή ότι είναι ανεξάρτητη από την κατάσταση κίνησης του συστήματος αναφοράς. Όμως, μόλις διαπιστώσαμε ότι αυτή η υπόθεση είναι ασύμβατη με τον πιο φυσικό ορισμό της ταυτόχρονης ύπαρξης· αν απορρίψουμε αυτή την υπόθεση, τότε η σύγκρουση μεταξύ του νόμου της διάδοσης του φωτός στο κενό και της αρχής της σχετικότητας (που αναπτύχθηκε στην Ενότητα VII) εξα
+> Αυτή η Περίληψη, την οποία δημοσιεύω τώρα, είναι αναγκαστικά ελλιπής. Δεν μπορώ εδώ να παραθέσω αναφορές και πηγές για τις διάφορες δηλώσεις μου· και πρέπει να στηριχθώ στο ότι ο αναγνώστης θα έχει κάποια εμπιστοσύνη στην ακρίβειά μου. Αναμφίβολα θα έχουν παρεισφρύσει σφάλματα, αν και ελπίζω ότι πάντα ήμουν προσεκτικός στο να στηρίζομαι μόνο σε αξιόπιστες πηγές. Μπορώ εδώ να δώσω μόνο τα γενικά συμπεράσματα στα οποία έχω καταλήξει, με μερικά γεγονότα προς επεξήγηση, τα οποία, ελπίζω, στις περισσ
 
 **Evaluator Feedback:**
-> Strong scientific EL; 'ταυτόχρονης ύπαρξης' is slight expansion of 'simultaneity'.
+> Accurate rendering, natural Greek. 'Good authorities' flattened to 'reliable sources', losing Victorian register nuance. 'Facts' as 'γεγονότα' slightly off; 'στοιχεία' preferable. Otherwise faithful.
 
 </details>
 
-### Moby-Dick (Herman Melville, 1851)
+### Walden (Henry David Thoreau, 1854)
 
-**Model:** gemma3:27b
-**Score:** 🟡 8.5/10
+**Model:** claude-haiku-4.5
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation. Whenever I find myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul, I account it high time to get to sea as soon as I can.
+> I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived. I did not wish to live what was not life, living is so dear; nor did I wish to practise resignation, unless it was quite necessary. I wanted to live deep and suck out all the marrow of life.
 
 **Translation (Greek):**
-> Με λένε Ισμαήλ. Κάποια χρόνια πριν—δεν έχει σημασία ακριβώς πόσα—έχοντας ελάχιστα ή καθόλου χρήματα στην τσέπη μου και χωρίς κάτι ιδιαίτερο να με κρατάει στη στεριά, σκέφτηκα να κάνω μια μικρή θαλασσοπορία και να δω το υδάτινο μέρος του κόσμου. Είναι ένας τρόπος να διώχνω τη μελαγχολία και να ρυθμίζω την κυκλοφορία του αίματός μου. Όποτε με πιάνει μια σκοτεινή διάθεση, όταν νιώθω ένα βαρύ, μουντό Νοέμβρη στην ψυχή μου, θεωρώ ότι ήρθε η ώρα να βγω στη θάλασσα το συντομότερο δυνατό.
+> Πήγα στο δάσος επειδή ήθελα να ζήσω με σκοπό, να αντιμετωπίσω μόνο τα ουσιώδη γεγονότα της ζωής, και να δω αν θα μπορούσα να μάθω αυτά που είχε να με διδάξει, και όχι, όταν έφτανα να πεθάνω, να ανακαλύψω ότι δεν είχα ζήσει πραγματικά. Δεν ήθελα να ζήσω αυτό που δεν ήταν ζωή, η ζωή είναι τόσο πολύτιμη· ούτε ήθελα να ασκήσω την παραίτηση, εκτός αν ήταν απολύτως αναγκαίο. Ήθελα να ζήσω βαθιά και να αναρροφήσω όλο το μεδούλι της ζωής.
 
 **Evaluator Feedback:**
-> Strong EL Melville; 'βαρύ, μουντό Νοέμβρη' captures 'damp, drizzly November'.
+> Accurate rendering; 'deliberately' as 'with purpose' slightly narrows meaning, and 'pragmatika' adds minor drift. Fluent, natural Greek. Style somewhat flattened vs. Thoreau's cadence but overall solid.
 
 </details>
 
 ### On the Origin of Species (Charles Darwin, 1859)
 
 **Model:** gemma3:27b
-**Score:** 🟡 8.5/10
+**Score:** 🟡 8.0/10
 
 <details>
 <summary>View Translation</summary>
@@ -84,7 +85,7 @@
 > Η παρούσα περίληψη, την οποία δημοσιεύω τώρα, είναι αναπόφευκτα ατελής. Δεν είναι δυνατόν να παραθέσω εδώ αναφορές και πηγές για καθεμία από τις δηλώσεις μου· και πρέπει να βασιστώ στην εμπιστοσύνη του αναγνώστη στην ακρίβειά μου. Αναμφίβολα, θα έχουν διεισδύσει κάποια λάθη, αν και ελπίζω να έχω επιδείξει πάντα προσοχή, βασιζόμενος αποκλειστικά σε αξιόπιστες πηγές. Μπορώ εδώ να παρουσιάσω μόνο τα γενικά συμπεράσματα στα οποία έχω καταλήξει, με μερικά παραδείγματα για επεξήγηση, τα οποία, ελπίζω,
 
 **Evaluator Feedback:**
-> Solid scientific EL Darwin; the qualified hedging preserved.
+> Accurate rendering; 'facts in illustration' softened to 'examples'. Register is formal but slightly modernized, losing some Victorian weight. Fluent, natural Greek.
 
 </details>
 
@@ -96,10 +97,10 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 15 | 50.0% |
-| 🟠 Acceptable (5-6) | 9 | 30.0% |
-| 🔴 Poor (3-4) | 6 | 20.0% |
-| ⚫ Failed (1-2) | 0 | 0.0% |
+| 🟡 Good (7-8) | 19 | 47.5% |
+| 🟠 Acceptable (5-6) | 11 | 27.5% |
+| 🔴 Poor (3-4) | 7 | 17.5% |
+| ⚫ Failed (1-2) | 3 | 7.5% |
 
 ---
 

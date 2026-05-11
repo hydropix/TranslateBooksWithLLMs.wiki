@@ -9,12 +9,12 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.7/10 |
-| **Accuracy** | 7.8/10 |
-| **Fluency** | 7.8/10 |
-| **Style** | 7.8/10 |
-| **Total Tests** | 30 |
-| **Best Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Average Score** | 🟡 7.2/10 |
+| **Accuracy** | 7.7/10 |
+| **Fluency** | 7.6/10 |
+| **Style** | 6.9/10 |
+| **Total Tests** | 40 |
+| **Best Model** | [gemma4:31b](Model-gemma4-31b) |
 | **Worst Model** | [gemma4:e2b](Model-gemma4-e2b) |
 
 ---
@@ -23,68 +23,69 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma3:27b](Model-gemma3-27b) | 🟡 8.2 | 8.2 | 8.4 | 8.2 |
-| [gemma4:31b](Model-gemma4-31b) | 🟡 8.2 | 8.4 | 8.4 | 8.3 |
-| [gemma4:e2b](Model-gemma4-e2b) | 🟠 6.6 | 6.9 | 6.7 | 6.8 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 7.8 | 8.2 | 8.3 | 7.5 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.7 | 8.1 | 8.5 | 7.3 |
+| [claude-haiku-4.5](Model-claude-haiku-4-5) | 🟡 7.5 | 8.2 | 7.6 | 7.0 |
+| [gemma4:e2b](Model-gemma4-e2b) | 🟠 5.8 | 6.2 | 6.2 | 5.8 |
 
 ---
 
 ## Translation Examples
 
-### Meditations (Marcus Aurelius (trans. George Long), 1862)
+### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
-**Model:** gemma3:27b
+**Model:** claude-haiku-4.5
 **Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> Do, soul, do; abuse and contemn thyself; yet a while and the time for thee to respect thyself, will be at an end. Every man's happiness depends from himself, but behold thy life is almost at an end, whiles affording thyself no respect, thou dost make thy happiness to consist in the souls, and conceits of other men. Why should any of these things that happen externally, so much distract thee? Give thyself leisure to learn some good thing, and cease roving and wandering to and fro.
+> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation (Danish):**
-> Gør det, sjæl, gør det; mishandl og foragt dig selv, men endnu en tid, for den tid, hvor du skal respektere dig selv, vil snart være forbi. Enhver mands lykke afhænger af ham selv, men se, dit liv nærmer sig sin ende, mens du nægter dig selv enhver respekt, og lader din lykke bestå i andres sjæle og meninger. Hvorfor skulle disse ydre hændelser så forstyrre dig? Giv dig selv tid til at lære noget godt, og hold op med at fare rastløst frem og tilbage.
+> Før relativitetsteorien blev udviklet, havde man i fysikken altid stiltiende antaget, at tidsangivelsen havde absolut betydning, det vil sige, at den er uafhængig af referencelegemets bevægelsestilstand. Men vi har netop set, at denne antagelse er uforenelig med den mest naturlige definition af samtidighed; hvis vi opgiver denne antagelse, forsvinder konflikten mellem lysets udbredelseslov i vakuum og relativitetsprincippet (udviklet i afsnit VII).
 
 **Evaluator Feedback:**
-> Faithful Aurelius DA; 'fare rastløst frem og tilbage' good idiom for the wandering.
+> Accurate, fluent Danish rendering. Minor: 'blev udviklet' slightly shifts 'advent'; otherwise faithful and natural, with appropriate scientific register.
 
 </details>
 
-### The Picture of Dorian Gray (Oscar Wilde, 1890)
+### The Innocents Abroad (Mark Twain, 1869)
 
-**Model:** gemma3:27b
+**Model:** gemma4:31b
 **Score:** 🟡 8.5/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> The studio was filled with the rich odour of roses, and when the light summer wind stirred amidst the trees of the garden, there came through the open door the heavy scent of the lilac, or the more delicate perfume of the pink-flowering thorn. From the corner of the divan of Persian saddle-bags on which he was lying, smoking, as was his custom, innumerable cigarettes, Lord Henry Wotton could just catch the gleam of the honey-sweet and honey-coloured blossoms of a laburnum.
+> It seems to me that whenever I glory to think that for once I have discovered an ancient painting that is beautiful and worthy of all praise, the pleasure it gives me is an infallible proof that it is not a beautiful picture and not in any wise worthy of commendation. This very thing has occurred more times than I can mention, in Venice. In every single instance the guide has crushed out my swelling enthusiasm with the remark: “It is nothing--it is of the Renaissance.”
 
 **Translation (Danish):**
-> Atelieret var fyldt med den kraftige duft af roser, og når den lette sommerbrise bevægede sig blandt træerne i haven, kom der gennem den åbne dør den tunge sødme af syren, eller den mere sarte parfum af den lyserøde hvidtjørn. Fra hjørnet af divanen betrukket med persiske sadeltæpper, hvor han lå og røg, som det var hans vane, utallige cigaretter, kunne Lord Henry Wotton lige skimte glimtet af de honning-søde og honningfarvede blomster af en gyldenregn.
+> Det synes mig, at hver gang jeg frydes over tanken om, at jeg for én gangs skyld har opdaget et gammelt maleri, der er smukt og værdigt til al ros, så er den glæde, det giver mig, et ufejlbarligt bevis på, at det hverken er et smukt billede eller på nogen måde værdigt til anerkendelse. Netop dette er sket flere gange, end jeg kan tælle, i Venedig. I hvert eneste tilfælde har guiden knust min voksende begejstring med bemærkningen: ”Det er ikke noget – det er fra renæssancen.”
 
 **Evaluator Feedback:**
-> Botanically strong: 'hvidtjørn' (hawthorn) and 'gyldenregn' (laburnum) correct; 'sadeltæpper' (blankets) is mild drift from 'saddle-bags'. (-0.3 acc)
+> Accurate, natural Danish rendering preserving deadpan tone. 'voksende' for 'swelling' slightly weaker; 'flere gange end jeg kan tælle' is a mild idiomatic shift from 'mention'. Overall polished.
 
 </details>
 
-### Self-Reliance (Ralph Waldo Emerson, 1841)
+### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
 **Model:** gemma3:27b
-**Score:** 🟡 8.5/10
+**Score:** 🟡 8.3/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original (English):**
-> Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events. Great men have always done so, and confided themselves childlike to the genius of their age, betraying their perception that the absolutely trustworthy was seated at their heart, working through their hands, predominating in all their being.
+> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation (Danish):**
-> Stol på dig selv: ethvert hjerte vibrerer til den jernstærke streng. Tag imod den plads, som den guddommelige forsyn har fundet til dig, dine samtiders selskab og begivenhedernes sammenhæng. Store mænd har altid gjort det og betroet sig barnligt til deres tidsånd, idet de erkendte, at det absolut pålidelige sad i deres hjerter, arbejdede gennem deres hænder og dominerede hele deres væsen.
+> Inden fremkomsten af relativitetsteorien var det altid underforstået inden for fysikken, at tidsangivelsen havde en absolut betydning, dvs. at den var uafhængig af referencens bevægelsestilstand. Men vi har netop set, at denne antagelse er uforenelig med den mest naturlige definition af samtidighed; hvis vi forkaster denne antagelse, forsvinder konflikten mellem lysets udbredelseslov i vakuum og relativitetsprincippet (udviklet i afsnit VII).
 
 **Evaluator Feedback:**
-> Faithful Emerson DA; 'jernstærke streng' (iron-strong) mild drift from 'iron'.
+> Accurate and fluent. 'Referencens' slightly shortens 'body of reference' (should be 'referencelegemets'); 'tacitly' rendered as 'underforstået' loses slight nuance but acceptable.
 
 </details>
 
@@ -96,9 +97,9 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 23 | 76.7% |
-| 🟠 Acceptable (5-6) | 7 | 23.3% |
-| 🔴 Poor (3-4) | 0 | 0.0% |
+| 🟡 Good (7-8) | 29 | 72.5% |
+| 🟠 Acceptable (5-6) | 10 | 25.0% |
+| 🔴 Poor (3-4) | 1 | 2.5% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

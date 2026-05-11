@@ -8,13 +8,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.8/10 |
-| **Accuracy** | 8.5/10 |
-| **Fluency** | 8.8/10 |
-| **Style** | 8.3/10 |
+| **Average Score** | 🟡 7.9/10 |
+| **Accuracy** | 8.1/10 |
+| **Fluency** | 8.6/10 |
+| **Style** | 7.7/10 |
 | **Languages Tested** | 5 |
 | **Total Translations** | 45 |
-| **Best Language** | [French](Language-french) (8.0) |
+| **Best Language** | [Spanish](Language-spanish) (8.2) |
 | **Worst Language** | [English](Language-english) (7.4) |
 
 ---
@@ -25,11 +25,11 @@
 
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
-| 1 | [French](Language-french) | 🟡 8.0 | 8.6 | 8.8 | 8.5 |
-| 2 | [Spanish](Language-spanish) | 🟡 7.9 | 8.8 | 8.8 | 8.3 |
-| 3 | [Vietnamese](Language-vietnamese) | 🟡 7.8 | 8.3 | 8.8 | 8.2 |
-| 4 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.6 | 8.5 | 8.7 | 8.0 |
-| 5 | [English](Language-english) | 🟡 7.4 | 7.9 | 8.9 | 8.1 |
+| 1 | [Spanish](Language-spanish) | 🟡 8.2 | 8.4 | 8.8 | 7.9 |
+| 2 | [French](Language-french) | 🟡 8.1 | 8.4 | 8.6 | 7.9 |
+| 3 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.8 | 7.8 | 8.6 | 7.6 |
+| 4 | [Vietnamese](Language-vietnamese) | 🟡 7.8 | 7.9 | 8.6 | 7.6 |
+| 5 | [English](Language-english) | 🟡 7.4 | 7.4 | 8.6 | 7.2 |
 
 
 ---
@@ -40,20 +40,20 @@
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [French](Language-french) | 🟡 8.0 | 8.6 | 8.8 | 8.5 |
-| [Spanish](Language-spanish) | 🟡 7.9 | 8.8 | 8.8 | 8.3 |
-| [English](Language-english) | 🟡 7.4 | 7.9 | 8.9 | 8.1 |
+| [Spanish](Language-spanish) | 🟡 8.2 | 8.4 | 8.8 | 7.9 |
+| [French](Language-french) | 🟡 8.1 | 8.4 | 8.6 | 7.9 |
+| [English](Language-english) | 🟡 7.4 | 7.4 | 8.6 | 7.2 |
 
-**Category Average:** 🟡 7.8
+**Category Average:** 🟡 7.9
 
 ### Asian Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Vietnamese](Language-vietnamese) | 🟡 7.8 | 8.3 | 8.8 | 8.2 |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.6 | 8.5 | 8.7 | 8.0 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.8 | 7.8 | 8.6 | 7.6 |
+| [Vietnamese](Language-vietnamese) | 🟡 7.8 | 7.9 | 8.6 | 7.6 |
 
-**Category Average:** 🟡 7.7
+**Category Average:** 🟡 7.8
 
 
 ---
@@ -62,37 +62,37 @@
 
 ### Best Translation
 
-**Chinese (Simplified)** - Moby-Dick
-**Score:** 🟡 8.6/10
+**Spanish** - Relativity: The Special and General Theory
+**Score:** 🟡 8.7/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original:**
-> Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world. It is a way I have of driving off the spleen and regulating the circulation. Whenever I find myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul, I account it high time to get to sea as soon as I can.
+> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation:**
-> 叫我以实玛利吧。多年以前——具体多久，恕我无法细说——囊中羞涩，岸上也无甚可留恋之事，我便想四处航行，领略一下这水天一色的世界。这是我排遣忧郁、调和气血的法子。每当我察觉心情阴郁、面色阴沉之时；每当灵魂深处阴雨连绵、寒气逼人之际，我便认为该当尽快出海远行。
+> Antes de la aparición de la teoría de la relatividad, en física siempre se había supuesto tácitamente que la afirmación sobre el tiempo tenía un significado absoluto, es decir, que era independiente del estado de movimiento del cuerpo de referencia. Pero acabamos de ver que esta suposición es incompatible con la definición más natural de simultaneidad; si descartamos esta suposición, el conflicto entre la ley de propagación de la luz en el vacío y el principio de relatividad (desarrollado en la 
 
-**Feedback:** Strong rendering: 以实玛利 (standard biblical), 囊中羞涩 (classical idiom for poverty), 忧郁 for 'spleen' all correct. Minor expansion 寒气逼人 added to 'drizzly November' but stays in register.
+**Feedback:** Accurate and fluent rendering; 'statement of time' as 'afirmacion sobre el tiempo' is slightly loose but acceptable. Natural Spanish, preserves logical register.
 
 </details>
 
 ### Worst Translation
 
-**Chinese (Simplified)** - Pride and Prejudice
-**Score:** 🟠 6.2/10
+**Vietnamese** - The Picture of Dorian Gray
+**Score:** 🟠 6.0/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original:**
-> It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
+> The studio was filled with the rich odour of roses, and when the light summer wind stirred amidst the trees of the garden, there came through the open door the heavy scent of the lilac, or the more delicate perfume of the pink-flowering thorn. From the corner of the divan of Persian saddle-bags on which he was lying, smoking, as was his custom, innumerable cigarettes, Lord Henry Wotton could just catch the gleam of the honey-sweet and honey-coloured blossoms of a laburnum.
 
 **Translation:**
-> 有钱的单身汉总是被认为需要娶位太太。当这样一个男人初到某个地方时，尽管他本人的感受和想法鲜为人知，但周围的家庭早已认定，他必然是某位姑娘的合法“猎物”。
+> Phòng thuê ngập tràn hương thơm nồng nàn của những đóa hồng. Khi những cơn gió hè nhẹ nhàng lướt qua giữa những tán cây trong vườn, từ cánh cửa mở rộng tràn vào mùi hương nồng đượm của hoa tử đằng, hoặc thoang thoảng hơn là hương sắc tinh tế của những bông hoa hồng gai nở rộ. Từ góc chiếc trường kỷ bọc da Ba Tư, nơi ông đang nằm hút thuốc theo thói quen thường ngày, vô số điếu thuốc lá, ngài Henry Wotton có thể thoáng nhìn thấy ánh lấp lánh của những chùm hoa vông vàng óng ả, ngọt ngào như mật o
 
-**Feedback:** Famous opening 'It is a truth universally acknowledged' completely dropped — translation starts directly with the consequence (−1.5 acc, −1.5 sty, the iconic ironic frame is gone). 'Rightful property' rendered as 合法'猎物' (lawful prey) introduces a hunting metaphor not in source (−1.0 acc).
+**Feedback:** 'Studio' mistranslated as rented room (contresens); 'lilac' rendered as wisteria (wrong flower); 'Persian saddle-bags' flattened to Persian leather; laburnum term imprecise. Fluency and tone otherwise decent.
 
 </details>
 

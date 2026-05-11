@@ -9,13 +9,13 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.5/10 |
-| **Accuracy** | 8.6/10 |
-| **Fluency** | 8.7/10 |
-| **Style** | 8.0/10 |
+| **Average Score** | 🟡 7.7/10 |
+| **Accuracy** | 7.9/10 |
+| **Fluency** | 8.3/10 |
+| **Style** | 7.4/10 |
 | **Total Tests** | 77 |
-| **Best Model** | [claude-haiku-4.5](Model-claude-haiku-4-5) |
-| **Worst Model** | [gemma3:27b](Model-gemma3-27b) |
+| **Best Model** | [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) |
+| **Worst Model** | [gemma4:e2b](Model-gemma4-e2b) |
 
 ---
 
@@ -23,38 +23,19 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [claude-haiku-4.5](Model-claude-haiku-4-5) | 🟡 8.0 | 8.8 | 8.9 | 8.0 |
-| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.0 | 8.9 | 8.8 | 8.3 |
-| [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 7.6 | 8.9 | 9.0 | 8.4 |
-| [mistral-small-latest](Model-mistral-small-latest) | 🟡 7.6 | 8.5 | 8.7 | 8.0 |
-| [gemma4:31b](Model-gemma4-31b) | 🟡 7.4 | 8.6 | 9.0 | 8.1 |
-| [gemma4:e2b](Model-gemma4-e2b) | 🟡 7.1 | 8.2 | 7.8 | 7.2 |
-| [gemma3:27b](Model-gemma3-27b) | 🟠 6.8 | 8.2 | 8.5 | 7.8 |
+| [gemini-3.1-flash-lite](Model-gemini-3-1-flash-lite) | 🟡 8.4 | 8.7 | 8.9 | 8.2 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 7.8 | 8.1 | 8.5 | 7.5 |
+| [qwen3.5:35b](Model-qwen3-5-35b) | 🟡 7.8 | 7.9 | 8.5 | 7.8 |
+| [claude-haiku-4.5](Model-claude-haiku-4-5) | 🟡 7.8 | 8.2 | 8.3 | 7.4 |
+| [mistral-small-latest](Model-mistral-small-latest) | 🟡 7.8 | 7.8 | 8.6 | 7.6 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.3 | 7.8 | 7.8 | 7.2 |
+| [gemma4:e2b](Model-gemma4-e2b) | 🟠 6.7 | 6.9 | 7.2 | 6.4 |
 
 ---
 
 ## Translation Examples
 
-### こころ (夏目漱石, 1914)
-
-**Model:** claude-haiku-4.5
-**Score:** 🟢 9.0/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> 私はその人を常に先生と呼んでいた。だからここでもただ先生と書くだけで本名は打ち明けない。これは世間を憚る遠慮というよりも、その方が私にとって自然だからである。私はその人の記憶を呼び起すごとに、すぐ「先生」といいたくなる。筆を執っても心持は同じ事である。よそよそしい頭文字などはとても使う気にならない。
-
-**Translation (Chinese (Simplified)):**
-> 我一直都称那个人为先生。因此即使在这里，我也只是写"先生"，并不透露他的真名。这与其说是出于对世人的顾虑，不如说是因为这样对我来说更加自然。每当我回忆起那个人时，就会不由自主地想说"先生"。即便提笔写作，我的心情也是一样的。我实在没有心思去使用那些生疏的首字母缩写。
-
-**Evaluator Feedback:**
-> Elegant Sōseki in Mandarin: '与其说是出于对世人的顾虑，不如说是因为这样对我来说更加自然' captures 世間を憚る遠慮 nuance; '提笔写作，我的心情也是一样的' for 心持は同じ事である natural. Reflective register intact.
-
-</details>
-
-### こころ (夏目漱石, 1914)
+### On the Origin of Species (Charles Darwin, 1859)
 
 **Model:** gemini-3.1-flash-lite
 **Score:** 🟡 8.7/10
@@ -63,19 +44,38 @@
 <summary>View Translation</summary>
 
 **Original (English):**
-> 私はその人を常に先生と呼んでいた。だからここでもただ先生と書くだけで本名は打ち明けない。これは世間を憚る遠慮というよりも、その方が私にとって自然だからである。私はその人の記憶を呼び起すごとに、すぐ「先生」といいたくなる。筆を執っても心持は同じ事である。よそよそしい頭文字などはとても使う気にならない。
+> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
 
 **Translation (Chinese (Simplified)):**
-> 我一直称呼那个人为“先生”。因此，在这里我也只写“先生”，而不透露他的真实姓名。这并非因为我顾忌世俗，而是因为对我而言，这样称呼更为自然。每当我回忆起那个人，总会脱口而出“先生”二字。即便提笔写下，心境亦是如此。那种冷冰冰的首字母缩写，我实在无法使用。
+> 我现今发表的这部摘要，必然是不完善的。在此，我无法为我的各项陈述一一列出参考文献和权威依据；我只能恳请读者对我的准确性给予一定的信任。毫无疑问，书中难免会有疏漏之处，但我希望自己始终保持审慎，仅采信可靠的权威资料。在此，我只能给出我所达成的总体结论，并辅以少量事实作为例证，但我希望在大多数情况下，这些已然足够。
 
 **Evaluator Feedback:**
-> '先生' kept native, 顾忌世俗 captures 世間を憚る idiomatically. Sōseki's reflective register reads as natural classical-flavored modern Chinese.
+> Accurate and fluent rendering with appropriate formal register. 'errors will have crept in' softened to 'omissions/oversights' slightly shifts meaning. Otherwise faithful and natural.
+
+</details>
+
+### Walden (Henry David Thoreau, 1854)
+
+**Model:** gemini-3.1-flash-lite
+**Score:** 🟡 8.6/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived. I did not wish to live what was not life, living is so dear; nor did I wish to practise resignation, unless it was quite necessary. I wanted to live deep and suck out all the marrow of life.
+
+**Translation (Chinese (Simplified)):**
+> 我步入丛林，因为我希望从容不迫地生活，只面对生命中最本质的事实，看看我是否能学到它所要教导的一切，而不至于在临终时才发现自己虚度了光阴。我不想过那种非生活的生活，生命如此宝贵；除非万不得已，我也不想去练习顺从。我想要活得深刻，吸尽生命的精髓。
+
+**Evaluator Feedback:**
+> Faithful and fluent rendering. 'woods' as 'jungle' slightly off; 'practise resignation' as 'practice submission' loses philosophical nuance of Stoic acceptance. Otherwise strong.
 
 </details>
 
 ### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
-**Model:** gemini-3.1-flash-lite
+**Model:** mistral-small-latest
 **Score:** 🟡 8.6/10
 
 <details>
@@ -85,10 +85,10 @@
 > Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation (Chinese (Simplified)):**
-> 在相对论出现之前，物理学中一直默认时间具有绝对意义，即时间独立于参考体的运动状态。但我们刚刚已经看到，这一假设与最自然的“同时性”定义是不相容的；如果我们抛弃这一假设，那么真空光速传播定律与相对性原理（在第七节中阐述）之间的矛盾便会消失。
+> 在相对论理论出现之前，物理学中一直默认时间的陈述具有绝对意义，即时间与参考体系的运动状态无关。但我们刚刚看到，这一假设与同时性的最自然定义相矛盾；若摒弃这一假设，则真空中光传播定律与相对性原理（第七节中阐述）之间的冲突便不复存在。
 
 **Evaluator Feedback:**
-> Standard Chinese physics terminology (真空, 同时性, 参考体). 'Statement of time' compressed to '时间' — slight semantic drift on the technical phrasing. −0.3 acc.
+> Accurate rendering of logical argument. 'Relativity theory' slightly redundant as 'xiangduilun lilun'. Minor: 'body of reference' rendered as 'reference system' rather than 'reference body'. Fluent and clear.
 
 </details>
 
@@ -99,9 +99,9 @@
 
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
-| 🟢 Excellent (9-10) | 1 | 1.3% |
-| 🟡 Good (7-8) | 59 | 76.6% |
-| 🟠 Acceptable (5-6) | 17 | 22.1% |
+| 🟢 Excellent (9-10) | 0 | 0.0% |
+| 🟡 Good (7-8) | 66 | 85.7% |
+| 🟠 Acceptable (5-6) | 11 | 14.3% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

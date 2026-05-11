@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.8/10 |
-| **Accuracy** | 8.3/10 |
+| **Average Score** | 🟡 7.4/10 |
+| **Accuracy** | 7.8/10 |
 | **Fluency** | 8.1/10 |
-| **Style** | 7.8/10 |
-| **Total Tests** | 30 |
+| **Style** | 7.1/10 |
+| **Total Tests** | 40 |
 | **Best Model** | [gemma4:31b](Model-gemma4-31b) |
 | **Worst Model** | [gemma4:e2b](Model-gemma4-e2b) |
 
@@ -23,56 +23,19 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma4:31b](Model-gemma4-31b) | 🟡 8.3 | 8.6 | 8.7 | 8.3 |
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.7 | 7.8 | 7.8 | 7.7 |
-| [gemma4:e2b](Model-gemma4-e2b) | 🟡 7.5 | 8.4 | 7.9 | 7.5 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 8.2 | 8.5 | 8.9 | 7.8 |
+| [claude-haiku-4.5](Model-claude-haiku-4-5) | 🟡 7.6 | 8.2 | 8.1 | 7.2 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.3 | 7.3 | 8.2 | 7.0 |
+| [gemma4:e2b](Model-gemma4-e2b) | 🟠 6.7 | 7.2 | 7.2 | 6.4 |
 
 ---
 
 ## Translation Examples
 
-### The Innocents Abroad (Mark Twain, 1869)
-
-**Model:** gemma3:27b
-**Score:** 🟡 8.5/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> It seems to me that whenever I glory to think that for once I have discovered an ancient painting that is beautiful and worthy of all praise, the pleasure it gives me is an infallible proof that it is not a beautiful picture and not in any wise worthy of commendation. This very thing has occurred more times than I can mention, in Venice. In every single instance the guide has crushed out my swelling enthusiasm with the remark: “It is nothing--it is of the Renaissance.”
-
-**Translation (Korean):**
-> 고대 회화가 아름답고 칭송할 만하다고 생각하며 즐거워할 때마다, 그 즐거움이야말로 그 그림이 아름답지 않으며 어떠한 칭찬도 받을 자격이 없다는 확실한 증거가 되는 것 같습니다. 이러한 일이 베네치아에서 헤아릴 수 없이 많이 일어났습니다. 매번 가이드가 제 부풀어 오르는 열정을 “별거 아니에요. 르네상스 시대 그림입니다.”라는 말로 꺾어 버리곤 했습니다.
-
-**Evaluator Feedback:**
-> '별거 아니에요' captures the guide's dismissive deflation; Twain's irony preserved.
-
-</details>
-
-### Meditations (Marcus Aurelius (trans. George Long), 1862)
-
-**Model:** gemma4:31b
-**Score:** 🟡 8.5/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> Do, soul, do; abuse and contemn thyself; yet a while and the time for thee to respect thyself, will be at an end. Every man's happiness depends from himself, but behold thy life is almost at an end, whiles affording thyself no respect, thou dost make thy happiness to consist in the souls, and conceits of other men. Why should any of these things that happen externally, so much distract thee? Give thyself leisure to learn some good thing, and cease roving and wandering to and fro.
-
-**Translation (Korean):**
-> 하라, 영혼아, 하라. 자신을 학대하고 경멸하라. 머지않아 스스로를 돌볼 시간조차 끝이 날 것이다. 모든 이의 행복은 자신에게 달려 있거늘, 보라, 네 삶은 거의 다해가는데도 정작 자신은 돌보지 않은 채 타인의 영혼과 생각에 네 행복을 맡기고 있구나. 외적인 일들이 어찌 너를 이토록 혼란스럽게 하는가? 방황하며 여기저기 떠도는 것을 멈추고, 선한 것을 배울 수 있도록 스스로에게 여유를 주어라.
-
-**Evaluator Feedback:**
-> Gnomic Stoic voice in KO with archaic 하라 imperative; faithful aphoristic register.
-
-</details>
-
 ### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
 **Model:** gemma4:31b
-**Score:** 🟡 8.5/10
+**Score:** 🟡 8.7/10
 
 <details>
 <summary>View Translation</summary>
@@ -84,7 +47,45 @@
 > 상대성 이론이 등장하기 전까지 물리학에서는 시간의 개념이 절대적인 의미를 갖는다는 것, 즉 시간이 기준계의 운동 상태와 무관하다는 것이 언제나 암묵적으로 전제되어 왔습니다. 하지만 우리는 이러한 가정이 동시성의 가장 자연스러운 정의와 양립할 수 없음을 방금 확인했습니다. 만약 이 가정을 버린다면, 진공에서의 빛의 전파 법칙과 (제7절에서 다루는) 상대성 원리 사이의 충돌은 사라지게 됩니다.
 
 **Evaluator Feedback:**
-> Clean physics KO with 기준계 (reference frame) and 진공 (vacuum) conventions.
+> Accurate and fluent rendering. Minor drift: 'statement of time' rendered as 'concept of time' (시간의 개념) rather than more precise 'time statement/specification'. 'developed in' softened to 'discussed in'.
+
+</details>
+
+### Relativity: The Special and General Theory (Albert Einstein, 1920)
+
+**Model:** claude-haiku-4.5
+**Score:** 🟡 8.3/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
+
+**Translation (Korean):**
+> 상대성 이론이 등장하기 전에 물리학에서는 시간의 진술이 절대적 의미를 가진다고 항상 암묵적으로 가정해 왔다. 즉, 시간이 기준계의 운동 상태와 무관하다고 가정한 것이다. 그러나 우리는 방금 이 가정이 동시성의 가장 자연스러운 정의와 양립할 수 없다는 것을 보았다. 이 가정을 버린다면, 진공에서의 빛의 전파 법칙과 상대성 원리(제7절에서 전개된) 사이의 모순은 사라진다.
+
+**Evaluator Feedback:**
+> Accurate rendering with clear logical flow. 'body of reference' as 기준계 is acceptable. Parenthetical placement slightly awkward in Korean. Register appropriate for popular science.
+
+</details>
+
+### Self-Reliance (Ralph Waldo Emerson, 1841)
+
+**Model:** gemma4:31b
+**Score:** 🟡 8.3/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> Trust thyself: every heart vibrates to that iron string. Accept the place the divine providence has found for you, the society of your contemporaries, the connection of events. Great men have always done so, and confided themselves childlike to the genius of their age, betraying their perception that the absolutely trustworthy was seated at their heart, working through their hands, predominating in all their being.
+
+**Translation (Korean):**
+> 자신을 믿으십시오. 모든 마음은 그 강철 같은 현의 울림에 함께 반응합니다. 신성한 섭리가 당신을 위해 마련한 자리, 당신이 속한 시대의 사회, 그리고 일련의 사건들을 받아들이십시오. 위대한 이들은 언제나 그렇게 하였으며, 마치 아이처럼 자신의 시대를 이끄는 천재성에 자신을 맡겼습니다. 이는 절대적으로 신뢰할 수 있는 존재가 자신의 마음속에 자리 잡아, 손끝을 통해 작용하며, 온 존재를 지배하고 있다는 깨달음의 증거였습니다.
+
+**Evaluator Feedback:**
+> Accurate rendering; 'iron string' as steel-like is slight drift. 'Betraying their perception' rendered as 'evidence of realization' softens the nuance but stays faithful. Natural, elevated Korean.
 
 </details>
 
@@ -96,8 +97,8 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 29 | 96.7% |
-| 🟠 Acceptable (5-6) | 1 | 3.3% |
+| 🟡 Good (7-8) | 34 | 85.0% |
+| 🟠 Acceptable (5-6) | 6 | 15.0% |
 | 🔴 Poor (3-4) | 0 | 0.0% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 

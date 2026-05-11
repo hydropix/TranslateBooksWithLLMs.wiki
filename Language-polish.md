@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.4/10 |
-| **Accuracy** | 7.7/10 |
-| **Fluency** | 7.5/10 |
-| **Style** | 7.4/10 |
-| **Total Tests** | 30 |
+| **Average Score** | 🟡 7.0/10 |
+| **Accuracy** | 7.4/10 |
+| **Fluency** | 7.3/10 |
+| **Style** | 6.8/10 |
+| **Total Tests** | 40 |
 | **Best Model** | [gemma4:31b](Model-gemma4-31b) |
 | **Worst Model** | [gemma4:e2b](Model-gemma4-e2b) |
 
@@ -23,56 +23,19 @@
 
 | Model | Overall | Accuracy | Fluency | Style |
 |-------|---------|----------|---------|-------|
-| [gemma4:31b](Model-gemma4-31b) | 🟡 8.2 | 8.7 | 8.3 | 8.3 |
-| [gemma3:27b](Model-gemma3-27b) | 🟡 7.7 | 7.9 | 8.0 | 7.7 |
-| [gemma4:e2b](Model-gemma4-e2b) | 🟠 6.3 | 6.5 | 6.2 | 6.2 |
+| [gemma4:31b](Model-gemma4-31b) | 🟡 7.9 | 8.1 | 8.3 | 7.8 |
+| [gemma3:27b](Model-gemma3-27b) | 🟡 7.4 | 7.7 | 8.0 | 7.1 |
+| [claude-haiku-4.5](Model-claude-haiku-4-5) | 🟡 7.4 | 7.9 | 7.5 | 7.0 |
+| [gemma4:e2b](Model-gemma4-e2b) | 🟠 5.3 | 6.0 | 5.2 | 5.0 |
 
 ---
 
 ## Translation Examples
 
-### Walden (Henry David Thoreau, 1854)
-
-**Model:** gemma3:27b
-**Score:** 🟡 8.5/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived. I did not wish to live what was not life, living is so dear; nor did I wish to practise resignation, unless it was quite necessary. I wanted to live deep and suck out all the marrow of life.
-
-**Translation (Polish):**
-> Poszedłem do lasu, ponieważ pragnąłem żyć świadomie, zmierzyć się tylko z najistotniejszymi faktami życia i sprawdzić, czy nie mógłbym się czegoś nauczyć, aby nie odkryć przy końcu, że w ogóle nie żyłem. Nie chciałem przeżywać życia, które nim nie było, bo życie jest tak cenne; nie chciałem też uciekać się do rezygnacji, chyba że byłaby absolutnie konieczna. Chciałem żyć pełnią życia i wydobyć z niego cały szpik.
-
-**Evaluator Feedback:**
-> Strong Walden PL; 'wydobyć z niego cały szpik' preserves the marrow image.
-
-</details>
-
-### Meditations (Marcus Aurelius (trans. George Long), 1862)
-
-**Model:** gemma4:31b
-**Score:** 🟡 8.5/10
-
-<details>
-<summary>View Translation</summary>
-
-**Original (English):**
-> Do, soul, do; abuse and contemn thyself; yet a while and the time for thee to respect thyself, will be at an end. Every man's happiness depends from himself, but behold thy life is almost at an end, whiles affording thyself no respect, thou dost make thy happiness to consist in the souls, and conceits of other men. Why should any of these things that happen externally, so much distract thee? Give thyself leisure to learn some good thing, and cease roving and wandering to and fro.
-
-**Translation (Polish):**
-> Działaj, duszo, działaj; nadużywaj siebie i gardź sobą; lecz jeszcze chwila i czas, w którym mogłabyś o siebie zadbać, dobiegnie końca. Szczęście każdego człowieka zależy od niego samego, a przecież spójrz – twoje życie niemalże się kończy, a ty, nie okazując sobie szacunku, upatrujesz swojego szczęścia w duszach i mniemaniach innych ludzi. Dlaczego te wszystkie zewnętrzne zdarzenia tak bardzo cię mącą? Daj sobie czas, by nauczyć się czegoś dobrego, i przestań błądzić i krążyć bez celu.
-
-**Evaluator Feedback:**
-> Stoic PL voice with feminine forms aligned to 'dusza'; 'gardź sobą' preserves contemn.
-
-</details>
-
 ### Relativity: The Special and General Theory (Albert Einstein, 1920)
 
 **Model:** gemma4:31b
-**Score:** 🟡 8.5/10
+**Score:** 🟡 8.6/10
 
 <details>
 <summary>View Translation</summary>
@@ -84,7 +47,45 @@
 > Przed pojawieniem się teorii względności w fizyce zawsze milcząco przyjmowano, że pojęcie czasu ma znaczenie absolutne, tzn. że jest on niezależny od stanu ruchu układu odniesienia. Widzieliśmy jednak przed chwilą, że założenie to jest nie do pogodzenia z najbardziej naturalną definicją jednoczesności; jeśli z niego zrezygnujemy, znika konflikt między prawem propagacji światła w próżni a zasadą względności (omówioną w rozdziale VII).
 
 **Evaluator Feedback:**
-> Clean Einstein PL with 'w próżni' and 'układu odniesienia'.
+> Accurate, fluent Polish rendering. Minor drift: 'statement of time' rendered as 'concept of time' rather than 'określenie/podanie czasu'; 'body of reference' simplified to 'reference frame'. Natural register.
+
+</details>
+
+### On the Origin of Species (Charles Darwin, 1859)
+
+**Model:** gemma4:31b
+**Score:** 🟡 8.5/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
+
+**Translation (Polish):**
+> Niniejsze streszczenie, które teraz publikuję, musi być z konieczności niedoskonałe. Nie mogę w tym miejscu podać odniesień i źródeł dla moich licznych stwierdzeń; muszę zatem zaufać czytelnikowi, że obdarzy on moją rzetelność pewnym kredytem zaufania. Bez wątpienia wkradły się do niego błędy, choć mam nadzieję, że zawsze zachowywałem ostrożność, polegając wyłącznie na wiarygodnych źródłach. Mogę tutaj przedstawić jedynie ogólne wnioski, do których doszedłem, wraz z kilkoma faktami na ich potwie
+
+**Evaluator Feedback:**
+> Accurate, fluent rendering with appropriate formal register. Minor drift: 'kredyt zaufania' slightly redundant; 'good authorities' as 'wiarygodne źródła' loses nuance but acceptable.
+
+</details>
+
+### Pride and Prejudice (Jane Austen, 1813)
+
+**Model:** gemma4:31b
+**Score:** 🟡 8.5/10
+
+<details>
+<summary>View Translation</summary>
+
+**Original (English):**
+> It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
+
+**Translation (Polish):**
+> Powszechnie przyjętym jest mniemanie, że kawaler w posiadaniu znacznego majątku musi pragnąć żony. Choć uczucia i poglądy takiego mężczyzny w chwili przybycia do nowej okolicy mogą pozostać nieznane, prawda ta jest tak mocno utrwalona w umysłach okolicznych rodzin, że uznaje się go za prawowitą własność którejś z ich córek.
+
+**Evaluator Feedback:**
+> Accurate and fluent rendering with appropriate period register. 'Znacznego majatku' slightly intensifies 'good fortune'; opening loses a bit of Austen's ironic cadence but preserves sense.
 
 </details>
 
@@ -96,9 +97,9 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 22 | 73.3% |
-| 🟠 Acceptable (5-6) | 8 | 26.7% |
-| 🔴 Poor (3-4) | 0 | 0.0% |
+| 🟡 Good (7-8) | 28 | 70.0% |
+| 🟠 Acceptable (5-6) | 11 | 27.5% |
+| 🔴 Poor (3-4) | 1 | 2.5% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---

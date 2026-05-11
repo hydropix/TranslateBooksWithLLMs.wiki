@@ -8,14 +8,14 @@
 
 | Metric | Value |
 |--------|-------|
-| **Average Score** | 🟡 7.6/10 |
-| **Accuracy** | 8.1/10 |
-| **Fluency** | 8.3/10 |
-| **Style** | 8.0/10 |
+| **Average Score** | 🟡 7.5/10 |
+| **Accuracy** | 7.8/10 |
+| **Fluency** | 8.2/10 |
+| **Style** | 7.2/10 |
 | **Languages Tested** | 23 |
 | **Total Translations** | 227 |
-| **Best Language** | [Danish](Language-danish) (8.2) |
-| **Worst Language** | [Chinese (Simplified)](Language-chinese-simplified) (6.8) |
+| **Best Language** | [Italian](Language-italian) (8.0) |
+| **Worst Language** | [Japanese](Language-japanese) (7.0) |
 
 ---
 
@@ -25,45 +25,45 @@
 
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
-| 1 | [Danish](Language-danish) | 🟡 8.2 | 8.2 | 8.4 | 8.2 |
-| 2 | [Indonesian](Language-indonesian) | 🟡 8.1 | 8.3 | 8.5 | 8.3 |
-| 3 | [Swedish](Language-swedish) | 🟡 8.1 | 8.3 | 8.6 | 8.3 |
-| 4 | [Hindi](Language-hindi) | 🟡 8.1 | 8.2 | 8.3 | 8.2 |
-| 5 | [Tamil](Language-tamil) | 🟡 8.0 | 8.2 | 8.3 | 8.2 |
-| 6 | [Dutch](Language-dutch) | 🟡 7.9 | 8.2 | 8.2 | 8.1 |
-| 7 | [Italian](Language-italian) | 🟡 7.9 | 8.2 | 8.5 | 8.1 |
-| 8 | [German](Language-german) | 🟡 7.7 | 8.1 | 8.2 | 7.9 |
-| 9 | [Greek](Language-greek) | 🟡 7.7 | 7.9 | 8.2 | 7.8 |
-| 10 | [Arabic](Language-arabic) | 🟡 7.7 | 8.1 | 8.3 | 8.1 |
+| 1 | [Italian](Language-italian) | 🟡 8.0 | 8.2 | 8.6 | 7.7 |
+| 2 | [Swedish](Language-swedish) | 🟡 7.9 | 8.2 | 8.6 | 7.6 |
+| 3 | [Indonesian](Language-indonesian) | 🟡 7.8 | 8.1 | 8.4 | 7.4 |
+| 4 | [Hindi](Language-hindi) | 🟡 7.7 | 8.2 | 8.3 | 7.3 |
+| 5 | [Danish](Language-danish) | 🟡 7.7 | 8.1 | 8.5 | 7.3 |
+| 6 | [Portuguese](Language-portuguese) | 🟡 7.7 | 8.2 | 8.2 | 7.3 |
+| 7 | [Spanish](Language-spanish) | 🟡 7.7 | 8.0 | 8.2 | 7.5 |
+| 8 | [Vietnamese](Language-vietnamese) | 🟡 7.7 | 7.9 | 8.5 | 7.3 |
+| 9 | [Dutch](Language-dutch) | 🟡 7.6 | 8.2 | 7.9 | 7.2 |
+| 10 | [French](Language-french) | 🟡 7.6 | 7.8 | 8.1 | 7.2 |
 
 <details>
 <summary>View all 23 languages</summary>
 
 | Rank | Language | Overall | Accuracy | Fluency | Style |
 |------|----------|---------|----------|---------|-------|
-| 1 | [Danish](Language-danish) | 🟡 8.2 | 8.2 | 8.4 | 8.2 |
-| 2 | [Indonesian](Language-indonesian) | 🟡 8.1 | 8.3 | 8.5 | 8.3 |
-| 3 | [Swedish](Language-swedish) | 🟡 8.1 | 8.3 | 8.6 | 8.3 |
-| 4 | [Hindi](Language-hindi) | 🟡 8.1 | 8.2 | 8.3 | 8.2 |
-| 5 | [Tamil](Language-tamil) | 🟡 8.0 | 8.2 | 8.3 | 8.2 |
-| 6 | [Dutch](Language-dutch) | 🟡 7.9 | 8.2 | 8.2 | 8.1 |
-| 7 | [Italian](Language-italian) | 🟡 7.9 | 8.2 | 8.5 | 8.1 |
-| 8 | [German](Language-german) | 🟡 7.7 | 8.1 | 8.2 | 7.9 |
-| 9 | [Greek](Language-greek) | 🟡 7.7 | 7.9 | 8.2 | 7.8 |
-| 10 | [Arabic](Language-arabic) | 🟡 7.7 | 8.1 | 8.3 | 8.1 |
-| 11 | [Hebrew](Language-hebrew) | 🟡 7.7 | 7.8 | 7.8 | 8.0 |
-| 12 | [Korean](Language-korean) | 🟡 7.7 | 7.8 | 7.8 | 7.7 |
-| 13 | [Polish](Language-polish) | 🟡 7.7 | 7.9 | 8.0 | 7.7 |
-| 14 | [Russian](Language-russian) | 🟡 7.6 | 7.9 | 8.3 | 7.8 |
-| 15 | [Bengali](Language-bengali) | 🟡 7.5 | 8.0 | 7.8 | 7.8 |
-| 16 | [Portuguese](Language-portuguese) | 🟡 7.5 | 8.0 | 7.8 | 7.7 |
-| 17 | [Thai](Language-thai) | 🟡 7.4 | 7.7 | 8.3 | 7.9 |
-| 18 | [Japanese](Language-japanese) | 🟡 7.3 | 7.5 | 8.0 | 7.7 |
-| 19 | [French](Language-french) | 🟡 7.1 | 8.7 | 8.7 | 8.1 |
-| 20 | [Spanish](Language-spanish) | 🟠 6.9 | 8.7 | 8.7 | 8.0 |
-| 21 | [English](Language-english) | 🟠 6.9 | 8.3 | 9.0 | 8.2 |
-| 22 | [Vietnamese](Language-vietnamese) | 🟠 6.8 | 8.6 | 8.9 | 8.1 |
-| 23 | [Chinese (Simplified)](Language-chinese-simplified) | 🟠 6.8 | 8.2 | 8.5 | 7.8 |
+| 1 | [Italian](Language-italian) | 🟡 8.0 | 8.2 | 8.6 | 7.7 |
+| 2 | [Swedish](Language-swedish) | 🟡 7.9 | 8.2 | 8.6 | 7.6 |
+| 3 | [Indonesian](Language-indonesian) | 🟡 7.8 | 8.1 | 8.4 | 7.4 |
+| 4 | [Hindi](Language-hindi) | 🟡 7.7 | 8.2 | 8.3 | 7.3 |
+| 5 | [Danish](Language-danish) | 🟡 7.7 | 8.1 | 8.5 | 7.3 |
+| 6 | [Portuguese](Language-portuguese) | 🟡 7.7 | 8.2 | 8.2 | 7.3 |
+| 7 | [Spanish](Language-spanish) | 🟡 7.7 | 8.0 | 8.2 | 7.5 |
+| 8 | [Vietnamese](Language-vietnamese) | 🟡 7.7 | 7.9 | 8.5 | 7.3 |
+| 9 | [Dutch](Language-dutch) | 🟡 7.6 | 8.2 | 7.9 | 7.2 |
+| 10 | [French](Language-french) | 🟡 7.6 | 7.8 | 8.1 | 7.2 |
+| 11 | [Tamil](Language-tamil) | 🟡 7.5 | 7.8 | 8.2 | 7.1 |
+| 12 | [German](Language-german) | 🟡 7.5 | 7.8 | 8.2 | 7.2 |
+| 13 | [Greek](Language-greek) | 🟡 7.5 | 7.7 | 8.0 | 7.2 |
+| 14 | [Arabic](Language-arabic) | 🟡 7.5 | 7.8 | 8.2 | 7.2 |
+| 15 | [Polish](Language-polish) | 🟡 7.4 | 7.7 | 8.0 | 7.1 |
+| 16 | [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.3 | 7.8 | 7.8 | 7.2 |
+| 17 | [Thai](Language-thai) | 🟡 7.3 | 7.5 | 8.3 | 7.2 |
+| 18 | [Korean](Language-korean) | 🟡 7.3 | 7.3 | 8.2 | 7.0 |
+| 19 | [Russian](Language-russian) | 🟡 7.2 | 7.6 | 8.1 | 6.8 |
+| 20 | [Hebrew](Language-hebrew) | 🟡 7.2 | 7.7 | 7.6 | 6.8 |
+| 21 | [Bengali](Language-bengali) | 🟡 7.0 | 7.5 | 7.5 | 6.8 |
+| 22 | [English](Language-english) | 🟡 7.0 | 7.2 | 8.2 | 6.6 |
+| 23 | [Japanese](Language-japanese) | 🟠 7.0 | 7.1 | 8.0 | 6.8 |
 
 </details>
 
@@ -75,17 +75,17 @@
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Danish](Language-danish) | 🟡 8.2 | 8.2 | 8.4 | 8.2 |
-| [Swedish](Language-swedish) | 🟡 8.1 | 8.3 | 8.6 | 8.3 |
-| [Dutch](Language-dutch) | 🟡 7.9 | 8.2 | 8.2 | 8.1 |
-| [Italian](Language-italian) | 🟡 7.9 | 8.2 | 8.5 | 8.1 |
-| [German](Language-german) | 🟡 7.7 | 8.1 | 8.2 | 7.9 |
-| [Greek](Language-greek) | 🟡 7.7 | 7.9 | 8.2 | 7.8 |
-| [Polish](Language-polish) | 🟡 7.7 | 7.9 | 8.0 | 7.7 |
-| [Portuguese](Language-portuguese) | 🟡 7.5 | 8.0 | 7.8 | 7.7 |
-| [French](Language-french) | 🟡 7.1 | 8.7 | 8.7 | 8.1 |
-| [Spanish](Language-spanish) | 🟠 6.9 | 8.7 | 8.7 | 8.0 |
-| [English](Language-english) | 🟠 6.9 | 8.3 | 9.0 | 8.2 |
+| [Italian](Language-italian) | 🟡 8.0 | 8.2 | 8.6 | 7.7 |
+| [Swedish](Language-swedish) | 🟡 7.9 | 8.2 | 8.6 | 7.6 |
+| [Danish](Language-danish) | 🟡 7.7 | 8.1 | 8.5 | 7.3 |
+| [Portuguese](Language-portuguese) | 🟡 7.7 | 8.2 | 8.2 | 7.3 |
+| [Spanish](Language-spanish) | 🟡 7.7 | 8.0 | 8.2 | 7.5 |
+| [Dutch](Language-dutch) | 🟡 7.6 | 8.2 | 7.9 | 7.2 |
+| [French](Language-french) | 🟡 7.6 | 7.8 | 8.1 | 7.2 |
+| [German](Language-german) | 🟡 7.5 | 7.8 | 8.2 | 7.2 |
+| [Greek](Language-greek) | 🟡 7.5 | 7.7 | 8.0 | 7.2 |
+| [Polish](Language-polish) | 🟡 7.4 | 7.7 | 8.0 | 7.1 |
+| [English](Language-english) | 🟡 7.0 | 7.2 | 8.2 | 6.6 |
 
 **Category Average:** 🟡 7.6
 
@@ -93,34 +93,34 @@
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Indonesian](Language-indonesian) | 🟡 8.1 | 8.3 | 8.5 | 8.3 |
-| [Hindi](Language-hindi) | 🟡 8.1 | 8.2 | 8.3 | 8.2 |
-| [Tamil](Language-tamil) | 🟡 8.0 | 8.2 | 8.3 | 8.2 |
-| [Korean](Language-korean) | 🟡 7.7 | 7.8 | 7.8 | 7.7 |
-| [Bengali](Language-bengali) | 🟡 7.5 | 8.0 | 7.8 | 7.8 |
-| [Thai](Language-thai) | 🟡 7.4 | 7.7 | 8.3 | 7.9 |
-| [Japanese](Language-japanese) | 🟡 7.3 | 7.5 | 8.0 | 7.7 |
-| [Vietnamese](Language-vietnamese) | 🟠 6.8 | 8.6 | 8.9 | 8.1 |
-| [Chinese (Simplified)](Language-chinese-simplified) | 🟠 6.8 | 8.2 | 8.5 | 7.8 |
+| [Indonesian](Language-indonesian) | 🟡 7.8 | 8.1 | 8.4 | 7.4 |
+| [Hindi](Language-hindi) | 🟡 7.7 | 8.2 | 8.3 | 7.3 |
+| [Vietnamese](Language-vietnamese) | 🟡 7.7 | 7.9 | 8.5 | 7.3 |
+| [Tamil](Language-tamil) | 🟡 7.5 | 7.8 | 8.2 | 7.1 |
+| [Chinese (Simplified)](Language-chinese-simplified) | 🟡 7.3 | 7.8 | 7.8 | 7.2 |
+| [Thai](Language-thai) | 🟡 7.3 | 7.5 | 8.3 | 7.2 |
+| [Korean](Language-korean) | 🟡 7.3 | 7.3 | 8.2 | 7.0 |
+| [Bengali](Language-bengali) | 🟡 7.0 | 7.5 | 7.5 | 6.8 |
+| [Japanese](Language-japanese) | 🟠 7.0 | 7.1 | 8.0 | 6.8 |
 
-**Category Average:** 🟡 7.5
+**Category Average:** 🟡 7.4
 
 ### Semitic Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Arabic](Language-arabic) | 🟡 7.7 | 8.1 | 8.3 | 8.1 |
-| [Hebrew](Language-hebrew) | 🟡 7.7 | 7.8 | 7.8 | 8.0 |
+| [Arabic](Language-arabic) | 🟡 7.5 | 7.8 | 8.2 | 7.2 |
+| [Hebrew](Language-hebrew) | 🟡 7.2 | 7.7 | 7.6 | 6.8 |
 
-**Category Average:** 🟡 7.7
+**Category Average:** 🟡 7.3
 
 ### Cyrillic Languages
 
 | Language | Overall | Accuracy | Fluency | Style |
 |----------|---------|----------|---------|-------|
-| [Russian](Language-russian) | 🟡 7.6 | 7.9 | 8.3 | 7.8 |
+| [Russian](Language-russian) | 🟡 7.2 | 7.6 | 8.1 | 6.8 |
 
-**Category Average:** 🟡 7.6
+**Category Average:** 🟡 7.2
 
 
 ---
@@ -129,26 +129,26 @@
 
 ### Best Translation
 
-**German** - On the Origin of Species
-**Score:** 🟡 8.5/10
+**Italian** - Relativity: The Special and General Theory
+**Score:** 🟡 8.8/10
 
 <details>
 <summary>View Translation</summary>
 
 **Original:**
-> This Abstract, which I now publish, must necessarily be imperfect. I cannot here give references and authorities for my several statements; and I must trust to the reader reposing some confidence in my accuracy. No doubt errors will have crept in, though I hope I have always been cautious in trusting to good authorities alone. I can here give only the general conclusions at which I have arrived, with a few facts in illustration, but which, I hope, in most cases will suffice.
+> Now before the advent of the theory of relativity it had always tacitly been assumed in physics that the statement of time had an absolute significance, i.e. that it is independent of the state of motion of the body of reference. But we have just seen that this assumption is incompatible with the most natural definition of simultaneity; if we discard this assumption, then the conflict between the law of the propagation of light in vacuo and the principle of relativity (developed in Section VII) 
 
 **Translation:**
-> Diese Abhandlung, die ich hiermit veröffentliche, ist zwangsläufig unvollkommen. Ich kann hier keine Referenzen und Quellen für meine einzelnen Aussagen angeben und muss darauf vertrauen, dass der Leser mir ein gewisses Maß an Genauigkeit zutraut. Zweifellos werden sich Fehler eingeschlichen haben, obwohl ich hoffe, stets vorsichtig gewesen zu sein und mich nur auf verlässliche Quellen gestützt zu haben. Ich kann hier nur die allgemeinen Schlussfolgerungen darlegen, zu denen ich gelangt bin, zus
+> Fino all’avvento della teoria della relatività, in fisica si era sempre dato per scontato, tacitamente, che l’indicazione del tempo avesse un significato assoluto, cioè fosse indipendente dallo stato di moto del sistema di riferimento. Ma abbiamo appena visto che questa supposizione è incompatibile con la definizione più naturale di simultaneità; se abbandoniamo questa supposizione, allora il conflitto tra la legge di propagazione della luce nel vuoto e il principio di relatività (sviluppato nel
 
-**Feedback:** Faithful, fluent scientific German; 'Abhandlung' for 'Abstract' is contextually fitting and the hedging is preserved.
+**Feedback:** Accurate and fluent rendering. 'body of reference' rendered as 'sistema di riferimento' (slight drift from 'corpo'), otherwise faithful and natural in register.
 
 </details>
 
 ### Worst Translation
 
-**Thai** - Pride and Prejudice
-**Score:** 🟠 5.0/10
+**Japanese** - Pride and Prejudice
+**Score:** 🔴 4.5/10
 
 <details>
 <summary>View Translation</summary>
@@ -157,9 +157,9 @@
 > It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.
 
 **Translation:**
-> เป็นที่ยอมรับโดยทั่วไปว่า ชายหนุ่มโสดผู้มีฐานะร่ำรวย ย่อมเป็นที่ต้องการของภรรยา แต่ถึงแม้จะยังไม่ทราบความรู้สึกหรือความคิดเห็นของชายผู้นั้น เมื่อเขาเพิ่งย้ายเข้ามาในละแวกบ้าน ความจริงข้อนี้ก็ฝังรากลึกอยู่ในความคิดของครอบครัวโดยรอบ ว่าเขาควรจะเป็นของบุตรสาวคนใดคนหนึ่งของพวกเขา
+> 既婚男性であれば、それなりの財産を持っている独身男は、必ず妻を必要とするものと広く認められています。そのような男が初めて地域社会に足を踏み入れた時、彼の感情や考えはほとんど知られていないかもしれませんが、この事実は周辺の人々の心に深く根付いており、彼は必ず誰かの娘の物とみなされるのです。
 
-**Feedback:** Contresens: 'เป็นที่ต้องการของภรรยา' = 'wanted by a wife' (passive); source is 'must be in want of a wife' (HE wants one). (-2.0 acc)
+**Feedback:** Major contresens at opening: 'single man' rendered as 'married man' (kikon dansei), inverting the famous premise. Irony and period register largely lost; 'neighbourhood families' flattened to 'surrounding people'.
 
 </details>
 
@@ -170,9 +170,9 @@
 | Score Range | Count | Percentage |
 |-------------|-------|------------|
 | 🟢 Excellent (9-10) | 0 | 0.0% |
-| 🟡 Good (7-8) | 189 | 83.3% |
-| 🟠 Acceptable (5-6) | 38 | 16.7% |
-| 🔴 Poor (3-4) | 0 | 0.0% |
+| 🟡 Good (7-8) | 197 | 86.8% |
+| 🟠 Acceptable (5-6) | 29 | 12.8% |
+| 🔴 Poor (3-4) | 1 | 0.4% |
 | ⚫ Failed (1-2) | 0 | 0.0% |
 
 ---
