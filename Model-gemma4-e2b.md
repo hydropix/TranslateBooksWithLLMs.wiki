@@ -33,8 +33,8 @@
 | 6 | [Chinese (Simplified)](Language-chinese-simplified) | 🟠 6.7 | 6.9 | 7.2 | 6.4 |
 | 7 | [Korean](Language-korean) | 🟠 6.7 | 7.2 | 7.2 | 6.4 |
 | 8 | [Hindi](Language-hindi) | 🟠 6.6 | 6.8 | 7.1 | 6.5 |
-| 9 | [Arabic](Language-arabic) | 🟠 6.6 | 6.8 | 7.0 | 6.4 |
-| 10 | [French](Language-french) | 🟠 6.6 | 7.1 | 6.8 | 6.2 |
+| 9 | [French](Language-french) | 🟠 6.6 | 7.1 | 6.8 | 6.2 |
+| 10 | [Arabic](Language-arabic) | 🟠 6.6 | 6.8 | 7.0 | 6.4 |
 
 <details>
 <summary>View all 23 languages</summary>
@@ -49,8 +49,8 @@
 | 6 | [Chinese (Simplified)](Language-chinese-simplified) | 🟠 6.7 | 6.9 | 7.2 | 6.4 |
 | 7 | [Korean](Language-korean) | 🟠 6.7 | 7.2 | 7.2 | 6.4 |
 | 8 | [Hindi](Language-hindi) | 🟠 6.6 | 6.8 | 7.1 | 6.5 |
-| 9 | [Arabic](Language-arabic) | 🟠 6.6 | 6.8 | 7.0 | 6.4 |
-| 10 | [French](Language-french) | 🟠 6.6 | 7.1 | 6.8 | 6.2 |
+| 9 | [French](Language-french) | 🟠 6.6 | 7.1 | 6.8 | 6.2 |
+| 10 | [Arabic](Language-arabic) | 🟠 6.6 | 6.8 | 7.0 | 6.4 |
 | 11 | [Italian](Language-italian) | 🟠 6.4 | 7.1 | 6.3 | 6.1 |
 | 12 | [Japanese](Language-japanese) | 🟠 6.3 | 6.6 | 7.0 | 6.0 |
 | 13 | [Bengali](Language-bengali) | 🟠 6.1 | 6.7 | 6.4 | 6.0 |

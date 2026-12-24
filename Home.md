@@ -1,6 +1,6 @@
 # Translation Quality Benchmark
 
-**Last updated:** 2026-05-11 23:18
+**Last updated:** 2026-12-24 10:53
 
 This wiki contains translation quality benchmarks for various LLM models across 23 languages.
 
